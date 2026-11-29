@@ -1,0 +1,115 @@
+/* New identity stories; all rules stay within this collection and its cards. */
+.identity-collection {
+  padding-block: clamp(2.5rem, 5vw, 5rem);
+  border-bottom: 1px solid var(--rule);
+}
+.identity-collection .identity-collection-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: end;
+  gap: 1.5rem 8%;
+  margin-bottom: 2rem;
+}
+.identity-collection .studio-label {
+  font-size: .875rem;
+  letter-spacing: .065em;
+}
+.identity-collection h2 {
+  margin-top: .7rem;
+  font: 400 clamp(2.4rem, 4.3vw, 4.3rem)/1.08 var(--serif);
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.identity-collection h2 em { color: #53635a; }
+.identity-collection .identity-collection-intro > p {
+  max-width: 43ch;
+  color: var(--muted);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.identity-collection .identity-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.8rem);
+}
+.identity-collection .identity-collection-card { min-width: 0; }
+.identity-collection .identity-collection-art {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 8 / 5;
+  background: #e7e6de;
+}
+.identity-collection .identity-collection-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.identity-collection .identity-collection-art:hover img { transform: scale(1.015); }
+.identity-collection .identity-collection-copy { padding-top: 1.25rem; }
+.identity-collection h3 {
+  margin-top: .55rem;
+  font: 400 clamp(1.75rem, 2.5vw, 2.5rem)/1.15 var(--serif);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.identity-collection .identity-collection-copy > p:not(.studio-label) {
+  max-width: 47ch;
+  margin-top: .7rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.identity-collection .identity-collection-link {
+  display: inline-block;
+  margin-top: .7rem;
+  padding-block: .35rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.identity-collection h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.identity-collection .identity-collection-note {
+  margin-top: 1.7rem;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.6;
+}
+.work-littora .project-cover,
+.work-verdant-hour .project-cover {
+  padding: 0;
+  overflow: hidden;
+  background: #e7e6de;
+}
+.work-littora .project-cover img,
+.work-verdant-hour .project-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+@media (min-width: 46.01rem) and (max-width: 61.25rem) {
+  .identity-collection-copy .studio-label { min-height:3em; }
+}
+@media (max-width: 46rem) {
+  .identity-collection .identity-collection-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .identity-collection .identity-collection-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+  .identity-collection .identity-collection-copy { padding-top: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .identity-collection .identity-collection-art img { transition: none; }
+  .identity-collection .identity-collection-art:hover img { transform: none; }
+}

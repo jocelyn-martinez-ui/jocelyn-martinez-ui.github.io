@@ -1,0 +1,238 @@
+{
+  "project": "VERDANT HOUR",
+  "edition": "Three moments / revised identity",
+  "tagline": "A small ritual. A fuller day.",
+  "palette": {
+    "Forest": "#263F31",
+    "Sage": "#A4AB8C",
+    "Parchment": "#F1E9DA",
+    "Clay": "#B56845",
+    "Ochre": "#C2A66E"
+  },
+  "fonts": [
+    "Newsreader",
+    "DM Sans"
+  ],
+  "ritual": [
+    "Prepare",
+    "Pour",
+    "Notice"
+  ],
+  "variants": [
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "descriptor": [
+        "Citrus &",
+        "green tea"
+      ],
+      "edition": "THE MORNING EDITION",
+      "line": [
+        "First light.",
+        "Fresh page."
+      ],
+      "accent": "#C2A66E",
+      "ink": "#263F31",
+      "prompt": "What deserves your attention today?"
+    },
+    {
+      "id": "noon",
+      "name": "Noon",
+      "descriptor": [
+        "Garden",
+        "mint"
+      ],
+      "edition": "THE MIDDAY EDITION",
+      "line": [
+        "A moment",
+        "in the middle."
+      ],
+      "accent": "#A4AB8C",
+      "ink": "#263F31",
+      "prompt": "What can you make more room for?"
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "descriptor": [
+        "Spiced",
+        "rooibos"
+      ],
+      "edition": "THE EVENING EDITION",
+      "line": [
+        "Close the day",
+        "gently."
+      ],
+      "accent": "#B56845",
+      "ink": "#F1E9DA",
+      "prompt": "What would you like to carry into tomorrow?"
+    }
+  ],
+  "assets": [
+    {
+      "file": "label-dawn.svg",
+      "width": 600,
+      "height": 1200,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "product-dawn.svg",
+      "width": 800,
+      "height": 1200,
+      "photos": [
+        "packs"
+      ],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "label-noon.svg",
+      "width": 600,
+      "height": 1200,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "product-noon.svg",
+      "width": 800,
+      "height": 1200,
+      "photos": [
+        "packs"
+      ],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "label-dusk.svg",
+      "width": 600,
+      "height": 1200,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "product-dusk.svg",
+      "width": 800,
+      "height": 1200,
+      "photos": [
+        "packs"
+      ],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "hero.svg",
+      "width": 1600,
+      "height": 1000,
+      "photos": [
+        "packs"
+      ],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "packaging-family.svg",
+      "width": 1600,
+      "height": 1100,
+      "photos": [
+        "packs"
+      ],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "brand-board.svg",
+      "width": 1600,
+      "height": 1600,
+      "photos": [
+        "ritual"
+      ],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "ritual-panel-prepare.svg",
+      "width": 600,
+      "height": 1000,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "ritual-panel-pour.svg",
+      "width": 600,
+      "height": 1000,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "ritual-panel-notice.svg",
+      "width": 600,
+      "height": 1000,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "ritual-guide-flat.svg",
+      "width": 1800,
+      "height": 1000,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "ritual-guide.svg",
+      "width": 1600,
+      "height": 1100,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "system-detail.svg",
+      "width": 1600,
+      "height": 1100,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "wordmark.svg",
+      "width": 1000,
+      "height": 300,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "mark.svg",
+      "width": 256,
+      "height": 256,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "wordmark-reversed.svg",
+      "width": 1000,
+      "height": 300,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    },
+    {
+      "file": "mark-reversed.svg",
+      "width": 256,
+      "height": 256,
+      "photos": [],
+      "text": "editable",
+      "external_references": false
+    }
+  ],
+  "scope": "Self-initiated fictional brand concept; original AI-generated blank product scenes; editable authored labels and typography; no health efficacy, client, research, commercial or manufacturing claims."
+}
