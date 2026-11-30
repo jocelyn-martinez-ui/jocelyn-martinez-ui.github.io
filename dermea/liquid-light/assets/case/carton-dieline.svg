@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="297mm" height="297mm" viewBox="0 0 297 297" role="img" aria-label="Carton construction • actual size">
+  <title>Carton construction • actual size</title>
+  <rect x="0" y="0" width="297" height="297" fill="#fcfbf9"/>
+  <g aria-label="DERMÉA" fill="#20384B" transform="translate(10 5) scale(0.069915254) scale(.978 1)">
+    <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
+    <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(80 0)" fill-rule="evenodd"/>
+    <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(151 0)" fill-rule="evenodd"/>
+    <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(231 0)" fill-rule="evenodd"/>
+    <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(335 0)" fill-rule="evenodd"/>
+    <path aria-label="acute accent" d="M360 21C366 16 378 3 384 3C387 3 387 6 384 8C377 13 368 18 360 22Z"/>
+    <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(396 0)" fill-rule="evenodd"/>
+  </g>
+  <text x="287" y="12.5" font-family="Arial, Liberation Sans, sans-serif" font-size="3.7" font-style="normal" fill="#20384B" text-anchor="end" letter-spacing="0">Packaging construction study</text>
+  <path d="M10 17.3L287 17.3" fill="none" stroke="#20384B" stroke-width="0.24"/>
+  <g transform="translate(12 90)">
+    <defs>
+      <clipPath id="net">
+        <path d="M9.000 112.749L9.000 150.000L9.317 151.342L10.000 152.708L10.000 160.000L10.030 160.424L10.218 161.737L10.615 162.856L11.178 163.793L11.629 164.371L12.207 164.822L13.144 165.385L14.263 165.782L15.576 165.970L16.000 166.000L49.000 166.000L49.424 165.970L50.737 165.782L51.856 165.385L52.793 164.822L53.371 164.371L53.822 163.793L54.385 162.856L54.782 161.737L54.970 160.424L55.000 160.000L55.000 152.708L55.683 151.342L56.000 150.000L56.000 132.827L57.000 133.000L91.000 133.000L91.867 132.872L92.660 132.499L93.311 131.912L93.765 131.163L93.984 130.314L94.089 129.314L94.194 128.314L94.299 127.314L94.405 126.314L94.510 125.314L94.615 124.314L94.720 123.314L94.826 122.314L94.931 121.314L95.036 120.314L95.141 119.314L95.247 118.314L95.352 117.314L95.457 116.314L95.562 115.314L95.668 114.314L95.701 114.000L133.193 114.000L133.207 114.200L133.273 115.200L133.340 116.200L133.473 118.200L133.540 119.200L133.673 121.200L133.740 122.200L133.807 123.200L133.873 124.200L133.940 125.200L134.007 126.200L134.317 127.342L136.317 131.342L136.785 132.024L137.423 132.552L138.180 132.886L139.000 133.000L171.000 133.000L171.913 132.858L172.739 132.445L173.400 131.800L174.000 131.000L174.600 130.200L175.200 129.400L176.400 127.800L176.777 127.135L176.974 126.396L177.107 125.396L177.240 124.396L177.507 122.396L177.640 121.396L177.774 120.396L177.907 119.396L178.040 118.396L178.174 117.396L178.307 116.396L178.440 115.396L178.707 113.396L178.840 112.396L178.974 111.396L179.000 111.000L179.000 0.000L178.970 -0.424L178.827 -1.424L178.684 -2.424L178.541 -3.424L178.398 -4.424L178.256 -5.424L178.113 -6.424L177.827 -8.424L177.684 -9.424L177.541 -10.424L177.398 -11.424L177.256 -12.424L177.113 -13.424L176.970 -14.424L176.572 -15.543L175.372 -17.543L174.772 -18.543L173.572 -20.543L172.902 -21.320L172.010 -21.825L171.000 -22.000L140.000 -22.000L138.852 -21.772L138.000 -21.202L138.000 -39.000L137.683 -40.342L137.000 -41.708L137.000 -48.000L136.983 -48.320L136.863 -49.440L136.689 -50.173L136.329 -51.133L135.920 -51.880L135.320 -52.680L134.738 -53.266L133.898 -53.906L133.298 -54.261L132.218 -54.741L131.000 -55.000L98.000 -55.000L96.782 -54.741L95.702 -54.261L95.102 -53.906L94.262 -53.266L93.680 -52.680L93.080 -51.880L92.671 -51.133L92.311 -50.173L92.137 -49.440L92.017 -48.320L92.000 -48.000L92.000 -41.708L91.317 -40.342L91.000 -39.000L91.000 -22.000L57.000 -22.000L55.990 -21.825L55.098 -21.320L54.428 -20.543L53.228 -18.543L52.628 -17.543L51.428 -15.543L51.008 -14.214L50.936 -13.214L50.865 -12.214L50.793 -11.214L50.722 -10.214L50.650 -9.214L50.579 -8.214L50.436 -6.214L50.365 -5.214L50.293 -4.214L50.222 -3.214L50.207 -3.000L38.000 -3.000L37.224 -2.898L36.500 -2.598L35.879 -2.121L35.068 -1.310L34.405 -0.768L33.817 -0.394L33.311 -0.164L32.882 -0.047L32.500 -0.012L32.118 -0.047L31.689 -0.164L31.183 -0.394L30.595 -0.768L29.932 -1.310L29.121 -2.121L28.148 -2.772L27.000 -3.000L12.000 -3.000L11.236 -2.901L10.522 -2.611L9.639 -2.111L8.756 -1.611L6.989 -0.611L6.106 -0.111L5.222 0.389L4.339 0.889L3.456 1.389L2.572 1.889L1.689 2.389L0.806 2.889L-0.078 3.389L-0.887 4.059L-1.416 4.966L-1.600 6.000L-1.600 105.000L-1.416 106.034L-0.887 106.941L-0.078 107.611L0.806 108.111L1.689 108.611L2.572 109.111L3.456 109.611L4.339 110.111L5.222 110.611L6.106 111.111L6.989 111.611L8.756 112.611Z"/>
+      </clipPath>
+      <clipPath id="front">
+        <rect x="94" y="0" width="41" height="111"/>
+      </clipPath>
+      <clipPath id="over">
+        <rect x="135" y="0" width="41" height="111"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#net)">
+      <rect x="-3" y="-56" width="184" height="223" fill="#F4F1F0"/>
+      <rect x="135" y="-60" width="45" height="230" fill="#314E65"/>
+      <rect x="0" y="0" width="12" height="111" fill="#FCFBF8"/>
+      <rect x="12" y="111" width="41" height="58" fill="#DCE3E9"/>
+      <rect x="94" y="-55" width="41" height="55" fill="#AFC5D6"/>
+      <g id="Front-panel" inkscape:groupmode="layer" inkscape:label="Front panel" aria-label="Front panel">
+        <g aria-label="DERMÉA" fill="#20384B" transform="translate(97.8 8.2) scale(0.070338983) scale(.978 1)">
+          <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(80 0)" fill-rule="evenodd"/>
+          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(151 0)" fill-rule="evenodd"/>
+          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(231 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(335 0)" fill-rule="evenodd"/>
+          <path aria-label="acute accent" d="M360 21C366 16 378 3 384 3C387 3 387 6 384 8C377 13 368 18 360 22Z"/>
+          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(396 0)" fill-rule="evenodd"/>
+        </g>
+        <text x="97.8" y="24" font-family="Arial, Liberation Sans, sans-serif" font-size="1.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.22">LIQUID LIGHT</text>
+        <g id="Blind-emboss-separation" inkscape:groupmode="layer" inkscape:label="Blind emboss / front Loop" clip-path="url(#front)">
+          <g transform="translate(99.3 33.5) scale(0.13125000)">
+            <path d="M25.00,144.00C7.00,111.00 40.00,64.00 90.00,68.00C128.00,72.00 137.00,62.00 163.00,40.00C203.00,6.00 264.00,7.00 284.00,47.00C315.00,106.00 253.00,136.00 215.00,166.00C170.00,200.00 151.00,229.00 98.00,214.00C62.00,203.00 42.00,174.00 25.00,144.00Z" fill="none" stroke="#314E65" stroke-width="2.5032499999999995" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M40.50,144.75C23.50,115.75 51.25,76.25 94.00,78.75C130.00,81.25 140.25,74.50 165.50,57.75C204.25,32.00 255.75,24.75 275.00,58.00C302.50,106.25 245.75,134.25 210.75,160.75C169.25,191.00 147.50,216.50 103.00,204.00C71.50,194.50 55.00,169.00 40.50,144.75Z" fill="none" stroke="#314E65" stroke-width="1.615" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M56.00,145.50C40.00,120.50 62.50,88.50 98.00,89.50C132.00,90.50 143.50,87.00 168.00,75.50C205.50,58.00 247.50,42.50 266.00,69.00C290.00,106.50 238.50,132.50 206.50,155.50C168.50,182.00 144.00,204.00 108.00,194.00C81.00,186.00 68.00,164.00 56.00,145.50Z" fill="none" stroke="#314E65" stroke-width="1.615" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M71.50,146.25C56.50,125.25 73.75,100.75 102.00,100.25C134.00,99.75 146.75,99.50 170.50,93.25C206.75,84.00 239.25,60.25 257.00,80.00C277.50,106.75 231.25,130.75 202.25,150.25C167.75,173.00 140.50,191.50 113.00,184.00C90.50,177.50 81.00,159.00 71.50,146.25Z" fill="none" stroke="#314E65" stroke-width="1.615" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M87.00,147.00C73.00,130.00 85.00,113.00 106.00,111.00C136.00,109.00 150.00,112.00 173.00,111.00C208.00,110.00 231.00,78.00 248.00,91.00C265.00,107.00 224.00,129.00 198.00,145.00C167.00,164.00 137.00,179.00 118.00,174.00C100.00,169.00 94.00,154.00 87.00,147.00Z" fill="none" stroke="#314E65" stroke-width="2.5032499999999995" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <text x="97.8" y="78" font-family="Times New Roman, Liberation Serif, serif" font-size="5.55" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.13875">Barrier Restore</text>
+        <text x="97.8" y="84.1" font-family="Times New Roman, Liberation Serif, serif" font-size="5.55" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.13875">Concentrate</text>
+        <text x="97.8" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="2.15" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Daily Hydration Serum</text>
+        <path d="M97.8 98.7L131.2 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
+        <text x="97.8" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2.36" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">30 mL  /  1.0 fl oz</text>
+      </g>
+      <g id="Side-ritual" inkscape:groupmode="layer" inkscape:label="Side ritual" aria-label="Side ritual">
+        <text x="56.1" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.17">APPLICATION</text>
+        <text x="56.1" y="33" font-family="Times New Roman, Liberation Serif, serif" font-size="6.3" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.1575">The ritual</text>
+        <text x="56.1" y="44" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">After cleansing, press</text>
+        <text x="56.1" y="48.3" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">two or three drops onto</text>
+        <text x="56.1" y="52.6" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">slightly damp skin.</text>
+        <text x="56.1" y="63" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Follow with your</text>
+        <text x="56.1" y="67.3" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">moisturizer.</text>
+        <path d="M56.1 98.7L90.6 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
+        <text x="56.1" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.12">BARRIER RESTORE</text>
+      </g>
+      <g id="Back-panel" inkscape:groupmode="layer" inkscape:label="Back panel" aria-label="Back panel">
+        <text x="15.6" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.17">FORMULATION</text>
+        <text x="15.6" y="33" font-family="Times New Roman, Liberation Serif, serif" font-size="5.7" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.14250000000000002">Concentrate</text>
+        <text x="15.6" y="44" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">A fluid serum for the</text>
+        <text x="15.6" y="48.3" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">step between cleansing</text>
+        <text x="15.6" y="52.6" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">and moisturizing.</text>
+        <text x="15.6" y="68" font-family="Arial, Liberation Sans, sans-serif" font-size="2.5" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">For external use only.</text>
+        <text x="15.6" y="72.3" font-family="Arial, Liberation Sans, sans-serif" font-size="2.5" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Avoid contact with eyes.</text>
+        <path d="M15.6 98.7L49.8 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
+        <text x="15.6" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">30 mL  /  1.0 fl oz</text>
+      </g>
+      <g id="Mineral-panel" inkscape:groupmode="layer" inkscape:label="Mineral panel" aria-label="Mineral panel">
+        <text x="138.7" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#F4F1F0" text-anchor="start" letter-spacing="0.17">LIQUID LIGHT</text>
+        <g clip-path="url(#over)">
+          <g transform="translate(137.4 37) scale(0.14062500)">
+            <path d="M22.00,172.00C76.00,175.00 93.00,139.00 125.00,83.00C159.00,24.00 212.00,7.00 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.8135000000000001" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C77.00,184.25 103.50,152.75 137.50,92.75C170.25,35.25 217.25,14.75 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C78.00,193.50 114.00,166.50 150.00,102.50C181.50,46.50 222.50,22.50 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C79.00,202.75 124.50,180.25 162.50,112.25C192.75,57.75 227.75,30.25 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C80.00,212.00 135.00,194.00 175.00,122.00C204.00,69.00 233.00,38.00 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.8135000000000001" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C74.00,208.33 123.00,207.33 165.00,147.33C203.00,98.00 223.33,47.33 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C68.00,204.67 111.00,220.67 155.00,172.67C202.00,127.00 213.67,56.67 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.00,172.00C62.00,201.00 99.00,234.00 145.00,198.00C201.00,156.00 204.00,66.00 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.8600000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <text x="138.6" y="85" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">A quieter kind</text>
+        <text x="138.6" y="91" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">of radiance.</text>
+      </g>
+      <g id="Closures" inkscape:groupmode="layer" inkscape:label="Closures" aria-label="Closures">
+        <g aria-label="DERMÉA" fill="#20384B" transform="translate(99.1 -27) scale(0.065042373) scale(.978 1)">
+          <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(80 0)" fill-rule="evenodd"/>
+          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(151 0)" fill-rule="evenodd"/>
+          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(231 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(335 0)" fill-rule="evenodd"/>
+          <path aria-label="acute accent" d="M360 21C366 16 378 3 384 3C387 3 387 6 384 8C377 13 368 18 360 22Z"/>
+          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(396 0)" fill-rule="evenodd"/>
+        </g>
+        <text x="32.5" y="137" font-family="Arial, Liberation Sans, sans-serif" font-size="2.2" font-style="normal" fill="#20384B" text-anchor="middle" letter-spacing="0.35">DERMÉA</text>
+      </g>
+    </g>
+    <g id="Bleed-guide" inkscape:groupmode="layer" inkscape:label="Bleed guide" aria-label="Bleed guide">
+      <path d="M9.000 112.749L9.000 150.000L9.317 151.342L10.000 152.708L10.000 160.000L10.030 160.424L10.218 161.737L10.615 162.856L11.178 163.793L11.629 164.371L12.207 164.822L13.144 165.385L14.263 165.782L15.576 165.970L16.000 166.000L49.000 166.000L49.424 165.970L50.737 165.782L51.856 165.385L52.793 164.822L53.371 164.371L53.822 163.793L54.385 162.856L54.782 161.737L54.970 160.424L55.000 160.000L55.000 152.708L55.683 151.342L56.000 150.000L56.000 132.827L57.000 133.000L91.000 133.000L91.867 132.872L92.660 132.499L93.311 131.912L93.765 131.163L93.984 130.314L94.089 129.314L94.194 128.314L94.299 127.314L94.405 126.314L94.510 125.314L94.615 124.314L94.720 123.314L94.826 122.314L94.931 121.314L95.036 120.314L95.141 119.314L95.247 118.314L95.352 117.314L95.457 116.314L95.562 115.314L95.668 114.314L95.701 114.000L133.193 114.000L133.207 114.200L133.273 115.200L133.340 116.200L133.473 118.200L133.540 119.200L133.673 121.200L133.740 122.200L133.807 123.200L133.873 124.200L133.940 125.200L134.007 126.200L134.317 127.342L136.317 131.342L136.785 132.024L137.423 132.552L138.180 132.886L139.000 133.000L171.000 133.000L171.913 132.858L172.739 132.445L173.400 131.800L174.000 131.000L174.600 130.200L175.200 129.400L176.400 127.800L176.777 127.135L176.974 126.396L177.107 125.396L177.240 124.396L177.507 122.396L177.640 121.396L177.774 120.396L177.907 119.396L178.040 118.396L178.174 117.396L178.307 116.396L178.440 115.396L178.707 113.396L178.840 112.396L178.974 111.396L179.000 111.000L179.000 0.000L178.970 -0.424L178.827 -1.424L178.684 -2.424L178.541 -3.424L178.398 -4.424L178.256 -5.424L178.113 -6.424L177.827 -8.424L177.684 -9.424L177.541 -10.424L177.398 -11.424L177.256 -12.424L177.113 -13.424L176.970 -14.424L176.572 -15.543L175.372 -17.543L174.772 -18.543L173.572 -20.543L172.902 -21.320L172.010 -21.825L171.000 -22.000L140.000 -22.000L138.852 -21.772L138.000 -21.202L138.000 -39.000L137.683 -40.342L137.000 -41.708L137.000 -48.000L136.983 -48.320L136.863 -49.440L136.689 -50.173L136.329 -51.133L135.920 -51.880L135.320 -52.680L134.738 -53.266L133.898 -53.906L133.298 -54.261L132.218 -54.741L131.000 -55.000L98.000 -55.000L96.782 -54.741L95.702 -54.261L95.102 -53.906L94.262 -53.266L93.680 -52.680L93.080 -51.880L92.671 -51.133L92.311 -50.173L92.137 -49.440L92.017 -48.320L92.000 -48.000L92.000 -41.708L91.317 -40.342L91.000 -39.000L91.000 -22.000L57.000 -22.000L55.990 -21.825L55.098 -21.320L54.428 -20.543L53.228 -18.543L52.628 -17.543L51.428 -15.543L51.008 -14.214L50.936 -13.214L50.865 -12.214L50.793 -11.214L50.722 -10.214L50.650 -9.214L50.579 -8.214L50.436 -6.214L50.365 -5.214L50.293 -4.214L50.222 -3.214L50.207 -3.000L38.000 -3.000L37.224 -2.898L36.500 -2.598L35.879 -2.121L35.068 -1.310L34.405 -0.768L33.817 -0.394L33.311 -0.164L32.882 -0.047L32.500 -0.012L32.118 -0.047L31.689 -0.164L31.183 -0.394L30.595 -0.768L29.932 -1.310L29.121 -2.121L28.148 -2.772L27.000 -3.000L12.000 -3.000L11.236 -2.901L10.522 -2.611L9.639 -2.111L8.756 -1.611L6.989 -0.611L6.106 -0.111L5.222 0.389L4.339 0.889L3.456 1.389L2.572 1.889L1.689 2.389L0.806 2.889L-0.078 3.389L-0.887 4.059L-1.416 4.966L-1.600 6.000L-1.600 105.000L-1.416 106.034L-0.887 106.941L-0.078 107.611L0.806 108.111L1.689 108.611L2.572 109.111L3.456 109.611L4.339 110.111L5.222 110.611L6.106 111.111L6.989 111.611L8.756 112.611Z" fill="none" stroke="#98672B" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".7 .6"/>
+    </g>
+    <g id="Cut-guide" inkscape:groupmode="layer" inkscape:label="Cut guide" aria-label="Cut guide">
+      <path d="M12 0 L27 0 Q32.5 6 38 0 L53 0 L54 -14 L57 -19 L91 -19 L93 0 L94 0 L94 -39 L95 -41 L95 -48 Q95 -51 98 -52 L131 -52 Q134 -51 134 -48 L134 -41 L135 -39 L135 0 L136 0 L137 -16 L140 -19 L171 -19 L174 -14 L176 0 L176 111 L174 126 L171 130 L139 130 L137 126 L136 111 L135 111 L94 111 L93 111 L91 130 L57 130 L54 125 L53 111 L53 150 L52 152 L52 160 Q52 163 49 163 L16 163 Q13 163 13 160 L13 152 L12 150 L12 111 L1.4 105 L1.4 6 Z" fill="none" stroke="#A83965" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="Fold-guides" inkscape:groupmode="layer" inkscape:label="Fold guides" aria-label="Fold guides">
+      <path d="M12 0L12 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M53 0L53 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M94 0L94 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M135 0L135 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M53 0L94 0" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M94 0L135 0" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M135 0L176 0" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M12 111L53 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M53 111L94 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M135 111L176 111" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M95 -41L134 -41" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+      <path d="M13 152L52 152" fill="none" stroke="#386CA1" stroke-width="0.25" stroke-dasharray="1.1 .65"/>
+    </g>
+    <g id="Safe-area" inkscape:groupmode="layer" inkscape:label="Safe area" aria-label="Safe area">
+      <rect x="15" y="3" width="35" height="105" fill="none" stroke="#4F806C" stroke-width=".19" stroke-dasharray=".45 .65"/>
+      <rect x="56" y="3" width="35" height="105" fill="none" stroke="#4F806C" stroke-width=".19" stroke-dasharray=".45 .65"/>
+      <rect x="97" y="3" width="35" height="105" fill="none" stroke="#4F806C" stroke-width=".19" stroke-dasharray=".45 .65"/>
+      <rect x="138" y="3" width="35" height="105" fill="none" stroke="#4F806C" stroke-width=".19" stroke-dasharray=".45 .65"/>
+    </g>
+  </g>
+  <path d="M10 262L287 262" fill="none" stroke="#20384B" stroke-width="0.24"/>
+  <path d="M12 270L20 270" fill="none" stroke="#A83965" stroke-width="0.32"/>
+  <text x="22" y="270.9" font-family="Arial, Liberation Sans, sans-serif" font-size="2.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Cut</text>
+  <path d="M57 270L65 270" fill="none" stroke="#386CA1" stroke-width="0.32" stroke-dasharray="1 .6"/>
+  <text x="67" y="270.9" font-family="Arial, Liberation Sans, sans-serif" font-size="2.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Crease</text>
+  <path d="M102 270L110 270" fill="none" stroke="#4F806C" stroke-width="0.32" stroke-dasharray=".45 .65"/>
+  <text x="112" y="270.9" font-family="Arial, Liberation Sans, sans-serif" font-size="2.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Safe area</text>
+  <path d="M147 270L155 270" fill="none" stroke="#98672B" stroke-width="0.23"/>
+  <text x="157" y="270.9" font-family="Arial, Liberation Sans, sans-serif" font-size="2.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">3 mm bleed</text>
+  <text x="12" y="280.5" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Layered vector drawing. All dimensions in millimeters. Print at 100% for a full-size study.</text>
+  <text x="12" y="287" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Portfolio concept. Confirm fit, board caliper, artwork and tooling with the converter before production.</text>
+  <text x="207" y="45" font-family="Times New Roman, Liberation Serif, serif" font-size="9.2" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.22999999999999998">Carton</text>
+  <text x="207" y="54" font-family="Times New Roman, Liberation Serif, serif" font-size="9.2" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.22999999999999998">construction</text>
+  <path d="M207 66L287 66" fill="none" stroke="#20384B" stroke-width="0.19"/>
+  <text x="207" y="71" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.27">ASSEMBLED SIZE</text>
+  <text x="207" y="78.0" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">41 × 41 × 111 mm</text>
+  <text x="207" y="82.6" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Reverse-tuck folding carton</text>
+  <path d="M207 96L287 96" fill="none" stroke="#20384B" stroke-width="0.19"/>
+  <text x="207" y="101" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.27">SUBSTRATE</text>
+  <text x="207" y="108.0" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">350 gsm folding boxboard,</text>
+  <text x="207" y="112.6" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">pearl-coated outer face.</text>
+  <text x="207" y="117.2" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Mock up grain along height.</text>
+  <path d="M207 133L287 133" fill="none" stroke="#20384B" stroke-width="0.19"/>
+  <text x="207" y="138" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.27">FINISH</text>
+  <text x="207" y="145.0" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Mineral ink and tonal tints.</text>
+  <text x="207" y="149.6" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Front Loop lines mark the</text>
+  <text x="207" y="154.2" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">blind-emboss die. Test its</text>
+  <text x="207" y="158.8" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">depth and spacing on stock.</text>
+  <path d="M207 178L287 178" fill="none" stroke="#20384B" stroke-width="0.19"/>
+  <text x="207" y="183" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.27">STRUCTURE</text>
+  <text x="207" y="190.0" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">3 mm bleed allowance.</text>
+  <text x="207" y="194.6" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">3 mm internal safety zone.</text>
+  <text x="207" y="199.2" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">10.6 mm usable glue seam.</text>
+  <text x="207" y="203.8" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Mask seam before coating.</text>
+  <path d="M207 226L287 226" fill="none" stroke="#20384B" stroke-width="0.19"/>
+  <text x="207" y="231" font-family="Arial, Liberation Sans, sans-serif" font-size="2.9" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.27">SCALE CHECK</text>
+  <text x="207" y="238.0" font-family="Arial, Liberation Sans, sans-serif" font-size="3.1" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">20 mm</text>
+  <path d="M207 246L227 246" fill="none" stroke="#20384B" stroke-width="0.3"/>
+  <path d="M207 244.8L207 247.2" fill="none" stroke="#20384B" stroke-width="0.3"/>
+  <path d="M227 244.8L227 247.2" fill="none" stroke="#20384B" stroke-width="0.3"/>
+</svg>
