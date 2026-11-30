@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1e9da">
+  <title>VERDANT HOUR — A small ritual. A fuller day.</title>
+  <meta name="description" content="Explore Dawn, Noon, and Dusk: a fictional botanical tea collection and daily ritual, a self-initiated concept for Jocelyn Martinez's portfolio.">
+  <link rel="icon" href="../assets/jm-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="ritual.css">
+  <script src="ritual.js" defer></script>
+</head>
+<body class="vh-ritual" data-edition="dawn">
+  <a class="vh-skip" href="#main">Skip to content</a>
+  <div class="vh-concept-band"><div class="vh-shell"><span>Independent brand concept</span><a href="index.html">Back to case study</a></div></div>
+  <header class="vh-nav vh-shell">
+    <a class="vh-wordmark" href="#main" aria-label="VERDANT HOUR home">VERDANT<span>HOUR</span></a>
+    <nav aria-label="VERDANT HOUR"><a href="#collection">The collection</a><a href="#ritual">The ritual</a><a href="assets/ritual-guide-flat.svg">The paper guide</a></nav>
+  </header>
+  <main id="main">
+    <section class="vh-collection vh-shell" id="collection" aria-labelledby="collection-heading">
+      <header class="vh-collection-heading">
+        <div><p class="vh-eyebrow">Tea / Paper / Everyday rituals</p><h1 id="collection-heading">A small ritual.<br><em>A fuller day.</em></h1></div>
+        <p>Three editions for the shape of a day.<br>A cup, a page, a moment of your own.</p>
+      </header>
+      <div class="vh-product-grid">
+        <figure class="vh-product-image">
+          <img id="edition-image" src="assets/product-dawn.webp" width="800" height="1200" alt="Dawn edition tea packaging, the first-light concept in the VERDANT HOUR collection" fetchpriority="high" decoding="async">
+          <figcaption><span>VERDANT HOUR</span><span id="image-edition">Dawn edition</span></figcaption>
+        </figure>
+        <div class="vh-product-details">
+          <p class="vh-eyebrow">Find your moment</p>
+          <div class="vh-edition-selector" role="group" aria-label="Choose a tea edition">
+            <button id="choose-dawn" type="button" data-variant="dawn" aria-pressed="true" aria-controls="selected-edition">Dawn</button>
+            <button id="choose-noon" type="button" data-variant="noon" aria-pressed="false" aria-controls="selected-edition">Noon</button>
+            <button id="choose-dusk" type="button" data-variant="dusk" aria-pressed="false" aria-controls="selected-edition">Dusk</button>
+          </div>
+          <div id="selected-edition" class="vh-edition-copy" aria-labelledby="edition-name">
+            <h2 id="edition-name">Dawn</h2>
+            <p class="vh-flavour" id="edition-flavour">Citrus &amp; green tea</p>
+            <p class="vh-edition-line" id="edition-line">First light. Fresh page.</p>
+            <p class="vh-edition-description" id="edition-description">A bright beginning, with space for a fresh page and one clear intention.</p>
+          </div>
+          <div class="vh-reflection"><p class="vh-eyebrow">A question to sit with</p><blockquote id="edition-question">What deserves your attention today?</blockquote></div>
+          <a class="vh-action" href="#ritual">Make a little time</a>
+          <p id="edition-announcement" class="vh-visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+      </div>
+      <noscript><p class="vh-noscript">The Dawn edition is shown. Enable JavaScript to explore Noon and Dusk.</p></noscript>
+    </section>
+    <section class="vh-ritual-section vh-shell" id="ritual" aria-labelledby="ritual-heading">
+      <header class="vh-ritual-heading"><p class="vh-eyebrow">An everyday practice</p><h2 id="ritual-heading">Give the moment<br><em>a little shape.</em></h2><p>A simple sequence, with room to make it yours.</p></header>
+      <div class="vh-steps">
+        <article><h3>Prepare</h3><p>Choose your edition. Set out a cup, a notebook, and a little uninterrupted space.</p></article>
+        <article><h3>Pour</h3><p>Make your tea the way you like it. Let this be the point where the next few minutes begin.</p></article>
+        <article><h3>Notice</h3><p>Begin with the question beside your edition. A word, a sentence, or a quiet observation is enough.</p></article>
+      </div>
+      <div class="vh-paper-guide"><div><p class="vh-eyebrow">Prepare / Pour / Notice</p><h3>A small reminder,<br>kept close.</h3></div><p>The paper guide carries the same sequence from the screen to your table.</p><a href="assets/ritual-guide-flat.svg" download="verdant-hour-ritual-guide.svg">Keep the ritual guide</a></div>
+    </section>
+  </main>
+  <footer class="vh-footer vh-shell"><div><p class="vh-footer-name">VERDANT HOUR</p><p>A self-initiated concept for Jocelyn Martinez's portfolio.</p></div><nav aria-label="Portfolio links"><a href="index.html">The design story</a><a href="../index.html">Jocelyn's portfolio</a></nav></footer>
+</body>
+</html>

@@ -4,11 +4,11 @@
  const cards=new Map([...grid.querySelectorAll("[data-project]")].map(item=>[item.dataset.project,item]));
  const paths={
   featured:{ids:["hope-college","imhere","brume","holland","plain-sight"],text:"Explore campus communications, a lighting campaign, an attendance correction, a walking tour, or an editorial sequence."},
-  all:{ids:["dermea","hope-college","proof","brume","plain-sight","holland","imhere","psychictally","afterform","interval","aurea","loopline","novella","nutriva"],text:"Fourteen selected case studies. Independent concepts, collaborative foundations and application work are labeled on each project."},
+  all:{ids:["littora","verdant-hour","dermea","hope-college","proof","brume","plain-sight","holland","imhere","psychictally","afterform","interval","aurea","loopline","novella","nutriva"],text:"Sixteen selected case studies. Independent concepts, collaborative foundations and application work are labeled on each project."},
   ux:{ids:["imhere","holland","psychictally"],text:"Try an attendance correction, pause a walking tour, or inspect a community moderation decision."},
-  graphic:{ids:["dermea","hope-college","proof","brume","plain-sight","afterform"],text:"Skincare launch, campus communications, campaign artwork, lighting studies, editorial design and a repair-service identity."},
-  visual:{ids:["dermea","hope-college","proof","brume","plain-sight","interval"],text:"Compare skincare launch, campus communications, studio and lighting campaigns, editorial design and a cultural programme."},
-  web:{ids:["psychictally","imhere","aurea","holland"],text:"Open a sample interaction to inspect its controls, feedback, and recovery states."}
+  graphic:{ids:["littora","verdant-hour","dermea","hope-college","proof","brume","plain-sight","afterform"],text:"Coastal retreat and tea identities, skincare launch, campus communications, campaigns, editorial design and a repair-service identity."},
+  visual:{ids:["littora","verdant-hour","dermea","hope-college","proof","brume","plain-sight","interval"],text:"Compare coastal retreat and tea identities, skincare launch, campus communications, studio and lighting campaigns, editorial design and a cultural programme."},
+  web:{ids:["verdant-hour","psychictally","imhere","aurea","holland"],text:"Explore a tea product concept or open a sample interaction to inspect its controls, feedback, and recovery states."}
  };
  const buttons=[...document.querySelectorAll("[data-focus]")];
  const route=document.querySelector("#work-route");
