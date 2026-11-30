@@ -1,0 +1,21 @@
+BRUME / Borrowed Hours
+Which hour belongs in your room?
+Morning Ivory, late-afternoon Amber or evening Plum. Choose a finish to compare.
+
+Choose a finish, compare the light and save your study.
+
+07:10 / Ivory
+The window is still cool. A soft white dome almost meets the wall.
+https://jocelyn-martinez-ui.github.io/brume/hours/?finish=ivory&light=morning&utm_source=studio_letter&utm_medium=email&utm_campaign=borrowed_hours&utm_content=conversion_ivory#compare
+
+16:40 / Amber
+Sun catches the ribs. Honey-colored bands stretch across the ledge.
+https://jocelyn-martinez-ui.github.io/brume/hours/?finish=amber&light=afternoon&utm_source=studio_letter&utm_medium=email&utm_campaign=borrowed_hours&utm_content=conversion_amber#compare
+
+20:15 / Plum
+The wall falls back. A narrow line of light stays below the plum dome.
+https://jocelyn-martinez-ui.github.io/brume/hours/?finish=plum&light=evening&utm_source=studio_letter&utm_medium=email&utm_campaign=borrowed_hours&utm_content=conversion_plum#compare
+
+*|LIST:ADDRESSLINE|*
+Email preferences: *|UPDATE_PROFILE|*
+Unsubscribe: *|UNSUB|*

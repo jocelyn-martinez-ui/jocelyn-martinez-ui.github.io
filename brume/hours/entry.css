@@ -1,0 +1,13 @@
+.hours-entry { background: #151523; color: #f5f4ee }
+.hours-entry-inner { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(1.5rem,5vw,7rem); padding-block: clamp(2.25rem,5vw,5rem) }
+.hours-entry .indexline { color: #d8f36a }
+.hours-entry h2 { font-size: clamp(3rem,6vw,7rem); margin: 1.1rem 0 }
+.hours-entry p:not(.indexline) { max-width: 32rem; margin-bottom: 1.35rem }
+.hours-entry a.button { background: #d8f36a; color: #151523 }
+.hours-entry a:focus-visible { outline: 3px solid #fff; outline-offset: 4px }
+.hours-entry img { width: 100%; height: auto; display: block }
+@media (max-width:700px) {
+ .hours-entry-inner { grid-template-columns: 1fr }
+ .top.shell { align-items: flex-start; gap: .5rem }
+ .top.shell nav { flex-wrap: wrap; justify-content: flex-end; gap: .1rem .8rem }
+}

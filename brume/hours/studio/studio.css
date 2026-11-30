@@ -1,0 +1,53 @@
+.case-cover { display: grid; grid-template-columns: .92fr 1.08fr; background: var(--ink); color: var(--chalk) }
+.case-title { padding: clamp(2rem,5vw,6.5rem) var(--pad); align-self: center }
+.case-title .eyebrow { color: var(--signal); max-width: 29rem }
+.case-title h1 { font-size: clamp(5rem,8.7vw,11rem); line-height: .8; margin: clamp(2rem,4vw,5rem) 0 1.5rem }
+.cover-lede { max-width: 24em; font-size: clamp(1.02rem,1.55vw,1.6rem); line-height: 1.35; margin-bottom: 1.5rem }
+.case-cover-art { display: flex; align-items: center; justify-content: center; gap: 4%; overflow: hidden; padding: 8% 5%; background: #513746 }
+.case-cover-art img { width: 46%; box-shadow: 0 12px 20px #24172855 }
+.case-cover-art img:first-child { transform: translateY(-8%) }
+.case-cover-art img:nth-child(2) { transform: translateY(8%) }
+.jumpnav { padding: .35rem var(--pad); justify-content: space-between; border-bottom: 1px solid var(--rule); gap: .5rem 1.5rem; flex-wrap: wrap }
+.case-section { padding: clamp(3rem, 6.5vw, 7rem) var(--pad) }
+.case-section h2 { font-size: clamp(3.4rem,5.9vw,7.2rem); margin-top: 1.2rem }
+.brief, .chapter-copy { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem,8vw,9rem) }
+.story > p, .social-story > p:not(.eyebrow), .chapter-copy > div > p:not(.eyebrow), .chapter-copy > p { max-width: 40rem }
+.story p + p { margin-top: 1rem }
+.story .opening-line { font-size: clamp(1.3rem,1.75vw,1.85rem); line-height: 1.35 }
+.chapter-copy { align-items: end; margin-bottom: 2rem }
+.underlink { margin-top: .45rem }
+.ad-chapter { background: #e3e2d9 }
+.ad-wall { background: #c9c7bc; padding: clamp(1.5rem,4vw,4rem); display: grid; justify-content: center; grid-template-columns: minmax(220px,410px) minmax(140px,230px); grid-template-areas: "rec half" "strip half"; gap: 1.8rem clamp(1rem,4vw,5rem); align-items: end }
+.rectangle { grid-area: rec }.half { grid-area: half }.strip { grid-area: strip }
+.ad-wall figure img { width: 100%; height: auto; box-shadow: 0 3px 12px #18172124 }
+.case-section figcaption { font: 400 .78rem/1.3 var(--mono); margin-top: .7rem }
+.email-proofs { display: grid; grid-template-columns: 1.38fr .79fr .79fr; align-items: start; gap: clamp(1rem,3vw,4rem); background: #dcded2; padding: clamp(1.5rem,4vw,5rem) }
+.email-proofs img { display: block; width: 100%; box-shadow: 0 4px 20px #15152322 }
+.social-chapter { background: var(--mulberry); color: var(--chalk); display: grid; grid-template-columns: minmax(190px,.72fr) 1.28fr; gap: clamp(2rem,7vw,8rem); align-items: center }
+.social-film { display: flex; justify-content: center }
+.social-film video { display: block; width: min(100%,345px); height: auto; background: var(--ink) }
+.social-story .eyebrow { color: var(--signal) }
+.social-story > img { width: min(100%,560px); margin-top: 1.6rem }
+.test-grid { border-block: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem,8vw,9rem); padding: 1.8rem 0; margin-bottom: 1.6rem }
+.test-grid h3 { font-size: 2.05rem; margin-bottom: .7rem }
+.handoff { background: var(--signal); display: grid; grid-template-columns: 1fr 1fr; gap: 3rem }
+.handoff nav { display: block; border-top: 1px solid var(--ink) }
+.handoff nav a { border-bottom: 1px solid #15152370; display: flex; padding: .7rem 0; font-size: 1.05rem; font-weight: 600 }
+@media (max-width: 720px) {
+ .case-cover, .brief, .chapter-copy, .social-chapter, .handoff { grid-template-columns: 1fr }
+ .case-cover-art { padding: 8% 5%; max-height: 26rem }
+ .case-cover-art img { max-width: 42%; max-height: 21rem; object-fit: contain }
+ .case-title h1 { font-size: clamp(4.5rem,16vw,8rem); margin: 1.3rem 0 }
+ .case-title h1 br { display: none }.case-title h1 i { margin-left: .09em }
+ .jumpnav { gap: 0 1.2rem }
+ .jumpnav a { font-size: .88rem }
+ .case .topbar nav a:first-child { display: flex }
+ .chapter-copy, .brief, .handoff { gap: .75rem }
+ .ad-wall { grid-template-columns: 1.4fr .8fr; padding: .9rem; gap: 1rem }
+ .email-proofs { grid-template-columns: 1.25fr .8fr; padding: 1rem }
+ .email-proofs figure:last-child { grid-column: 2; margin-top: .8rem }
+ .email-proofs figure:first-child { grid-row: span 2; position: sticky; top: .5rem }
+ .test-grid { grid-template-columns: 1fr; gap: 1.5rem }
+ .social-film { order: 2 }.social-film video { max-width: 290px }
+ .social-story > img { max-width: 400px }
+}
