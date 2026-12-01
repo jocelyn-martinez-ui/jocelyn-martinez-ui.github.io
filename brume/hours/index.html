@@ -9,6 +9,7 @@
   <link rel="icon" href="../identity/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../identity/tokens.css">
   <link rel="stylesheet" href="hours.css">
+  <link rel="stylesheet" href="anatomy/optics.css">
   <script src="studies.js" defer></script>
   <script src="hours.js" defer></script>
 </head>
@@ -38,15 +39,25 @@
     <section class="comparison section-space" id="compare" tabindex="-1" aria-labelledby="compare-heading">
       <div class="intro-line"><p class="eyebrow">The finish study</p><p>Ribbed glass table light</p></div>
       <h2 id="compare-heading">Your room, <i>your hour.</i></h2>
-      <p class="lede">Hold the hour still and switch the glass. Or follow one finish from the first window light to the last lamp left on.</p>
+      <p class="lede">Hold the hour still and switch the finish. Look closer at the shade rim or the fluted foot to see where each glass catches the light.</p>
       <div class="worktable">
+        <div class="inspector">
         <figure class="sample-photo">
-          <img id="study-photo" src="../images/register/plum-evening.webp" width="716" height="716" alt="Plum glass in evening light, with a bright rim and copper-red ribs." loading="lazy">
+          <div class="frame" id="study-frame" data-detail="whole"><img id="study-photo" src="../images/register/plum-evening.webp" width="716" height="716" alt="Plum glass in evening light, with a bright rim and copper-red ribs." loading="lazy"><span class="locator" aria-hidden="true"><img id="locator-photo" src="../images/register/plum-evening.webp" alt="" width="716" height="716" loading="lazy"></span></div>
           <figcaption><span id="study-code">BR-01 / Plum</span><span id="study-clock">20:15 / Evening</span></figcaption>
         </figure>
+        <fieldset id="detail-picker" hidden>
+          <legend>Inspect the glass</legend>
+          <div class="detail-switch">
+            <label><input type="radio" name="detail" value="whole" checked><span>Whole lamp</span></label>
+            <label><input type="radio" name="detail" value="rim"><span>Shade rim</span></label>
+            <label><input type="radio" name="detail" value="foot"><span>Fluted foot</span></label>
+          </div>
+        </fieldset>
+        </div>
         <div class="study-controls">
           <p class="eyebrow">Studio sample</p>
-          <div aria-live="polite" aria-atomic="true"><h3 id="finish-name">Plum</h3><p id="study-observation">The dome holds its dark outline. A thin copper reflection picks out the ribs beneath it.</p></div>
+          <div aria-live="polite" aria-atomic="true"><h3 id="finish-name">Plum</h3><p id="study-observation">The dome holds its dark outline. A thin copper reflection picks out the ribs beneath it.</p><p id="detail-observation"></p></div>
           <div id="picker" hidden>
             <fieldset><legend>Glass finish</legend><div class="options">
               <label><input type="radio" name="finish" value="ivory"><span><b class="dot ivory"></b>Ivory</span></label>
@@ -58,7 +69,7 @@
               <label><input type="radio" name="light" value="afternoon"><span><small>Afternoon</small>16:40</span></label>
               <label><input type="radio" name="light" value="evening" checked><span><small>Evening</small>20:15</span></label>
             </div></fieldset>
-            <button class="action dark" type="button" id="save-study">Save this study <span>PNG</span></button>
+            <button class="action dark" type="button" id="save-study">Save the lamp study <span>PNG</span></button>
             <p id="save-status" role="status"></p>
           </div>
           <a id="full-register" class="underlink" href="../collection.html?light=evening#plum">Open the full collection study</a>

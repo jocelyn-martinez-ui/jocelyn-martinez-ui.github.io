@@ -1,0 +1,20 @@
+# BRUME · Audit before the Anatomy of Light edition
+
+**Baseline** · 1 December 2026 · GitHub main `30d9c7d9859b018e03061489f8684c1a9da1e0b7`. The live home page, BRUME identity case and Borrowed Hours studio HTML each returned HTTP 200 and matched the checkout byte for byte. The customer destination is `brume/hours/`. The supplied `brume/hours/studio/` is its portfolio case. The review branch began at the same commit.
+
+| Priority | Keep | Verified issue at baseline | Proposed change / decision criterion |
+| --- | --- | --- | --- |
+| 1 · Product and identity | Same-camera 3 × 3 register, independent finish and light choices, local font files, edition codes, original ellipse interrupted by one offset band | The comparison photo has no close-up control. The dark campaign Amber and pale matched Amber can read as different products. Some atmospheric scenes vary the collar, stripe of reflected light and apparent shade diameter. | Keep the matched set as the comparison reference. Give the shade rim and ribbed foot repeatable crops across all nine plates. Use editorial imagery for atmosphere and identify its role. A buyer should be able to compare one detail at a fixed hour and keep a link to it. |
+| 2 · Commercial execution | Seven distinct ad sizes, existing headline pairs, three HTML letters, five-slide carousel, a silent vertical film, separate masters and exports | 320 × 50 has a static JPG and a generic “Explore” button. The smaller table-lamp description competes with four other items. The case scales its ad gallery. The six existing animated GIFs include 80–120 ms delays. In the film, the picture occupies a strip between fixed type panels. | Art-direct the three priority sizes at 1:1. Make mobile action specific. Use the existing register for motion. Hold image, placement and CTA constant within a headline test. Verify exports and destinations. |
+| 3 · Production and authorship | Named print pieces, original label rounds, 11 current print SVGs, an original Figma download and itemized channel builders | The 1040 × 972 mm carton study combines artwork, production paths and key. At intended size the poster photograph is about 32 ppi and several brochure photos are about 104–116 ppi. Two case-study entrances and many separate proof rooms obscure the best work. The files do not establish who did a manual software operation. | Separate cut, crease, bleed and printable artwork on the same carton contour. Provide a physical dummy scale, 1:1 PDF and a short selected-work excerpt. Link editable assets and label newly generated work. |
+
+## What the baseline supports
+
+- The 16 editorial plates, nine registered images, historical Ivory, room crops, silhouette-only profile, assets for the campaigns, print mockups and their blank scenes are different types of evidence. A real product sample or color target would be required for finish matching.
+- The repository has two email series. This commercial campaign uses `hours/email/`. Its launch, discovery and comparison letters already form a lifecycle, and the third already serves returning visitors.
+- Baseline families include Barlow Condensed, DM Sans and IBM Plex Mono. The Borrowed Hours CSS and social artwork add an editorial italic. The identity master uses 21 ribs. The production label builder has an edition-specific drawing with a high, middle or low band.
+- Existing QA describes browser proofing, PNG export and offline Figma readback. Those historic checks are credited to the earlier edition. This review records new checks separately.
+
+## Unavailable evidence at audit
+
+No original camera capture, physical lamp, spectral measurements, approved carton construction, press profile, client approvals, live advertising account, subscriber seed inboxes, participant observations or campaign results were supplied. The downloadable design file was available. A hosted editor import and third-party inbox proofs require their own evidence. Design roles and portfolio attribution follow the existing case. Newly coded and derived assets are identified in the [handoff](index.html).
