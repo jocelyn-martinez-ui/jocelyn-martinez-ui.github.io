@@ -7,6 +7,7 @@ Open index.html to inspect all seven placements in native CSS pixels. At a narro
 | Location | Contents |
 | --- | --- |
 | artwork/ | Individual editable SVGs with live copy, named groups, embedded fonts and embedded image crops. Optical ribs are vector paths. These are exchange masters. |
+| proofs/ | Website previews organized by finish, dimensions and creative. Each still and GIF matches its delivery export byte for byte. Each HTML5 specimen uses the files from its delivery ZIP. The studio case study and proof viewer share these first-party assets. |
 | exports/ | Native-size RGB JPGs and single-pass GIFs. Enter each raster asset’s destination in the buying platform. Use the JPG as its reduced-motion or static backup. A standalone GIF cannot detect a viewer’s motion preference. |
 | html5/ | Browser proofs and separate ZIPs for trafficking. Each ZIP contains index.html, final.jpg and opening.jpg. All fonts have been rasterized in the ZIP. The clickTag variable supports the destination override. The HTML honors reduced motion and native keyboard activation. |
 | source/layouts.py | Baseline positions, crop anchors, original optical drawing, typography and copy. |

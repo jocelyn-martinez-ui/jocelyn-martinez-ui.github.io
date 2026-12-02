@@ -51,6 +51,7 @@
     const [edition, hour, note] = formats[key];
     const stem = "brume-borrowed-hours-" + key + "-" + v;
     const file = (ext === "html" ? "html5/" : "exports/") + stem;
+    const proof = "proofs/" + edition.toLowerCase() + "/" + key.replace("x", "-by-") + "/" + v + "/";
     const isPaused = reduced.matches && ext !== "jpg";
     const description = key === "970x250" ? "Ivory, Amber and Plum" : edition + " at " + hour;
     document.querySelector("#status").textContent = w + " × " + h + " · " + description + " · " + labels[ext] +
@@ -71,13 +72,11 @@
     if (ext === "html" && !isPaused) {
       const frame = document.createElement("iframe");
       frame.title = "BRUME " + w + " by " + h + " HTML5 advertisement, headline " + v.toUpperCase();
-      frame.src = file + ".html";
-      frame.width = w; frame.height = h;
+      frame.src = proof + "index.html";
       surface.append(frame);
     } else {
       const img = document.createElement("img");
-      img.width = w; img.height = h;
-      img.src = isPaused ? "exports/" + stem + ".jpg" : file + "." + ext + (ext === "gif" ? "?play="+replayState.gif : "");
+      img.src = proof + (ext === "gif" && !isPaused ? "motion.gif?play=" + replayState.gif : "final.jpg");
       img.alt = "BRUME. " + description + ". Open the lighting comparison.";
       const exit = document.createElement("a");
       exit.href = destination;
