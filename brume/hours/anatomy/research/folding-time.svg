@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="title description">
+  <title id="title">Folding time</title>
+  <desc id="description">Three paper faces align an hour, finish and room-light label. Ivory in morning, Amber in afternoon, Plum in evening. Illustrated paper study.</desc>
+  <defs>
+    <linearGradient id="ground" x2="0%" y2="100%"><stop stop-color="#bdc8b4"/><stop offset="1" stop-color="#a5b49f"/></linearGradient>
+    <linearGradient id="left" x2="100%" y2="0%"><stop stop-color="#f5f0de"/><stop offset="1" stop-color="#d1cbbb"/></linearGradient>
+    <linearGradient id="middle" x2="100%" y2="0%"><stop stop-color="#c57542"/><stop offset=".68" stop-color="#eb9e68"/><stop offset="1" stop-color="#efa46c"/></linearGradient>
+    <linearGradient id="right" x2="100%" y2="0%"><stop stop-color="#442235"/><stop offset="1" stop-color="#733446"/></linearGradient>
+    <filter id="fold-shadow" x="-.2" y="-.6" width="1.5" height="2.2"><feGaussianBlur stdDeviation="11"/></filter>
+    <clipPath id="a"><rect width="207" height="247"/></clipPath><clipPath id="b"><rect width="200" height="247"/></clipPath>
+    <clipPath id="c"><rect width="190" height="247"/></clipPath>
+  </defs>
+  <rect width="800" height="540" fill="url(#ground)"/>
+  <path d="M93 347L292 405L498 369L698 401L743 402L551 440L269 430Z" fill="#313d33" opacity=".38" filter="url(#fold-shadow)"/>
+  <g id="concertina" font-family="Arial,Helvetica,sans-serif">
+    <g transform="matrix(1 .245 0 1 90 113)">
+      <rect width="207" height="247" fill="url(#left)"/>
+      <g fill="#2d3129" clip-path="url(#a)">
+        <text x="13" y="28" font-size="16">Morning</text>
+        <text x="8" y="150" font-size="76" font-weight="700" letter-spacing="-6">07:10</text>
+        <path d="M14 195H191" stroke="currentColor"/>
+        <text x="14" y="223" font-size="17">Ivory</text>
+      </g>
+    </g>
+    <g transform="matrix(1 -.235 0 1 297 163.71)">
+      <rect width="200" height="247" fill="url(#middle)"/>
+      <g fill="#3d251b" clip-path="url(#b)">
+        <text x="13" y="28" font-size="16">Afternoon</text>
+        <text x="7" y="150" font-size="76" font-weight="700" letter-spacing="-6">16:40</text>
+        <path d="M14 195H185" stroke="currentColor"/>
+        <text x="14" y="223" font-size="17">Amber</text>
+      </g>
+    </g>
+    <g transform="matrix(1 .23 0 1 497 116.71)">
+      <rect width="190" height="247" fill="url(#right)"/>
+      <g fill="#fff3d9" clip-path="url(#c)">
+        <text x="13" y="28" font-size="16">Evening</text>
+        <text x="6" y="150" font-size="73" font-weight="700" letter-spacing="-6">20:15</text>
+        <path d="M14 195H174" stroke="#fff3d9"/>
+        <text x="14" y="223" font-size="17">Plum</text>
+      </g>
+    </g>
+  </g>
+  <g id="caption" fill="#202720" font-family="Arial,Helvetica,sans-serif">
+    <text x="40" y="54" font-size="24" font-weight="700" letter-spacing="-.8">BRUME</text>
+    <text x="760" y="54" text-anchor="end" font-size="18">Paper study</text>
+    <text x="40" y="495" font-size="40" letter-spacing="-2">Folding time</text>
+  </g>
+</svg>

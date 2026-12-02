@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from html import escape
 from pathlib import Path
+from xml.etree import ElementTree
 from urllib.parse import urlencode
 from PIL import Image, ImageDraw, ImageOps
 from playwright.sync_api import sync_playwright
@@ -55,6 +56,11 @@ class Master:
         return f"brume-hours-{self.slug}-{w}x{h}"
     @property
     def url(self):
+        if self.channel == "Carousel":
+            # An organic carousel has one profile URL for the complete sequence.
+            return "https://jocelyn-martinez-ui.github.io/brume/hours/?" + urlencode({
+                "utm_source":"instagram", "utm_medium":"organic_social", "utm_campaign":"borrowed_hours",
+                "utm_content":"carousel_evening_comparison", "finish":"amber", "light":"evening"}) + "#compare"
         medium = "paid_social" if self.channel in {"Square", "Landscape", "Film"} else "organic_social"
         return "https://jocelyn-martinez-ui.github.io/brume/hours/?" + urlencode({
             "utm_source": "meta" if self.channel == "Landscape" else "instagram", "utm_medium": medium,
@@ -186,6 +192,13 @@ def landscape(finish):
         brand(728,81,63,CHALK),mono(728,140,"BORROWED HOURS",24,CHALK),stamp(722,339,"20:15",174,SIGNAL),
         poetic(727,443,"Still warm.",73,CHALK),mono(728,507,"PLUM  /  EVENING",23,CHALK),cue(728,578,"Explore Plum")])
 
+def specimen_register(finish, x, y, width, height):
+    master = SOCIAL.parent / "anatomy" / "identity" / (finish.lower() + ".svg")
+    path = ElementTree.parse(master).getroot().find("{http://www.w3.org/2000/svg}path")
+    return (f'<svg x="{x}" y="{y}" width="{width}" height="{height}" viewBox="0 0 216 100">'
+            f'<path d="{path.attrib["d"]}" fill="none" stroke="{path.attrib["stroke"]}" stroke-width="2.6"/></svg>')
+
+
 def carousel(n):
     w,h=1080,1350
     if n==1:
@@ -204,12 +217,29 @@ def carousel(n):
             stamp(40,325,time,256,color),mono(1029,300,stage,28,color,"end"),
             photo(src,0,365,838,715,focus),photo(detail,850,365,230,715,(.47,.5)),
             mono(49,1151,name.upper()+"  /  RIBBED GLASS",27,color),poetic(46,1262,head,77,color)])
-    return "".join([rect(0,0,w,h,CHALK),brand(48,86,65),mono(1028,81,"05 / 05",27,INK,"end"),
-        heading(42,273,"Choose the",163),poetic(44,405,"hour.",146),
-        photo("register/ivory-evening",0,474,356,492),photo("register/amber-evening",362,474,356,492),
-        photo("register/plum-evening",724,474,356,492),
-        mono(47,1048,"20:15  /  ALL THREE FINISHES",26),text(47,1147,"One evening. Three kinds of glass.",49,weight=550,tracking=-1.3),
-        cue(49,1276,"Compare finishes",INK)])
+    # Close on a controlled observation. The three crops use an identical frame and hour.
+    column = 340
+    specimens = []
+    for index, (finish, tint, foreground) in enumerate([
+        ("Ivory", "#E3E8D9", "#253528"), ("Amber", "#D8A56E", "#2E271C"), ("Plum", "#501F36", "#F4F2E9")
+    ]):
+        x = 22 + index * 348
+        specimens.append(group(
+            f"{finish} / 20:15",
+            photo("register/" + finish.lower() + "-evening", x, 495, column, 448),
+            rect(x, 943, column, 106, tint),
+            text(x + 16, 1014, finish, 49, foreground, BRAND, 650, -1.7),
+            specimen_register(finish, x + 216, 970, 101, 50),
+        ))
+    return "".join([
+        rect(0,0,w,h,CHALK),brand(48,86,65),mono(1028,81,"05 / 05",27,INK,"end"),
+        rule(49,109,1031,109,INK,1.7),
+        heading(42,268,"One hour.",178),poetic(44,398,"Three finishes.",142),
+        mono(48,463,"20:15  /  EVENING",29),*specimens,
+        text(49,1158,"Compare finishes",73,INK,BRAND,650,-2.9),
+        rule(49,1193,1030,1193,INK,2),mono(49,1264,"STUDIO COMPARISON",27),mono(1028,1264,"LINK IN PROFILE",27,INK,"end"),
+    ])
+
 
 def masters():
     frames=[
@@ -222,8 +252,8 @@ def masters():
         Master("landscape-ivory",(1200,628),"Landscape","First light picks out the edge of the Ivory shade. Explore Ivory.","Ivory stands beside a reeded window. A cream text panel reads 07:10, First light.","ivory",landscape("ivory")),
         Master("landscape-plum",(1200,628),"Landscape","A shaft of light crosses the wall. Plum holds the last reflection. Explore the finish.","A wine-colored lamp in a grazing beam sits beside the words 20:15, Still warm.","plum",landscape("plum")),
     ]
-    labels=["Borrowed hours. Follow one lamp through the day.","Ivory at 07:10. Light through milk glass.","Amber at 16:40. Gold spills onto stone.","Plum at 20:15. A rim in the dark.","Choose the hour. Compare the three glass finishes in the same evening light."]
-    alts=["An Amber lamp in a high concrete alcove beneath the title Borrowed hours.","Ivory beside a window, paired with a detail of its opal shade and metal collar.","An Amber lamp in afternoon sun, paired with bands of refracted light on stone.","A lamp glows at dusk beside a narrow study of its dark Plum silhouette.","Ivory, Amber and Plum table lamps side by side in evening light."]
+    labels=["Borrowed hours. Follow one lamp through the day.","Ivory at 07:10. Light through milk glass.","Amber at 16:40. Gold spills onto stone.","Plum at 20:15. A rim in the dark.","One hour. Three finishes. Compare Ivory, Amber and Plum at 20:15 using the profile link."]
+    alts=["An Amber lamp in a high concrete alcove beneath the title Borrowed hours.","Ivory beside a window, paired with a detail of its opal shade and metal collar.","An Amber lamp in afternoon sun, paired with bands of refracted light on stone.","A lamp glows at dusk beside a narrow study of its dark Plum silhouette.","Ivory, Amber and Plum stand side by side at 20:15. A ribbed oval with a high, middle or low break identifies each finish. The text reads “Compare finishes.”"]
     for n,(label,alt,finish) in enumerate(zip(labels,alts,["ivory","ivory","amber","plum","plum"]),1):
         frames.append(Master(f"carousel-{n:02d}",(1080,1350),"Carousel",label,alt,finish,carousel(n)))
     return frames
@@ -314,7 +344,7 @@ def write_delivery(frames):
     with (SOCIAL/"placements.csv").open("w",newline="",encoding="utf-8") as f:
         writer=csv.writer(f);writer.writerow(["Placement","File","Caption","Alt or description","Click-through destination","Publishing note"])
         for frame in [*frames,FILM]:
-            mechanism={"Portrait":"Organic feed: use campaign profile link.","Story":"Set the native link sticker beside the printed CTA.","Carousel":"Publish slides 01–05 in order; use campaign profile link.","Film":"Place the native paid CTA below the end card.","Square":"Set the destination on the native paid CTA.","Landscape":"Set the destination on the native paid CTA."}[frame.channel]
+            mechanism={"Portrait":"Organic feed: use campaign profile link.","Story":"Set the native link sticker beside the printed CTA.","Carousel":"Publish slides 01–05 in order. Set this one profile URL for the carousel.","Film":"Place the native paid CTA below the end card.","Square":"Set the destination on the native paid CTA.","Landscape":"Set the destination on the native paid CTA."}[frame.channel]
             writer.writerow([frame.channel,frame.filename+(".mp4" if frame.channel=="Film" else ".jpg"),frame.caption,frame.alt,frame.url,mechanism])
 
 def main():

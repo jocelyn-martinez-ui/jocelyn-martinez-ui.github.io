@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" role="img" aria-labelledby="t d">
+<title id="t">BRUME silhouette study</title><desc id="d">Rough relative proportions traced from the Plum morning comparison plate. The widest shade is approximately 0.86 of overall height. The foot is about 0.58 of shade width.</desc>
+<rect width="700" height="460" fill="#242129"/>
+<g fill="none" stroke="#736773" stroke-width="1"><path d="M67 51h539M67 235h539M67 280h539M67 397h539" stroke-dasharray="3 7"/><path d="M105 51v346m-6-346h12m-12 346h12M183 421h297m-297-6v12m297-12v12"/></g>
+<g fill="none" stroke="#e5d8cb" stroke-width="2.4" stroke-linejoin="round">
+<path d="M183 207c0-86 65-156 149-156s148 70 148 156v3c-35 8-88 10-148 10s-118-3-149-10z"/>
+<path d="M309 217v38m47-38v38M308 254c-40 2-59 16-61 47-2 24-2 48 2 69 3 19 12 25 31 27h101c19-2 30-9 33-26 4-24 3-50 2-69-2-33-24-46-60-48z"/>
+<path d="M272 271c-18 28-13 99-5 116m23-124c-15 20-11 111-7 126m24-131c-12 15-6 124-4 134m17-135v136m20-136v136m15-136c6 22 7 115 2 134m14-130c11 22 11 108 4 129m11-124c17 23 15 98 4 119" stroke="#bda6b1" stroke-width="1.5"/>
+</g><g fill="#e5d8cb" font-family="Arial,sans-serif" font-size="17"><text x="502" y="139">Smooth dome</text><text x="502" y="240">Metal collar</text><text x="502" y="333">Fluted glass</text><text x="331" y="447" text-anchor="middle">Shade width ≈ 0.86 H</text></g>
+<g stroke="#cbb8bd" fill="none"><path d="M452 137h36M357 236h131M414 329h74"/></g></svg>

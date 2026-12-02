@@ -37,6 +37,8 @@ select:disabled{opacity:.67}
 #replay{cursor:pointer;border:0;text-decoration:underline;min-height:44px;padding:0 .4rem}
 .downloads{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1rem}
 .downloads a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.file-download{display:inline-flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+#weight{color:#4c4b54;font:400 .78rem/1.35 var(--br-mono)}
 .test{border-top:1px solid var(--rule);align-items:start;margin:3.5rem 0 4rem;padding-top:2.2rem}
 .test p+p{margin-top:.8rem}
 footer{background:var(--ink);color:var(--paper);font-size:.88rem}

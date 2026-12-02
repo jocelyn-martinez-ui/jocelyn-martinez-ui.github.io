@@ -73,17 +73,19 @@ def reg(x, y, w, h, phase=1, color=INK):
 
 
 @lru_cache(maxsize=None)
-def cropped(name, w, h, px, focus=(.5,.5)):
+def cropped(name, w, h, focus=(.5,.5)):
     with Image.open(PHOTOS / (name+".webp")) as im:
-        size=(px,max(1,round(px*h/w)))
+        # Keep usable source pixels for print without synthesising detail by upsampling.
+        px = max(1, min(round(w * 300 / 25.4), im.width, int(im.height * w / h)))
+        size = (px, max(1, round(px * h / w)))
         frame=ImageOps.fit(im.convert("RGB"),size,method=Image.Resampling.LANCZOS,centering=focus)
         buff=BytesIO()
         frame.save(buff,format="JPEG",quality=81,optimize=True,progressive=False)
     return base64.b64encode(buff.getvalue()).decode("ascii")
 
 
-def photo(name,x,y,w,h,px=660,focus=(.5,.5)):
-    data=cropped(name,w,h,px,focus)
+def photo(name,x,y,w,h,focus=(.5,.5)):
+    data=cropped(name,w,h,focus)
     return (f'<image x="{n(x)}" y="{n(y)}" width="{n(w)}" height="{n(h)}" '
             f'preserveAspectRatio="none" xlink:href="data:image/jpeg;base64,{data}"/>')
 
@@ -132,7 +134,7 @@ def poster():
         rule(35,124,665,124,INK,2),
         text(35,158,"A study in coloured glass",20),
         text(665,158,"Evening edition",19,INK,anchor="end"),
-        photo("hero",-3,181,706,483,900,(.67,.55)),
+        photo("hero",-3,181,706,483,(.67,.55)),
         rect(-3,664,706,389,PLUM),
         text(32,791,"The room",125,PAPER,DISPLAY,track=-1.4),
         text(29,911,"after dark.",125,PAPER,DISPLAY,track=-1.7),
@@ -148,13 +150,12 @@ def brochure():
     a=[rect(-3,-3,303,216,PAPER),
        text(8,13,"BRUME",7,INK,DISPLAY),text(139,12,"Material notes / 01",3.3,INK,MONO,anchor="end"),
        rule(8,17,139,17),text(7.5,39,"Follow the rib.",20,INK,DISPLAY,track=-.15),
-       photo("macro",-3,47,142,89,650,(.52,.51)),
+       photo("macro",-3,47,142,89,(.52,.51)),
        text(8,146,"01  /  The foot",3.4,INK,MONO),
        paras(8,159,["A bright line gathers on each ridge.","The adjacent groove falls into shade.","Moving sideways changes their spacing","in the eye."],4.2,6),
        text(8,201,"BRUME   /   Light register",3.45,MUTED),text(138.5,201,"02",3.5,INK,MONO,anchor="end"),
-       rule(149,0,149,210,LINE,.2),
        text(157,13,"Surface / silhouette",3.55,INK,MONO),text(288,13,"03",3.5,INK,MONO,anchor="end"),rule(157,17,289,17),
-       photo("profile",157,24,143,90,650,(.55,.52)),
+       photo("profile",157,24,143,90,(.55,.52)),
        text(157,130,"Then the dome.",15.8,INK,DISPLAY,track=-.1),
        paras(157,140,["The smooth shade returns a broad highlight.","A narrow metal neck separates the two surfaces."],3.8,5.5),
        rule(157,159,289,159),
@@ -173,7 +174,7 @@ def brochure():
        text(156,16,"BRUME",9,INK,DISPLAY),text(289,14,"Notes / 01",3.5,INK,MONO,anchor="end"),
        rule(156,21,289,21),text(156,48,"A room in",23,INK,DISPLAY,track=-.3),
        text(156,70,"three lights.",23,INK,DISPLAY,track=-.3),
-       photo("collection",148.5,81,151.5,90,620),
+       photo("collection",148.5,81,151.5,90),
        text(157,185,"The table light collection",5.2,INK),
        text(157,198,"Ivory, Amber and Plum",3.6,MUTED)]
     save("brochure-outside",297,210,"BRUME material brochure, outside spread",
@@ -184,24 +185,24 @@ def collateral():
     a=[rect(-3,-3,154,216,PAPER),text(8,17,"BRUME",11,INK,DISPLAY),text(140,15,"BR-02 / IVORY",3.3,INK,MONO,anchor="end"),
        rule(8,22,140,22),text(8,44,"Morning,",20,INK,DISPLAY,track=-.3),
        text(34,64,"held in glass.",20,INK,DISPLAY,track=-.3),
-       photo("still-life",-3,73,154,96,620),
+       photo("still-life",-3,73,154,96),
        text(8,182,"Ivory",8.4,INK,DISPLAY),reg(112,175,27,13,0),
        paras(8,193,["Daylight traces the smooth shade","and breaks into lines on the foot."],4.05,5.9)]
     save("ad-a5",148,210,"BRUME Ivory magazine advertisement","A5 magazine advertisement introducing the Ivory finish in morning light.",a)
-    b=[rect(-3,-3,154,111,INK),photo("shadow",-3,-3,89,111,520,(.52,.5)),
+    b=[rect(-3,-3,154,111,INK),photo("shadow",-3,-3,89,111,(.52,.5)),
        text(93,13,"BRUME",7.8,ACID,DISPLAY),text(94,30,"Material note",3.4,PAPER,MONO),
        text(92.5,53,"A line",12.7,PAPER,DISPLAY),text(92.5,66,"of light.",12.7,PAPER,DISPLAY),
        rule(94,79,141,79,ACID,.38),text(94,89,"Ribbed glass",3.8,PAPER),text(94,97,"Collection 01",3.45,PAPER)]
     save("postcard-a6",148,105,"A line of light. BRUME A6 postcard","A horizontal shadow photograph paired with a short product introduction on the right.",b)
     c=[rect(-3,-3,111,154,PAPER),text(7,13,"BRUME",8,INK,DISPLAY),text(98,12,"Object card",3.3,INK,MONO,anchor="end"),
        rule(7,17,98,17),text(7,36,"At arm’s length.",13.3,INK,DISPLAY),
-       photo("detail",7,43,91,51,450,(.5,.55)),text(7,105,"01  /  Neck and foot",3.65,INK,MONO),
+       photo("detail",7,43,91,51,(.5,.55)),text(7,105,"01  /  Neck and foot",3.65,INK,MONO),
        paras(7,117,["A narrow metal band meets the glass","just above the first flute. The straight","edge makes the curve easier to see."],3.8,5.8),
        rule(7,138,98,138),text(98,144,"Form study   /   01",3.1,INK,MONO,anchor="end")]
     save("insert-a6",105,148,"BRUME form card","A6 insert explaining the visual junction between the metal neck and the glass foot.",c)
     d=[rect(-3,-3,216,303,PAPER),text(11,18,"BRUME",10,INK,DISPLAY),text(198,16,"Collection 01 / Material sheet",3.65,INK,MONO,anchor="end"),
        rule(11,23,199,23),text(11,47,"Table light",22,INK,DISPLAY,track=-.2),text(199,43,"Finish index",5,INK,anchor="end"),
-       photo("collection",11,56,188,92,690),
+       photo("collection",11,56,188,92),
        text(11,161,"Form",7,INK,DISPLAY),
        paras(65,157.5,["A polished-looking dome and a vertically ribbed glass foot","join at a short metal neck."],4,6),rule(11,173,199,173),
        text(11,182,"Edition",3.55,INK,MONO),text(70,182,"Surface",3.55,INK,MONO),text(164,182,"Identifier",3.55,INK,MONO)]

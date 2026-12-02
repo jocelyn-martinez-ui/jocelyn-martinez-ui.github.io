@@ -1,32 +1,28 @@
-# Borrowed hours. / Display advertising
+# Borrowed hours. Display handoff
 
-Open `index.html` to inspect the seven placements at their actual CSS-pixel sizes. Choose **Fit to width** on narrow screens. A media buyer can use `delivery.csv` to associate each JPG or GIF with its own landing URL. A JPG or GIF file alone cannot carry a click target.
+Open index.html to inspect all seven placements in native CSS pixels. At a narrow width, scroll inside the wide ad or choose Fit to width. The priority executions open directly at [?size=300x250](index.html?size=300x250#proof), [?size=728x90](index.html?size=728x90#proof) and [?size=320x50&mode=html](index.html?size=320x50&mode=html#proof). The 300 × 250 C still replaces only the photograph. The [media plan](media-plan.md) connects creative jobs to testable hypotheses. The [delivery sheet](delivery.csv) contains measured bytes, master paths and per-format destinations.
 
-## Delivery
+## Production files
 
-| Placement | Lead treatment | Executions |
-|---|---|---|
-| 300 × 250 | Plum, photograph cut by a time ticket | A and B in JPG, GIF and HTML5 |
-| 728 × 90 | Amber, horizontal sequence with a dedicated action field | A and B in JPG, GIF and HTML5 |
-| 300 × 600 | Ivory, stacked headline and windowsill portrait | A and B in JPG, GIF and HTML5 |
-| 320 × 50 | Ivory, close-cut miniature and a compact verb | JPG |
-| 336 × 280 | Amber, vertical image paired with an observation | JPG |
-| 160 × 600 | Plum, tall glass silhouette and a low time stamp | JPG |
-| 970 × 250 | Three finished lamps shown side by side | JPG |
+| Location | Contents |
+| --- | --- |
+| artwork/ | Individual editable SVGs with live copy, named groups, embedded fonts and embedded image crops. Optical ribs are vector paths. These are exchange masters. |
+| exports/ | Native-size RGB JPGs and single-pass GIFs. Enter each raster asset’s destination in the buying platform. Use the JPG as its reduced-motion or static backup. A standalone GIF cannot detect a viewer’s motion preference. |
+| html5/ | Browser proofs and separate ZIPs for trafficking. Each ZIP contains index.html, final.jpg and opening.jpg. All fonts have been rasterized in the ZIP. The clickTag variable supports the destination override. The HTML honors reduced motion and native keyboard activation. |
+| source/layouts.py | Baseline positions, crop anchors, original optical drawing, typography and copy. |
+| source/build.py | SVG, JPG, GIF, relative-asset HTML5, weights, trafficking sheet and offline kit generation. |
+| test-dashboard.csv | Spreadsheet-ready empty reporting grid with formulas. |
 
-**Static** — native-size RGB JPGs are in `exports/`.  
-**Animated** — the GIFs play one reveal and hold a readable last frame. The first frame contains the headline and action.  
-**HTML5** — traffic one ZIP from `html5/` for each size and variant. Each ZIP includes an entry `index.html`, font notices, inline size metadata, and one overridable global `clickTag`. The media stays inside the file. Native link activation supports keyboard input. A reduced-motion preference shows the final image immediately.  
-**Editable artwork** — `artwork/` holds one SVG per layout and headline. Photography and subsetted fonts are embedded. Copy, colored shapes, time labels, and image layers remain separate. The master font families are DM Sans, DM Serif Display, Barlow Condensed and IBM Plex Mono. Font availability and SVG text interpretation vary by design editor.
+## Design decisions
 
-## Headline test
+The earlier 320 × 50 carried a ten-pixel product label and the action “Explore.” The revised strip spends one line on the product and one fixed block on “Compare finishes.” An afternoon-to-morning wipe stays inside Ivory’s image. The 728 × 90 keeps Amber’s dome visible while a second window moves from a cast shadow into the ribs. The 300 × 250 holds time and the signature register in a Plum margin to free the product silhouette from overlays. Versions A and B retain the previous headline test. Version C holds A’s copy and layout fixed and changes only the image.
 
-Randomize A (“Borrowed hours.”) and B (“Three finishes.”) evenly within the same size, audience, placement and media type. All other artwork and the chosen finish remain fixed within a pair. Use the exported URL in the trafficking sheet. Only the variant in `utm_content` changes between destinations for the same size.
-
-The primary proposed outcome is the fraction of landing sessions in which the visitor first changes the finish. Read alongside CTR and saves per landing session. A may make more people curious enough to visit. B may prepare more visitors to use the comparison. This concept includes no paid-media results.
+The 300 × 600, 336 × 280, 160 × 600 and 970 × 250 retain their independently composed artwork. The 300 × 600 motion was re-encoded along with the other moving units. Earlier GIF transitions included 80–120 ms frames. Current GIF frames remain visible for at least 250 ms. The complete ad remains on screen after the one-pass effect. Final platform approval is open.
 
 ## Edit and rebuild
 
-Edit positions, crops, line breaks and copy in `source/layouts.py`. Text coordinates are baseline references. Run `python source/build.py` with Python 3.10+, Pillow, fontTools and Brotli. `build.py` uses the original BRUME plates and website fonts when run from the portfolio checkout. The downloadable kit also includes these inputs under `source/assets/` for offline rebuilding. The finished files are static and can be viewed without Python.
+Use Python 3.10 or newer, Pillow, fontTools and Brotli. Run python source/build.py from the unpacked kit or the checkout. In the repository, images and fonts resolve to the existing BRUME plates and licensed portfolio typefaces. The kit includes source/assets for offline use. Preserve the folder structure when opening HTML5 proofs. A byte-for-byte rebuild can vary with fontTools, Pillow and ZIP timestamps.
 
-Photography comes from Jocelyn Martinez’s BRUME lighting concept. The original project identifies its product photographs as AI-generated. The three times are editorial scene settings. The compared product is an unmanufactured concept.
+DM Sans carries the wordmark and actions, Barlow Condensed the campaign headlines, DM Serif Display the time ticket and IBM Plex Mono the finish metadata. Where an editor cannot use embedded SVG fonts, install those families before editing and compare to the supplied JPG. For a manual exercise, duplicate the 320 × 50 SVG, alter the CTA label, adjust optical spacing, export once at 1× and inspect without zoom. Save your own dated revision and describe the decision.
+
+The underlying product photographs belong to the existing BRUME concept project and are identified there as AI-assisted. The new ad layouts, register section, rendering code and automation are assistant-authored proposals. Personal manual edits, trafficking, audience response and stakeholder sign-off require separate evidence.

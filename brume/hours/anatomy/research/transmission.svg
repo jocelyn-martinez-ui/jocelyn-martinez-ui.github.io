@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="title description">
+  <title id="title">Transmitted register</title>
+  <desc id="description">A single horizontal band displaces a field of wine, amber and opal flutes. Fine lines diverge from its right edge. BRUME, Plum, 20:15.</desc>
+  <defs>
+    <linearGradient id="ground" x2=".87" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1c131b"/><stop offset=".60" stop-color="#421c31"/><stop offset="1" stop-color="#28121f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop stop-color="#290e19"/><stop offset=".23" stop-color="#772c40"/>
+      <stop offset=".36" stop-color="#bf634b"/><stop offset=".44" stop-color="#f6d2a1"/>
+      <stop offset=".48" stop-color="#522035"/><stop offset=".67" stop-color="#301424"/>
+      <stop offset=".86" stop-color="#744050"/><stop offset="1" stop-color="#36152b"/>
+    </linearGradient>
+    <linearGradient id="band" x2="100%" y2="0%">
+      <stop stop-color="#603047"/><stop offset=".35" stop-color="#ed956c"/><stop offset=".58" stop-color="#f2d8ae"/>
+      <stop offset=".76" stop-color="#a44241"/><stop offset="1" stop-color="#5d273a"/>
+    </linearGradient>
+    <linearGradient id="incidence" x2="100%" y2="0%">
+      <stop stop-color="#f0ded0" stop-opacity="0"/><stop offset="1" stop-color="#f0ded0" stop-opacity=".8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#ground)"/>
+  <!-- A wide window is interrupted by one narrow band of glass. -->
+  <g id="incident-field" fill="none" stroke="url(#incidence)">
+    <path d="M0 250 L150 220 H330" stroke-width="1.00"/>
+    <path d="M0 262 L150 232 H330" stroke-width="1.35"/>
+    <path d="M0 274 L150 244 H330" stroke-width="1.70"/>
+    <path d="M0 286 L150 256 H330" stroke-width="1.00"/>
+    <path d="M0 298 L150 268 H330" stroke-width="1.35"/>
+    <path d="M0 310 L150 280 H330" stroke-width="1.70"/>
+    <path d="M0 322 L150 292 H330" stroke-width="1.00"/>
+    <path d="M0 334 L150 304 H330" stroke-width="1.35"/>
+  </g>
+  <g id="body" transform="translate(145 55)">
+    <ellipse cx="238" cy="211" rx="223" ry="164" fill="url(#glass)"/>
+    <g id="vertical-flutes" fill="none">
+      <path d="M19.00 180.45V184 M19.00 230V241.55" stroke="#f8d8b6" stroke-width="1.40" opacity="0.77"/>
+      <path d="M28.50 184V230" stroke="#fbe5bf" stroke-width="1.96" opacity="0.77"/>
+      <path d="M25.18 162.62V184 M25.18 230V259.38" stroke="#f8d8b6" stroke-width="1.53" opacity="0.76"/>
+      <path d="M34.68 184V230" stroke="#fbe5bf" stroke-width="2.14" opacity="0.76"/>
+      <path d="M32.33 148.38V184 M32.33 230V273.62" stroke="#f8d8b6" stroke-width="1.66" opacity="0.73"/>
+      <path d="M41.83 184V230" stroke="#fbe5bf" stroke-width="2.32" opacity="0.73"/>
+      <path d="M39.91 136.59V184 M39.91 230V285.41" stroke="#f8d8b6" stroke-width="1.79" opacity="0.68"/>
+      <path d="M49.41 184V230" stroke="#fbe5bf" stroke-width="2.50" opacity="0.68"/>
+      <path d="M47.78 126.45V184 M47.78 230V295.55" stroke="#f8d8b6" stroke-width="1.91" opacity="0.62"/>
+      <path d="M57.28 184V230" stroke="#fbe5bf" stroke-width="2.68" opacity="0.62"/>
+      <path d="M55.87 117.52V184 M55.87 230V304.48" stroke="#f8d8b6" stroke-width="2.04" opacity="0.55"/>
+      <path d="M65.37 184V230" stroke="#fbe5bf" stroke-width="2.85" opacity="0.55"/>
+      <path d="M64.14 109.55V184 M64.14 230V312.45" stroke="#f8d8b6" stroke-width="2.16" opacity="0.48"/>
+      <path d="M73.64 184V230" stroke="#fbe5bf" stroke-width="3.02" opacity="0.48"/>
+      <path d="M72.57 102.37V184 M72.57 230V319.63" stroke="#f8d8b6" stroke-width="2.27" opacity="0.40"/>
+      <path d="M82.07 184V230" stroke="#fbe5bf" stroke-width="3.18" opacity="0.40"/>
+      <path d="M81.12 95.86V184 M81.12 230V326.14" stroke="#f8d8b6" stroke-width="2.39" opacity="0.34"/>
+      <path d="M90.62 184V230" stroke="#fbe5bf" stroke-width="3.34" opacity="0.34"/>
+      <path d="M89.80 89.95V184 M89.80 230V332.05" stroke="#f8d8b6" stroke-width="2.50" opacity="0.28"/>
+      <path d="M99.30 184V230" stroke="#fbe5bf" stroke-width="3.49" opacity="0.28"/>
+      <path d="M98.58 84.56V184 M98.58 230V337.44" stroke="#f8d8b6" stroke-width="2.60" opacity="0.24"/>
+      <path d="M108.08 184V230" stroke="#fbe5bf" stroke-width="3.64" opacity="0.24"/>
+      <path d="M107.47 79.65V184 M107.47 230V342.35" stroke="#f8d8b6" stroke-width="2.70" opacity="0.22"/>
+      <path d="M116.97 184V230" stroke="#fbe5bf" stroke-width="3.78" opacity="0.22"/>
+      <path d="M116.44 75.19V184 M116.44 230V346.81" stroke="#f8d8b6" stroke-width="2.79" opacity="0.22"/>
+      <path d="M125.94 184V230" stroke="#fbe5bf" stroke-width="3.90" opacity="0.22"/>
+      <path d="M125.49 71.13V184 M125.49 230V350.87" stroke="#f8d8b6" stroke-width="2.87" opacity="0.24"/>
+      <path d="M134.99 184V230" stroke="#fbe5bf" stroke-width="4.02" opacity="0.24"/>
+      <path d="M134.62 67.46V184 M134.62 230V354.54" stroke="#f8d8b6" stroke-width="2.95" opacity="0.28"/>
+      <path d="M144.12 184V230" stroke="#fbe5bf" stroke-width="4.13" opacity="0.28"/>
+      <path d="M143.82 64.16V184 M143.82 230V357.84" stroke="#f8d8b6" stroke-width="3.02" opacity="0.34"/>
+      <path d="M153.32 184V230" stroke="#fbe5bf" stroke-width="4.23" opacity="0.34"/>
+      <path d="M153.09 61.20V184 M153.09 230V360.80" stroke="#f8d8b6" stroke-width="3.09" opacity="0.40"/>
+      <path d="M162.59 184V230" stroke="#fbe5bf" stroke-width="4.32" opacity="0.40"/>
+      <path d="M162.43 58.59V184 M162.43 230V363.41" stroke="#f8d8b6" stroke-width="3.14" opacity="0.48"/>
+      <path d="M171.93 184V230" stroke="#fbe5bf" stroke-width="4.40" opacity="0.48"/>
+      <path d="M171.82 56.30V184 M171.82 230V365.70" stroke="#f8d8b6" stroke-width="3.19" opacity="0.55"/>
+      <path d="M181.32 184V230" stroke="#fbe5bf" stroke-width="4.47" opacity="0.55"/>
+      <path d="M181.27 54.33V184 M181.27 230V367.67" stroke="#f8d8b6" stroke-width="3.23" opacity="0.62"/>
+      <path d="M190.77 184V230" stroke="#fbe5bf" stroke-width="4.52" opacity="0.62"/>
+      <path d="M190.78 52.67V184 M190.78 230V369.33" stroke="#f8d8b6" stroke-width="3.26" opacity="0.68"/>
+      <path d="M200.28 184V230" stroke="#fbe5bf" stroke-width="4.56" opacity="0.68"/>
+      <path d="M200.34 51.33V184 M200.34 230V370.67" stroke="#f8d8b6" stroke-width="3.28" opacity="0.73"/>
+      <path d="M209.84 184V230" stroke="#fbe5bf" stroke-width="4.60" opacity="0.73"/>
+      <path d="M209.95 50.29V184 M209.95 230V371.71" stroke="#f8d8b6" stroke-width="3.30" opacity="0.76"/>
+      <path d="M219.45 184V230" stroke="#fbe5bf" stroke-width="4.61" opacity="0.76"/>
+      <path d="M219.61 49.55V184 M219.61 230V372.45" stroke="#f8d8b6" stroke-width="3.30" opacity="0.77"/>
+      <path d="M229.11 184V230" stroke="#fbe5bf" stroke-width="4.62" opacity="0.77"/>
+      <path d="M229.31 49.12V184 M229.31 230V372.88" stroke="#f8d8b6" stroke-width="3.30" opacity="0.76"/>
+      <path d="M238.81 184V230" stroke="#fbe5bf" stroke-width="4.61" opacity="0.76"/>
+      <path d="M239.06 49.00V184 M239.06 230V373.00" stroke="#f8d8b6" stroke-width="3.28" opacity="0.73"/>
+      <path d="M248.56 184V230" stroke="#fbe5bf" stroke-width="4.60" opacity="0.73"/>
+      <path d="M248.85 49.19V184 M248.85 230V372.81" stroke="#f8d8b6" stroke-width="3.26" opacity="0.68"/>
+      <path d="M258.35 184V230" stroke="#fbe5bf" stroke-width="4.56" opacity="0.68"/>
+      <path d="M258.68 49.70V184 M258.68 230V372.30" stroke="#f8d8b6" stroke-width="3.23" opacity="0.62"/>
+      <path d="M268.18 184V230" stroke="#fbe5bf" stroke-width="4.52" opacity="0.62"/>
+      <path d="M268.56 50.53V184 M268.56 230V371.47" stroke="#f8d8b6" stroke-width="3.19" opacity="0.55"/>
+      <path d="M278.06 184V230" stroke="#fbe5bf" stroke-width="4.47" opacity="0.55"/>
+      <path d="M278.47 51.69V184 M278.47 230V370.31" stroke="#f8d8b6" stroke-width="3.14" opacity="0.48"/>
+      <path d="M287.97 184V230" stroke="#fbe5bf" stroke-width="4.40" opacity="0.48"/>
+      <path d="M288.42 53.20V184 M288.42 230V368.80" stroke="#f8d8b6" stroke-width="3.09" opacity="0.40"/>
+      <path d="M297.92 184V230" stroke="#fbe5bf" stroke-width="4.32" opacity="0.40"/>
+      <path d="M298.41 55.06V184 M298.41 230V366.94" stroke="#f8d8b6" stroke-width="3.02" opacity="0.34"/>
+      <path d="M307.91 184V230" stroke="#fbe5bf" stroke-width="4.23" opacity="0.34"/>
+      <path d="M308.43 57.29V184 M308.43 230V364.71" stroke="#f8d8b6" stroke-width="2.95" opacity="0.28"/>
+      <path d="M317.93 184V230" stroke="#fbe5bf" stroke-width="4.13" opacity="0.28"/>
+      <path d="M318.49 59.92V184 M318.49 230V362.08" stroke="#f8d8b6" stroke-width="2.87" opacity="0.24"/>
+      <path d="M327.99 184V230" stroke="#fbe5bf" stroke-width="4.02" opacity="0.24"/>
+      <path d="M328.58 62.97V184 M328.58 230V359.03" stroke="#f8d8b6" stroke-width="2.79" opacity="0.22"/>
+      <path d="M338.08 184V230" stroke="#fbe5bf" stroke-width="3.90" opacity="0.22"/>
+      <path d="M338.70 66.46V184 M338.70 230V355.54" stroke="#f8d8b6" stroke-width="2.70" opacity="0.22"/>
+      <path d="M348.20 184V230" stroke="#fbe5bf" stroke-width="3.78" opacity="0.22"/>
+      <path d="M348.85 70.43V184 M348.85 230V351.57" stroke="#f8d8b6" stroke-width="2.60" opacity="0.24"/>
+      <path d="M358.35 184V230" stroke="#fbe5bf" stroke-width="3.64" opacity="0.24"/>
+      <path d="M359.04 74.94V184 M359.04 230V347.06" stroke="#f8d8b6" stroke-width="2.50" opacity="0.28"/>
+      <path d="M368.54 184V230" stroke="#fbe5bf" stroke-width="3.49" opacity="0.28"/>
+      <path d="M369.26 80.03V184 M369.26 230V341.97" stroke="#f8d8b6" stroke-width="2.39" opacity="0.34"/>
+      <path d="M378.76 184V230" stroke="#fbe5bf" stroke-width="3.34" opacity="0.34"/>
+      <path d="M379.50 85.79V184 M379.50 230V336.21" stroke="#f8d8b6" stroke-width="2.27" opacity="0.40"/>
+      <path d="M389.00 184V230" stroke="#fbe5bf" stroke-width="3.18" opacity="0.40"/>
+      <path d="M389.78 92.31V184 M389.78 230V329.69" stroke="#f8d8b6" stroke-width="2.16" opacity="0.48"/>
+      <path d="M399.28 184V230" stroke="#fbe5bf" stroke-width="3.02" opacity="0.48"/>
+      <path d="M400.08 99.73V184 M400.08 230V322.27" stroke="#f8d8b6" stroke-width="2.04" opacity="0.55"/>
+      <path d="M409.58 184V230" stroke="#fbe5bf" stroke-width="2.85" opacity="0.55"/>
+      <path d="M410.41 108.25V184 M410.41 230V313.75" stroke="#f8d8b6" stroke-width="1.91" opacity="0.62"/>
+      <path d="M419.91 184V230" stroke="#fbe5bf" stroke-width="2.68" opacity="0.62"/>
+      <path d="M420.77 118.18V184 M420.77 230V303.82" stroke="#f8d8b6" stroke-width="1.79" opacity="0.68"/>
+      <path d="M430.27 184V230" stroke="#fbe5bf" stroke-width="2.50" opacity="0.68"/>
+      <path d="M431.15 130.04V184 M431.15 230V291.96" stroke="#f8d8b6" stroke-width="1.66" opacity="0.73"/>
+      <path d="M440.65 184V230" stroke="#fbe5bf" stroke-width="2.32" opacity="0.73"/>
+      <path d="M441.56 144.85V184 M441.56 230V277.15" stroke="#f8d8b6" stroke-width="1.53" opacity="0.76"/>
+      <path d="M451.06 184V230" stroke="#fbe5bf" stroke-width="2.14" opacity="0.76"/>
+      <path d="M452.00 165.44V184 M452.00 230V256.56" stroke="#f8d8b6" stroke-width="1.40" opacity="0.77"/>
+      <path d="M461.50 184V230" stroke="#fbe5bf" stroke-width="1.96" opacity="0.77"/>
+    </g>
+    <path d="M12 184H461V187H12Z M12 228H461V231H12Z" fill="url(#band)" opacity=".65"/>
+  </g>
+  <g id="transmitted-field" fill="none" stroke="#e0a287">
+    <path d="M603 243.00 C660 243.00 735 124.00 800 110.00" stroke-width="0.80" opacity="0.33"/>
+    <path d="M603 245.55 C660 245.55 735 143.30 800 129.30" stroke-width="1.20" opacity="0.42"/>
+    <path d="M603 248.10 C660 248.10 735 162.60 800 148.60" stroke-width="1.60" opacity="0.49"/>
+    <path d="M603 250.65 C660 250.65 735 181.90 800 167.90" stroke-width="2.00" opacity="0.56"/>
+    <path d="M603 253.20 C660 253.20 735 201.20 800 187.20" stroke-width="0.80" opacity="0.62"/>
+    <path d="M603 255.75 C660 255.75 735 220.50 800 206.50" stroke-width="1.20" opacity="0.66"/>
+    <path d="M603 258.30 C660 258.30 735 239.80 800 225.80" stroke-width="1.60" opacity="0.69"/>
+    <path d="M603 260.85 C660 260.85 735 259.10 800 245.10" stroke-width="2.00" opacity="0.71"/>
+    <path d="M603 263.40 C660 263.40 735 278.40 800 264.40" stroke-width="0.80" opacity="0.71"/>
+    <path d="M603 265.95 C660 265.95 735 297.70 800 283.70" stroke-width="1.20" opacity="0.69"/>
+    <path d="M603 268.50 C660 268.50 735 317.00 800 303.00" stroke-width="1.60" opacity="0.66"/>
+    <path d="M603 271.05 C660 271.05 735 336.30 800 322.30" stroke-width="2.00" opacity="0.62"/>
+    <path d="M603 273.60 C660 273.60 735 355.60 800 341.60" stroke-width="0.80" opacity="0.56"/>
+    <path d="M603 276.15 C660 276.15 735 374.90 800 360.90" stroke-width="1.20" opacity="0.49"/>
+    <path d="M603 278.70 C660 278.70 735 394.20 800 380.20" stroke-width="1.60" opacity="0.42"/>
+  </g>
+  <g id="caption" font-family="Arial,Helvetica,sans-serif" fill="#f6ead9">
+    <text x="40" y="49" font-size="24" font-weight="700" letter-spacing="-.7">BRUME</text>
+    <text x="760" y="49" text-anchor="end" font-size="18">Plum</text>
+    <text x="39" y="496" font-size="40" letter-spacing="-2">Transmitted register</text>
+    <text x="760" y="496" text-anchor="end" font-size="28">20:15</text>
+  </g>
+</svg>

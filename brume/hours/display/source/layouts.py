@@ -1,7 +1,10 @@
 """Native-pixel artwork for Borrowed hours. Text coordinates are baselines."""
+from math import sin, pi, sqrt
+
 INK, PAPER, SIGNAL, MULBERRY = "#151523", "#F5F4EE", "#D8F36A", "#392536"
 QUIET = "#CDD0CF"
 PRIMARY = {"300x250", "728x90", "300x600"}
+MOTION = PRIMARY | {"320x50"}
 EDITIONS = {"300x250":"plum","728x90":"amber","300x600":"ivory","320x50":"ivory",
             "336x280":"amber","160x600":"plum","970x250":"ivory"}
 FORMATS = list(EDITIONS)
@@ -14,6 +17,45 @@ def type_(name,x,y,copy,font,size,color,tracking=0):
 
 def photo(name,x,y,w,h,src,focus=(.5,.5),intro=None):
     return dict(kind="photo",name=name,x=x,y=y,w=w,h=h,src=src,focus=focus,intro=intro)
+
+def register(name, x, y, width, height, finish, color, count=13):
+    """An elliptical field of ribs interrupted at the edition's signature height."""
+    band = {"ivory":.32, "amber":.51, "plum":.68}[finish]
+    offset = width * .045
+    segments = []
+    for index in range(count):
+        t = (index + .5) / count
+        left = x + t * (width - offset)
+        radius = .5 * sqrt(1 - (2*t - 1)**2)
+        top, bottom = y + height*(.5-radius), y + height*(.5+radius)
+        split, end = y + height*band, y + height*(band+.13)
+        for a,b,move in [(top,min(bottom,split),0),
+                         (max(top,split),min(bottom,end),offset),
+                         (max(top,end),bottom,0)]:
+            if b > a: segments.append((round(left+move,2),round(a,2),round(b,2)))
+    return dict(kind="register", name=name, x=x, y=y, segments=segments,
+                color=color, stroke=max(.75, width/(count*2.25)))
+
+def plum_section():
+    # A magnified rib field. Each independently drawn rib takes the same angled cut.
+    left, top, width, height = 90, 0, 210, 159
+    groups = [field("Plum optical study ground",left,top,width,height,"#542F43")]
+    for name,color,stroke,highlight_offset in [
+            ("Rib shadows","#362435",5.0,0), ("Light passing through glass","#BC8590",2.2,2.8),
+            ("Bright edge","#F0C4BB",.9,4.4)]:
+        segments = []
+        for index in range(23):
+            fraction = (index + .45) / 23
+            x = left + width*(fraction**1.12) + highlight_offset
+            if x >= left+width-2: continue
+            rise = sin(pi*fraction)
+            split = 41 + 58*fraction - 13*rise
+            end = split + 22 + 6*rise
+            middle = min(left+width-2, x+2+4*rise)
+            segments.extend([(x,0,split),(middle,split,end),(x,end,height)])
+        groups.append(dict(kind="register", name=name, x=left, y=top,
+                           segments=segments, color=color, stroke=stroke))
+    return groups
 
 def brand(x,y,sz,color):
     return type_("BRUME wordmark",x,y,"BRUME","brand",sz,color,-sz*.072)
@@ -34,22 +76,31 @@ def button(x,y,w,h,copy="Compare finishes"):
 
 def create(key, variant="a"):
     w,h=map(int,key.split("x"))
-    lines=["Borrowed","hours."] if variant=="a" else ["Three","finishes."]
+    lines=["Three","finishes."] if variant=="b" else ["Borrowed","hours."]
     title=" ".join(lines)
     if key=="300x250":
-        return [field("Ink ground",0,0,w,h,INK),
-            photo("Plum evening plate",0,0,300,157,"plates/hero",(.70,.59),"plates/evening"),
-            field("Masthead strip",0,0,94,25,INK), brand(8,18,19,PAPER),
-            field("Clock field",0,112,106,45,MULBERRY),time(9,146,"20:15",38,PAPER),
-            headline(11,196,title,41,PAPER),meta(12,228,"PLUM GLASS",11,PAPER),
-            *button(165,205,123,32)]
+        image = [photo("Plum in the evening beam",90,0,210,159,"plates/hero",(.87,.62),
+                       "plates/evening")]
+        if variant=="c":
+            image = plum_section()
+        return [field("Warm paper",0,0,w,h,PAPER),
+            field("Plum specimen margin",0,0,90,159,MULBERRY), *image,
+            brand(10,25,21,PAPER),
+            register("Plum light register",12,48,61,38,"plum","#E5B3BA"),
+            meta(11,114,"PLUM",12,PAPER), time(10,145,"20:15",24,PAPER),
+            headline(11,201,title,46,INK),
+            type_("Product",13,233,"Glass table light","sans",14,INK),
+            *button(159,212,130,31)]
     if key=="728x90":
-        return [field("Ink ground",0,0,w,h,INK),field("Masthead ground",0,0,108,90,PAPER),
-            brand(10,42,29,INK),meta(11,65,"LIGHTING",11,INK),
-            photo("Amber afternoon plate",108,0,171,90,"plates/afternoon",(.72,.58),"plates/shadow"),
-            headline(296,46,title,45,PAPER),meta(297,70,"16:40  /  AMBER GLASS",11,SIGNAL),
-            field("Action ground",567,0,161,90,SIGNAL),
-            type_("Action label",581,51,"Compare finishes","sans",16,INK)]
+        return [field("Warm paper",0,0,w,h,PAPER),
+            photo("Amber table light",0,0,173,90,"plates/afternoon",(.73,.63)),
+            photo("Ribbed foot / transmitted light",175,0,85,90,"plates/macro",(.65,.55),
+                  "plates/shadow"),
+            brand(276,27,22,INK),meta(364,25,"GLASS TABLE LIGHT",11,INK),
+            headline(274,73,title,43,INK),
+            meta(563,27,"AMBER  /  16:40",12,INK),
+            field("Action ground",558,40,154,36,SIGNAL),
+            type_("Action label",573,63,"Compare finishes","sans",15,INK)]
     if key=="300x600":
         return [field("Ink ground",0,0,w,h,INK),
             brand(16,37,31,PAPER),meta(237,32,"BR-02",12,SIGNAL),
@@ -62,10 +113,14 @@ def create(key, variant="a"):
             type_("Sensory observation",16,531,"window in its curve.","sans",17,PAPER),
             *button(16,550,139,35)]
     if key=="320x50":
-        return [field("Paper ground",0,0,w,h,PAPER),brand(6,24,19,INK),meta(7,40,"07:10",10,INK),
-            photo("Ivory miniature",72,0,63,50,"register/ivory-morning",(.50,.58)),
-            headline(142,23,"Ivory at dawn.",22,INK),type_("Product",143,40,"Glass table light","sans",10.5,INK),
-            field("Action ground",259,0,61,50,SIGNAL),type_("Action label",265,30,"Explore","sans",13,INK)]
+        return [field("Warm paper",0,0,w,h,PAPER),
+            photo("Ivory / matched room",0,0,63,50,"register/ivory-morning",(.50,.58),
+                  "register/ivory-afternoon"),
+            brand(71,22,19,INK),
+            register("Ivory light register",139,9,23,12,"ivory","#54584F",8),
+            type_("Product",71,40,"Ivory glass table light","sans",12.5,INK),
+            field("Action ground",205,0,115,50,SIGNAL),
+            type_("Action label",212,30,"Compare finishes","sans",12.3,INK)]
     if key=="336x280":
         return [field("Paper ground",0,0,w,h,PAPER),brand(13,29,25,INK),meta(258,24,"16:40",14,INK),
             photo("Amber in a window recess",0,40,158,205,"plates/afternoon",(.68,.61)),
