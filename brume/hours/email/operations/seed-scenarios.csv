@@ -1,0 +1,8 @@
+id,label,consent,opt_in_day,visit_day,return_day,save_day,unsubscribe_day,hard_bounce_day,variant
+"P01","New subscriber → engaged → returning","true","0","1","4","","","","A"
+"P02","New subscriber, no visit","true","0","","","","","","B"
+"P03","Saved study before return","true","0","1","4","3","","","B"
+"P04","Unsubscribed on day 1","true","0","1","4","","1","","A"
+"P05","No consent","false","0","1","4","","","","B"
+"P06","Hard bounce on day 1","true","0","1","4","","","1","A"
+"P07","Engaged, no return","true","0","1","","","","","B"

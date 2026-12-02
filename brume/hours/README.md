@@ -14,6 +14,7 @@ A self-initiated commercial lighting campaign for Jocelyn Martinez’s portfolio
 | [Campaign destination](./) | Nine finish and light combinations, independent controls and PNG study-card export |
 | [Direction studies](directions/) | Three editable campaign plates and seven linked research references |
 | [Paid display](display/) | Seven native placements, A/B headline tests, layered SVGs, JPGs, GIFs, traffickable HTML5 ZIPs and delivery sheet |
+| [Lifecycle operations](email/operations/) | Consent-aware journey simulator, segmentation, synthetic reporting and ESP setup protocol; no live sends |
 | [Email series](email/) | Three responsive HTML letters, six mobile/desktop proofs, subject lines, preheaders, reusable source modules and ESP handoff |
 | [Social and motion](social/) | Thirteen static placements, a 12-second vertical film, captions, placement URLs and editable sources |
 | [Design system](design/) | Original .fig with 29 editable artboards; [three native review masters and readback](anatomy/design-source/) |

@@ -1,0 +1,6 @@
+evidence,stage,variant,sent,bounced,opens,clicks,conversions,unsubs
+SYNTHETIC_DEMO,launch,A,200,4,82,28,8,2
+SYNTHETIC_DEMO,launch,B,200,5,91,34,10,3
+SYNTHETIC_DEMO,discovery,A,75,1,35,15,6,1
+SYNTHETIC_DEMO,discovery,B,75,0,39,20,8,1
+SYNTHETIC_DEMO,conversion,A,60,1,29,17,9,1
