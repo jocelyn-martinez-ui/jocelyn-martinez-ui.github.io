@@ -7,7 +7,6 @@ inside the master uses millimetres. Digital proof colours use sRGB equivalents.
 from __future__ import annotations
 
 import base64
-import math
 import os
 from pathlib import Path
 import subprocess
@@ -142,21 +141,13 @@ def offset_guide(outline):
     return "M" + "L".join(f"{number(x)} {number(y)}" for x,y in ring.GetPoints()) + "Z"
 
 
-def register(x, y, width, height, phase=.59, colour=WINE, count=22):
-    # Same asymmetric rib density, ellipse and interrupted band as the BRUME label family.
-    strokes = []
-    for i in range(count):
-        t = i/(count-1)
-        u = .035 + .9 * (.55*t+.45*t**1.5)
-        radius = math.sqrt(max(0, 1-((u-.49)/.51)**2))
-        a, b = .5-.49*radius, .5+.49*radius
-        for top, bottom, delta in [(a, min(b,phase), 0), (max(a,phase), min(b,phase+.12), .036),
-                                   (max(a,phase+.12), b, 0)]:
-            if bottom > top:
-                px = number(x+width*(u+delta))
-                weight = number(width*(.008+.003*math.sin(math.pi*t)**2))
-                strokes.append(line(px,number(y+height*top),px,number(y+height*bottom),colour,weight))
-    return "".join(strokes)
+def register(x, y, width, height, finish="plum", colour=WINE):
+    """Use the same 21-rib vector path as the campaign, including its edition-specific break."""
+    master = ET.parse(HERE.parent / "identity" / (finish + ".svg"))
+    drawing = master.find(SVG + "path")
+    return (f'<g transform="translate({x} {y}) scale({width/216:.6f} {height/100:.6f})">'
+            f'<path d="{drawing.get("d")}" fill="none" stroke="{colour}" '
+            f'stroke-width="{drawing.get("stroke-width")}"/></g>')
 
 
 def artwork():
@@ -180,12 +171,12 @@ def artwork():
         line(494,299,706,299), type_line(493,339,"Read the light.",21,SEMI,tracking=-.3),
         type_line(494,358,"The break in each register identifies",6),
         type_line(494,368,"the edition’s signature hour.",6)])
-    for i,(name, code, time, phase) in enumerate([
-        ("Ivory", "BR-02", "07:10", .27), ("Amber", "BR-03", "16:40", .42), ("Plum", "BR-01", "20:15", .59)
+    for i,(name, code, time, finish) in enumerate([
+        ("Ivory", "BR-02", "07:10", "ivory"), ("Amber", "BR-03", "16:40", "amber"), ("Plum", "BR-01", "20:15", "plum")
     ]):
         yy = 382 + i*36
         back += line(494,yy,706,yy,width=.45)
-        back += register(494, yy+7, 33, 20, phase)
+        back += register(494, yy+7, 33, 20, finish)
         back += type_line(538,yy+23,name,10,SEMI)
         back += type_line(632,yy+21,code,4.6,MONO)
         back += type_line(706,yy+21,time,5,MONO,anchor="end")
@@ -292,11 +283,35 @@ def folded_figure(art):
                     "Digital axonometric showing the wine register wrapping from the front to the side of a warm-white carton.",body,defs=defs)
 
 
-def merge_pdfs(inputs, output, title):
+def finish_ink_plate(doc, page):
+    """Name the single printing ink. The alternate RGB is a screen approximation."""
+    name = pikepdf.Name
+    target = [int(WINE[i:i+2], 16)/255 for i in (1,3,5)]
+    transform = pikepdf.Dictionary(FunctionType=2, Domain=[0,1], C0=[1,1,1], C1=target, N=1)
+    plate = pikepdf.Array([name("/Separation"),name("/BRUME-Plum"),name("/DeviceRGB"),transform])
+    page.Resources.ColorSpace = pikepdf.Dictionary(PlumInk=plate)
+    revised = []
+    for args, operator in pikepdf.parse_content_stream(page):
+        op = str(operator)
+        if op in ("rg", "RG"):
+            assert all(abs(float(actual)-intended)<.00002 for actual, intended in zip(args,target))
+            revised.extend([([name("/PlumInk")],pikepdf.Operator("cs" if op=="rg" else "CS")),
+                            ([1],pikepdf.Operator("scn" if op=="rg" else "SCN"))])
+        else:
+            revised.append((args,operator))
+    page.Contents = doc.make_stream(pikepdf.unparse_content_stream(revised))
+    # Bounding boxes supplement the actual, nonrectangular knife path in the editable master.
+    page.TrimBox = pikepdf.Array([round(mm*72/25.4,4) for mm in (30,42,1010,866)])
+    page.BleedBox = pikepdf.Array([round(mm*72/25.4,4) for mm in (27,39,1013,869)])
+
+
+def merge_pdfs(inputs, output, title, single_ink=False):
     with pikepdf.new() as doc:
         for file in inputs:
             with pikepdf.open(file) as src:
                 doc.pages.extend(src.pages)
+        if single_ink:
+            finish_ink_plate(doc, doc.pages[1])
         doc.docinfo["/Title"] = title
         doc.docinfo["/Author"] = "BRUME — independent portfolio concept"
         doc.save(output, deterministic_id=True)
@@ -323,7 +338,7 @@ def generate():
         clean = tmp/"ink.svg"
         clean.write_text(document(1040,920,"-30 -54 1040 920","Plum ink artwork",net_desc,art))
         export(clean,tmp/"ink.pdf",env)
-        merge_pdfs([tmp/"tech.pdf",tmp/"ink.pdf"],HERE/"plum-carton-proof.pdf","BRUME / Plum carton / 1:1 technical and artwork proof")
+        merge_pdfs([tmp/"tech.pdf",tmp/"ink.pdf"],HERE/"plum-carton-proof.pdf","BRUME / Plum carton / 1:1 technical and artwork proof", single_ink=True)
         for idx in range(2):
             svg=tmp/f"dummy-{idx}.svg"
             svg.write_text(dummy_sheet(idx,art,tech))
