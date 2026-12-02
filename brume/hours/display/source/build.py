@@ -6,6 +6,7 @@ import json
 from html import escape
 from io import BytesIO
 from pathlib import Path
+from shutil import copyfile
 from urllib.parse import urlencode
 from zipfile import ZipFile, ZIP_DEFLATED
 
@@ -218,7 +219,25 @@ def main():
         writer.writerows(outputs)
     weights = {str(path): count for _,_,_,path,_,count,_ in outputs}
     (OUT/"weights.js").write_text("window.brumeAdBytes = " + json.dumps(weights, indent=2) + ";\n")
+    build_web_proofs()
     bundle_kit()
+
+def build_web_proofs():
+    """Publish the actual shipped creative as self-contained portfolio specimens."""
+    with (OUT / "delivery.csv").open(newline="") as source:
+        for row in csv.DictReader(source):
+            size = row["placement"]
+            folder = OUT / "proofs" / EDITIONS[size] / size.replace("x", "-by-") / row["headline"].lower()
+            folder.mkdir(parents=True, exist_ok=True)
+            asset = OUT / row["asset"]
+            if row["format"] == "zip":
+                # final.jpg is the identical JPG already supplied by the still row.
+                with ZipFile(asset) as delivery:
+                    for name in ("index.html", "opening.jpg"):
+                        (folder / name).write_bytes(delivery.read(name))
+            else:
+                name = {"jpg": "final.jpg", "gif": "motion.gif"}[row["format"]]
+                copyfile(asset, folder / name)
 
 def bundle_kit():
     fonts = {spec[0]+".woff2" for spec in FONT_TABLE.values()}
@@ -226,7 +245,7 @@ def bundle_kit():
     sources = {layer[name] for key in FORMATS for layer in create(key) if layer["kind"]=="photo"
                for name in ("src","intro") if layer.get(name)}
     with ZipFile(OUT/"brume-borrowed-hours-display.zip","w",ZIP_DEFLATED) as kit:
-        for directory in ["artwork","exports","html5"]:
+        for directory in ["artwork","exports","html5","proofs"]:
             for file in sorted((OUT/directory).rglob("*")):
                 if file.is_file():
                     kit.write(file,file.relative_to(OUT))

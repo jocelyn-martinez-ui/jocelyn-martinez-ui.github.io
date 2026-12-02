@@ -21,7 +21,7 @@ SOCIAL = 'brume/hours/social/'
 ANATOMY = 'brume/hours/anatomy/'
 
 def derivative_source(path):
-    if path.startswith(DISPLAY) and any(part in path for part in ('/artwork/', '/exports/', '/html5/', '/brume-borrowed-hours-display.zip', '/delivery.csv', '/weights.js')):
+    if path.startswith(DISPLAY) and any(part in path for part in ('/artwork/', '/exports/', '/html5/', '/proofs/', '/brume-borrowed-hours-display.zip', '/delivery.csv', '/weights.js')):
         return DISPLAY+'source/layouts.py + '+DISPLAY+'source/build.py'
     if path.startswith(EMAIL) and (path.endswith(('.html','.txt','.jpg','.webp')) and not path.endswith('index.html')):
         return EMAIL+'build.py' if '/proofs/' not in path else EMAIL+' (rendered HTML, see proof record)'
