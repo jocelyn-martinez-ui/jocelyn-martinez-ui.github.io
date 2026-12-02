@@ -1,6 +1,6 @@
 # BRUME native production masters
 
-The companion is a native v101 Kiwi scene inside a local .fig archive. OpenPencil 0.17.0 generated it from three approved-for-review placement definitions, four image crops and the current three register SVG sources. It contains three individually composed masters, two variant sets and one visible page. Jocelyn’s original 29-board archive is a separate file at `../../../design/BRUME-Borrowed-Hours.fig`. The rendering engine resolves DM Sans Bold and Medium for 750 and 550 in the canonical ad exporter. The page explains this small weight difference.
+The companion is a native v101 Kiwi scene inside a local .fig archive. OpenPencil 0.17.0 generated it from three placement definitions on the review branch, four image crops and the current three register SVG sources. It contains three individually composed masters, two variant sets and one visible page. Jocelyn’s original 29-board archive is a separate file at `../../../design/BRUME-Borrowed-Hours.fig`. The rendering engine resolves DM Sans Bold and Medium for 750 and 550 in the canonical ad exporter. The page explains this small weight difference.
 
 ## Reproduce the file
 

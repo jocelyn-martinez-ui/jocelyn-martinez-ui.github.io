@@ -25,6 +25,11 @@ if(mode==='seed') {
 const nodes=message.nodeChanges;
 const signature=n=>[n.fontName.family,n.fontName.style,n.fontSize,n.letterSpacing.value].join('|');
 if(mode==='finish'){
+  const title='BRUME – Anatomy of Light · production masters';
+  const meta=JSON.parse(Buffer.from(files['meta.json']).toString());
+  meta.file_name=title;
+  files['meta.json']=strToU8(JSON.stringify(meta));
+  nodes.find(n=>n.type==='DOCUMENT').name=title;
   // OpenPencil 0.17 retains export choices in its own metadata. Also write the standard fields.
   const styles=new Map(nodes.filter(n=>n.styleType==='TEXT').map(n=>[signature(n),n.guid]));
   for(const n of nodes) {

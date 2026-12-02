@@ -4,11 +4,13 @@ Open the SVG masters inside **brume-hours-social-editable.zip** to adjust text, 
 
 The export directory includes two 1080 × 1350 feed posters, two 1080 × 1080 square ads, two 1080 × 1920 Stories, two 1200 × 628 landscape ads and a sequential five-slide 1080 × 1350 carousel. The placement sheet pairs each file with its caption, image description and tagged destination. Social platforms attach click-throughs during placement. For Stories, attach the native link sticker beside the printed call to action.
 
-The 12-second silent film is 1080 × 1920, H.264, 24 fps, yuv420p and web-optimized. The archive contains four editable film overlays. Its source script controls the gentle push toward each lamp, the traveling splice between observations and the final comparison hold.
+The organic carousel uses one profile URL across all five cards. Its closing image holds the three registered product photographs at 20:15. The signed bands place the break high for Ivory, in the middle for Amber and low for Plum. Their SVG paths come from `hours/anatomy/identity/`. Captions, descriptions and the Instagram destination are in [`placements.csv`](../placements.csv). The 1080 × 1350 source uses a 4:5 frame within Instagram’s documented range at 1080 px. [Instagram photo resolution](https://my.workplace.com/help/instagram/1631821640426723)
+
+The 12-second silent film is 1080 × 1920, H.264, 24 fps, yuv420p and web-optimized. The review film uses fixed matched photographs, a 21-strip transition and an evening comparison hold. Its [current motion source](../../anatomy/motion/source/render.py) also generates the poster. Four editable overlays in the static ZIP document the earlier room-film edit.
 
 ## Rebuild
 
-From a checkout with Python, Pillow, Playwright, Chromium and FFmpeg installed:
+From a checkout with Python, Pillow, NumPy, fontTools with WOFF2 decoding, Playwright, Chromium and FFmpeg installed:
 
 ```sh
 python brume/hours/social/source/build.py --film

@@ -11,7 +11,7 @@ import math
 import os
 import shutil
 import subprocess
-import tempfile
+import sys
 import zipfile
 from dataclasses import dataclass
 from functools import lru_cache
@@ -19,7 +19,7 @@ from html import escape
 from pathlib import Path
 from xml.etree import ElementTree
 from urllib.parse import urlencode
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageOps
 from playwright.sync_api import sync_playwright
 
 SOCIAL = Path(__file__).resolve().parent.parent
@@ -291,55 +291,6 @@ def screenshot(page,path,size,svg,transparent=False):
     page.locator("svg").screenshot(path=str(path),omit_background=transparent,
         **({"type":"jpeg","quality":90} if path.suffix==".jpg" else {}))
 
-def make_film(page,temp):
-    overlays=[]; sources=[]
-    for idx,shot in enumerate(SHOTS):
-        path=temp/f"film-{idx}.png"
-        screenshot(page,path,FILM.size,doc(*FILM.size,film_overlay(shot),shot[1]),True)
-        overlays.append(Image.open(path).convert("RGBA"))
-        with Image.open(PLATES/(shot[2]+".webp")) as im:
-            sources.append(im.convert("RGB"))
-    end=temp/"end.jpg"
-    screenshot(page,end,FILM.size,doc(*FILM.size,film_end(),"Borrowed hours end card"))
-    endcard=Image.open(end).convert("RGB")
-    poster=EXPORTS/(FILM.filename+"-poster.jpg")
-    fps=24; per_shot=66; duration=12
-    path=EXPORTS/(FILM.filename+".mp4")
-    ffmpeg=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24",
-        "-s","1080x1920","-r",str(fps),"-i","-","-an","-c:v","libx264","-preset","medium",
-        "-crf","20","-threads","3","-pix_fmt","yuv420p","-movflags","+faststart",str(path)],stdin=subprocess.PIPE)
-    layer_boxes = [(0,0,1080,516),(0,1336,1080,1920)]
-    static_layers=[[overlay.crop(box).convert("RGB") for box in layer_boxes] for overlay in overlays]
-    def build_scene(idx,n):
-        if idx==3: return endcard.copy()
-        src=sources[idx]
-        t=min(1,max(0,n/(per_shot-1)))
-        ease=.5-.5*math.cos(math.pi*t)
-        zoom=1.016+.06*ease
-        sw,sh=src.size
-        crop_w=min(sw,sh*1080/820)/zoom
-        crop_h=crop_w*820/1080
-        left=(sw-crop_w)*SHOTS[idx][3]
-        top=(sh-crop_h)*(.48+.12*ease)
-        view=src.transform((1080,820),Image.Transform.EXTENT,(left,top,left+crop_w,top+crop_h),Image.Resampling.BICUBIC)
-        frame=Image.new("RGB",(1080,1920));frame.paste(static_layers[idx][0],(0,0));frame.paste(view,(0,516));frame.paste(static_layers[idx][1],(0,1336))
-        return frame
-    for tick in range(duration*fps):
-        idx=min(3,tick//per_shot);n=tick-idx*per_shot
-        frame=build_scene(idx,n)
-        if idx and n<11:
-            previous=build_scene(idx-1,per_shot-1)
-            t=(n+1)/11
-            # A traveling photographic splice reveals the next observation.
-            edge=round(1080*(.5-.5*math.cos(math.pi*t)))
-            previous.paste(frame.crop((0,0,edge,1920)),(0,0))
-            if 0<edge<1080:ImageDraw.Draw(previous).rectangle((edge-3,0,edge+2,1920),fill=SIGNAL)
-            frame=previous
-        if tick==17:frame.save(poster,quality=89,optimize=True)
-        ffmpeg.stdin.write(frame.tobytes())
-    ffmpeg.stdin.close()
-    if ffmpeg.wait():raise RuntimeError("FFmpeg export failed")
-
 def write_delivery(frames):
     with (SOCIAL/"placements.csv").open("w",newline="",encoding="utf-8") as f:
         writer=csv.writer(f);writer.writerow(["Placement","File","Caption","Alt or description","Click-through destination","Publishing note"])
@@ -352,8 +303,7 @@ def main():
     parser.add_argument("--film",action="store_true");args=parser.parse_args()
     frames=masters()
     EXPORTS.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory() as tmp, sync_playwright() as play:
-        temp=Path(tmp)
+    with sync_playwright() as play:
         browser=play.chromium.launch(executable_path=os.environ.get("BRUME_CHROME") or shutil.which("chromium") or None,args=["--no-sandbox","--disable-gpu"])
         page=browser.new_page(device_scale_factor=1)
         with zipfile.ZipFile(SOCIAL/"source"/"brume-hours-social-editable.zip","w",zipfile.ZIP_DEFLATED,compresslevel=8) as archive:
@@ -361,12 +311,15 @@ def main():
                 svg=doc(*frame.size,frame.content,frame.caption)
                 archive.writestr(frame.filename+".svg",svg)
                 screenshot(page,EXPORTS/(frame.filename+".jpg"),frame.size,svg)
+            archive.writestr("film/README.txt", 'These four SVGs document the earlier portrait film. The review-edition MP4 and poster are generated from brume/hours/anatomy/motion/source/render.py --only portrait. The current static social artwork is at the root of this ZIP.')
             archive.writestr("film/end-card.svg",doc(*FILM.size,film_end(),"End card"))
             for shot in SHOTS:
                 archive.writestr("film/"+shot[1].lower()+"-type-overlay.svg",doc(*FILM.size,film_overlay(shot),shot[1]))
         write_delivery(frames)
-        if args.film:make_film(page,temp)
         browser.close()
+    if args.film:
+        renderer = SOCIAL.parent / "anatomy" / "motion" / "source" / "render.py"
+        subprocess.run([sys.executable, str(renderer), "--only", "portrait"], check=True)
 
 if __name__=="__main__":
     main()
