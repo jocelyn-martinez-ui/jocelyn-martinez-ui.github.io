@@ -57,3 +57,22 @@ const brumeStudies = {
     }
   }
 };
+
+// Observations describe frames in the matched register. Each pair follows rim, foot.
+const brumeDetails = {
+  ivory: {
+    morning: ["A pale window reflection follows the outside curve. The lower edge stays milky white.", "The ribs show as soft gray seams against the pale glass."],
+    afternoon: ["The sun warms the left edge of the dome. The bottom lip holds a nearly continuous line.", "Cream highlights pick out the raised ribs while their grooves remain in shade."],
+    evening: ["The softly lit rim is wider and lighter than the collar below it.", "Light gathers inside the opal foot. Its fluting reads as pale vertical shadows."]
+  },
+  amber: {
+    morning: ["The gray room shows through the honey tint above the slim horizontal rim.", "The grooves break the view of the wall into narrow vertical strips."],
+    afternoon: ["A dark line closes the dome against the wall. The bright window sits above it.", "Sun catches the lower ribs and continues past the glass as bands on the stone."],
+    evening: ["The underside of the dome lights up in a narrow amber arc.", "Light catches the shoulders of the foot and draws gold lines down the ribs."]
+  },
+  plum: {
+    morning: ["A bright window sits on the dark curved glass. The lower lip nearly merges with the wall.", "The dark ribs hold their outline. Only a few ridges reflect the window."],
+    afternoon: ["The passing sun reveals a red edge along the wine-colored glass.", "A line of warm highlights separates the flutes on the shaded body."],
+    evening: ["The luminous underside meets the dark dome at a sharp horizontal edge.", "Copper-colored stripes run between the dark channels. The brightest marks sit at the shoulders."]
+  }
+};

@@ -2,6 +2,7 @@
 from base64 import b64encode
 import csv
 from functools import lru_cache
+import json
 from html import escape
 from io import BytesIO
 from pathlib import Path
@@ -12,7 +13,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from layouts import create, EDITIONS, FORMATS, PRIMARY
+from layouts import create, EDITIONS, FORMATS, MOTION, PRIMARY
 
 OUT = Path(__file__).resolve().parents[1]
 BRUME = OUT.parents[1]
@@ -66,17 +67,13 @@ def photo_data(layer, src):
     get_crop(layer, src, 1.5).save(out, format="JPEG", quality=83, optimize=True)
     return data_url("image/jpeg", out.getvalue())
 
-def svg(key, variant, layers, motion=False):
+def svg(key, variant, layers):
     w,h = key.split("x")
     body = []
     style = []
     used = sorted({r["font"] for r in layers if r["kind"]=="text"})
     for face in used:
         style.append(f'@font-face{{font-family:br-{face};src:url("{data_url("font/woff2",font_files(face)[1])}") format("woff2");}}')
-    if motion:
-        style.append(".opening{animation:reveal 1.85s cubic-bezier(.52,0,.25,1) both}"
-                     "@keyframes reveal{0%,48%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}"
-                     "@media(prefers-reduced-motion:reduce){.opening{display:none;animation:none}}")
     for i,layer in enumerate(layers):
         kind = layer["kind"]; x,y=layer["x"],layer["y"]
         attributes = f'x="{x}" y="{y}"'
@@ -88,11 +85,12 @@ def svg(key, variant, layers, motion=False):
             node=(f'<text {attributes} font-family="br-{face}, {fallback}, sans-serif" '
                   f'font-size="{layer["size"]}" letter-spacing="{layer["tracking"]:.3f}" '
                   f'fill="{layer["color"]}">{escape(layer["text"])}</text>')
+        elif kind=="register":
+            path = " ".join(f"M{x},{top}V{bottom}" for x,top,bottom in layer["segments"])
+            node = f'<path d="{path}" fill="none" stroke="{layer["color"]}" stroke-width="{layer["stroke"]:.2f}"/>'
         else:
             img_attrs=f'{attributes} width="{layer["w"]}" height="{layer["h"]}" preserveAspectRatio="none"'
             node=f'<image {img_attrs} xlink:href="{photo_data(layer, layer["src"])}"/>'
-            if motion and layer.get("intro"):
-                node+=f'<image class="opening" {img_attrs} xlink:href="{photo_data(layer, layer["intro"])}"/>'
         body.append(f'<g id="layer-{i+1}" inkscape:label="{escape(layer["name"])}"><title>{escape(layer["name"])}</title>{node}</g>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
             f'xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" '
@@ -105,7 +103,8 @@ def alt(key,variant):
     phrase=" ".join(layer["text"] for layer in layers if layer["name"]=="Campaign headline")
     action=next(layer["text"] for layer in layers if layer["name"]=="Action label")
     subject="Ivory, Amber and Plum glass table lights" if key=="970x250" else f"{EDITIONS[key].title()} glass table light"
-    return f"BRUME. {phrase} {subject}. {action}."
+    content = [phrase, "Optical register for " + subject if variant == "c" else subject, action]
+    return "BRUME. " + " ".join(item.rstrip(".") + "." for item in content if item)
 
 def raster(key, layers, intro=False):
     w,h=map(int,key.split("x"))
@@ -118,6 +117,10 @@ def raster(key, layers, intro=False):
         elif layer["kind"]=="photo":
             src=layer.get("intro") if intro else None
             image.paste(get_crop(layer,src or layer["src"],SCALE),(int(x),int(y)))
+        elif layer["kind"]=="register":
+            for left,top,bottom in layer["segments"]:
+                canvas.line((left*SCALE,top*SCALE,left*SCALE,bottom*SCALE),
+                            fill=layer["color"],width=max(1,round(layer["stroke"]*SCALE)))
         else:
             face = pil_font(layer["font"],layer["size"])
             copy = layer["text"]
@@ -130,71 +133,91 @@ def raster(key, layers, intro=False):
                     canvas.text((x+left,y),char,font=face,fill=layer["color"],anchor="ls")
     return image.resize((w,h), Image.Resampling.LANCZOS)
 
-def destination(key,variant):
-    args = dict(utm_source="display",utm_medium="paid_display",utm_campaign="borrowed_hours",
-                utm_content=f"{key}_{variant}",finish=EDITIONS[key])
+def destination(key, variant, media):
+    args = dict(utm_source="display", utm_medium="paid_display", utm_campaign="borrowed_hours",
+                utm_content=f"{key}_{variant}_{media}", finish=EDITIONS[key])
     return LANDING+"?"+urlencode(args)+"#compare"
 
-def banner_page(key,variant,drawing):
+def banner_page(key, variant, plate, still, opening):
     w,h=key.split("x")
-    dest=destination(key,variant)
+    dest=destination(key,variant,"html5")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="ad.size" content="width={w},height={h}"><title>BRUME · {key} · {variant.upper()}</title>
-<style>*{{box-sizing:border-box}}html,body{{margin:0;width:{w}px;height:{h}px;overflow:hidden}}a,svg{{display:block}}a:focus-visible{{outline:3px solid #fff;outline-offset:-4px}}a:focus-visible svg{{outline:2px solid #151523;outline-offset:-6px}}</style>
-<script>var clickTag = {dest!r};</script></head>
-<body><a id="exit" href="{escape(dest,quote=True)}" target="_blank" rel="noopener" aria-label="{alt(key,variant)} Opens in a new tab.">{drawing}</a>
+<style>
+*{{box-sizing:border-box}}html,body,a{{margin:0;display:block;width:{w}px;height:{h}px;overflow:hidden}}
+a{{position:relative}}img{{display:block}}.opening{{position:absolute;left:{plate["x"]}px;top:{plate["y"]}px;animation:register 2.2s ease-in-out both}}
+@keyframes register{{0%,42%{{clip-path:inset(0)}}100%{{clip-path:inset(0 0 0 100%)}}}}
+@media(prefers-reduced-motion:reduce){{.opening{{display:none;animation:none}}}}
+a:focus-visible:after{{content:"";position:absolute;inset:2px;border:2px solid #fff;outline:2px solid #151523}}
+</style>
+<script>var clickTag = {json.dumps(dest)};</script></head>
+<body><a id="exit" href="{escape(dest,quote=True)}" target="_blank" rel="noopener" aria-label="{alt(key,variant)} Opens in a new tab.">
+<img src="{still}" width="{w}" height="{h}" alt="">
+<img class="opening" src="{opening}" width="{plate['w']}" height="{plate['h']}" alt=""></a>
 <script>document.getElementById('exit').addEventListener('click', function () {{
-  if (typeof window.clickTag === 'string' && /^https?:\\/\\//i.test(window.clickTag)) this.href = window.clickTag;
+  var target = window.clickTag;
+  if (typeof target === 'string' && /^https?:/i.test(target)) this.href = target;
 }});</script></body></html>
 """
 
-def animated_gif(path, key, layers, final):
-    opening=raster(key,layers,intro=True)
-    plate=next(r for r in layers if r["kind"]=="photo")
+def animated_gif(path, opening, final, plate):
     x,y,w,h=(plate[a] for a in ("x","y","w","h"))
     palette_source=Image.new("RGB",(final.width,final.height*2))
-    palette_source.paste(opening,(0,0));palette_source.paste(final,(0,final.height))
+    palette_source.paste(opening,(0,0))
+    palette_source.paste(final,(0,final.height))
     palette=palette_source.quantize(colors=256,method=Image.Quantize.MEDIANCUT)
     frames=[]
-    for progress in [0,.04,.15,.35,.60,.80,.94,1]:
-        # The photo changes underneath the stationary information and time ticket.
+    for progress in [0,.13,.4,.72,1]:
         frame=opening.copy()
         edge=round(w*progress)
-        if edge: frame.paste(final.crop((x,y,x+edge,y+h)),(x,y))
+        if edge:
+            frame.paste(final.crop((x,y,x+edge,y+h)),(x,y))
         frames.append(frame.quantize(palette=palette,dither=Image.Dither.NONE))
-    frames[0].save(path,save_all=True,append_images=frames[1:],duration=[900,80,100,120,120,100,80,2500],
-                   optimize=False,disposal=1)
+    # One pass. Even the shortest GIF frame stays on screen for 250 ms.
+    frames[0].save(path,save_all=True,append_images=frames[1:],duration=[900,250,250,250,1500],
+                   optimize=True,disposal=1)
 
 def main():
-    for folder in ["artwork","exports","html5"]:
+    for folder in ["artwork","exports","html5","html5/plates"]:
         (OUT/folder).mkdir(exist_ok=True)
     outputs=[]
     for key in FORMATS:
-        for variant in ("ab" if key in PRIMARY else "a"):
+        variants = "abc" if key=="300x250" else "ab" if key in PRIMARY else "a"
+        for variant in variants:
             layers=create(key,variant)
             stem=f"brume-borrowed-hours-{key}-{variant}"
-            artwork = svg(key,variant,layers)
-            (OUT/"artwork"/f"{stem}.svg").write_text(artwork)
+            master = f"artwork/{stem}.svg"
+            (OUT/master).write_text(svg(key,variant,layers))
             final=raster(key,layers)
-            final.save(OUT/"exports"/f"{stem}.jpg",quality=94,subsampling=0,optimize=True)
-            for form in (["jpg","gif","zip"] if key in PRIMARY else ["jpg"]):
-                directory = "html5" if form == "zip" else "exports"
-                outputs.append((key,variant.upper(),form,f"{directory}/{stem}.{form}",destination(key,variant)))
-            if key not in PRIMARY: continue
-            animated_gif(OUT/"exports"/f"{stem}.gif",key,layers,final)
-            page=banner_page(key,variant,svg(key,variant,layers,motion=True))
-            (OUT/"html5"/f"{stem}.html").write_text(page)
-            with ZipFile(OUT/"html5"/f"{stem}.zip","w",ZIP_DEFLATED) as package:
-                package.writestr("index.html",page)
-                for license_ in sorted({f[3] for f in FONT_TABLE.values()}):
-                    source=FONTS/f"{license_}-OFL.txt"
-                    package.write(source,"licenses/"+source.name)
-
+            jpg = OUT/"exports"/f"{stem}.jpg"
+            final.save(jpg,quality=93,subsampling=0,optimize=True)
+            media = [("jpg",jpg)]
+            if key in MOTION and variant!="c":
+                plate = next(item for item in layers if item.get("intro"))
+                opening = raster(key,layers,intro=True)
+                gif = OUT/"exports"/f"{stem}.gif"
+                animated_gif(gif,opening,final,plate)
+                window = OUT/"html5"/"plates"/f"{key}-opening.jpg"
+                x,y,w,h = (plate[name] for name in ("x","y","w","h"))
+                opening.crop((x,y,x+w,y+h)).save(window,quality=90,subsampling=0,optimize=True)
+                preview = banner_page(key,variant,plate,"../exports/"+jpg.name,"plates/"+window.name)
+                (OUT/"html5"/f"{stem}.html").write_text(preview)
+                zipped = OUT/"html5"/f"{stem}.zip"
+                with ZipFile(zipped,"w",ZIP_DEFLATED) as package:
+                    package.writestr("index.html",banner_page(key,variant,plate,"final.jpg","opening.jpg"))
+                    package.write(jpg,"final.jpg")
+                    package.write(window,"opening.jpg")
+                media += [("gif",gif),("html5",zipped)]
+            for form, path in media:
+                outputs.append((key,variant.upper(),path.suffix[1:],path.relative_to(OUT),
+                                destination(key,variant,form),path.stat().st_size,master))
     with (OUT/"delivery.csv").open("w",newline="") as sheet:
         writer=csv.writer(sheet)
-        writer.writerow(("placement","headline","format","asset","landing_url"))
+        writer.writerow(("placement","headline","format","asset","landing_url","bytes","editable_master"))
         writer.writerows(outputs)
+    weights = {str(path): count for _,_,_,path,_,count,_ in outputs}
+    (OUT/"weights.js").write_text("window.brumeAdBytes = " + json.dumps(weights, indent=2) + ";\n")
     bundle_kit()
 
 def bundle_kit():
@@ -204,10 +227,10 @@ def bundle_kit():
                for name in ("src","intro") if layer.get(name)}
     with ZipFile(OUT/"brume-borrowed-hours-display.zip","w",ZIP_DEFLATED) as kit:
         for directory in ["artwork","exports","html5"]:
-            for file in sorted((OUT/directory).iterdir()):
+            for file in sorted((OUT/directory).rglob("*")):
                 if file.is_file():
                     kit.write(file,file.relative_to(OUT))
-        for name in ["README.md","delivery.csv","proof.css","source/layouts.py","source/build.py"]:
+        for name in ["README.md","delivery.csv","weights.js","proof.css","source/layouts.py","source/build.py","media-plan.md","test-dashboard.csv"]:
             kit.write(OUT/name,name)
         for font in sorted(fonts | licenses):
             kit.write(FONTS/font,"source/assets/fonts/"+font)

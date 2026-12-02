@@ -1,0 +1,73 @@
+{
+  "pages": [
+    "Anatomy of Light · production masters"
+  ],
+  "assets": 4,
+  "masters": [
+    {
+      "name": "Display / 300x250",
+      "size": {
+        "x": 300,
+        "y": 250
+      },
+      "presets": [
+        "PNG",
+        "JPEG"
+      ],
+      "textProperties": 5
+    },
+    {
+      "name": "Display / 728x90",
+      "size": {
+        "x": 728,
+        "y": 90
+      },
+      "presets": [
+        "PNG",
+        "JPEG"
+      ],
+      "textProperties": 4
+    },
+    {
+      "name": "Display / 320x50",
+      "size": {
+        "x": 320,
+        "y": 50
+      },
+      "presets": [
+        "PNG",
+        "JPEG"
+      ],
+      "textProperties": 2
+    }
+  ],
+  "sets": [
+    "Compare finishes · CTA",
+    "Ribbed register · finish"
+  ],
+  "autoLayout": [
+    "Size=300x250",
+    "Size=728x90",
+    "Size=320x50"
+  ],
+  "variableTypes": [
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "COLOR",
+    "FLOAT",
+    "FLOAT",
+    "FLOAT"
+  ],
+  "colorBoundLayers": 27,
+  "constraints": 9,
+  "namedTextStyles": 13,
+  "textLayers": 14,
+  "linkedTextLayers": 14,
+  "instances": 3
+}

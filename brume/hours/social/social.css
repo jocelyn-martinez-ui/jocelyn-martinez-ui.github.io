@@ -4,3 +4,5 @@
 @media(max-width:720px){.film-grid{grid-template-columns:1fr}.film video{max-height:66vh;max-width:100%}.film figure{max-width:29rem}.section-head{grid-template-columns:1fr}.art-grid{gap:2rem;grid-template-columns:1fr}.art-grid .media img{max-width:32rem}.story-grid .media img{max-width:19rem}.carousel-strip li{flex-basis:min(74vw,340px)}.navlinks{gap:1rem}.head .wrap{padding-block:1rem}.jump div{gap:0 1.3rem}.end{align-items:flex-start;flex-direction:column}}
 @media(max-width:390px){.navlinks a{font-size:.82rem}.navlinks{gap:.65rem}.film-grid{gap:1.7rem}.spec{font-size:.7rem}}
 @media(prefers-reduced-motion:no-preference){.carousel-strip{scroll-behavior:smooth}}
+
+#carousel .section-head p a{display:flex;align-items:center;width:fit-content;min-height:44px}

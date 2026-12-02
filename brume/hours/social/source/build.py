@@ -11,14 +11,15 @@ import math
 import os
 import shutil
 import subprocess
-import tempfile
+import sys
 import zipfile
 from dataclasses import dataclass
 from functools import lru_cache
 from html import escape
 from pathlib import Path
+from xml.etree import ElementTree
 from urllib.parse import urlencode
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageOps
 from playwright.sync_api import sync_playwright
 
 SOCIAL = Path(__file__).resolve().parent.parent
@@ -55,6 +56,11 @@ class Master:
         return f"brume-hours-{self.slug}-{w}x{h}"
     @property
     def url(self):
+        if self.channel == "Carousel":
+            # An organic carousel has one profile URL for the complete sequence.
+            return "https://jocelyn-martinez-ui.github.io/brume/hours/?" + urlencode({
+                "utm_source":"instagram", "utm_medium":"organic_social", "utm_campaign":"borrowed_hours",
+                "utm_content":"carousel_evening_comparison", "finish":"amber", "light":"evening"}) + "#compare"
         medium = "paid_social" if self.channel in {"Square", "Landscape", "Film"} else "organic_social"
         return "https://jocelyn-martinez-ui.github.io/brume/hours/?" + urlencode({
             "utm_source": "meta" if self.channel == "Landscape" else "instagram", "utm_medium": medium,
@@ -186,6 +192,13 @@ def landscape(finish):
         brand(728,81,63,CHALK),mono(728,140,"BORROWED HOURS",24,CHALK),stamp(722,339,"20:15",174,SIGNAL),
         poetic(727,443,"Still warm.",73,CHALK),mono(728,507,"PLUM  /  EVENING",23,CHALK),cue(728,578,"Explore Plum")])
 
+def specimen_register(finish, x, y, width, height):
+    master = SOCIAL.parent / "anatomy" / "identity" / (finish.lower() + ".svg")
+    path = ElementTree.parse(master).getroot().find("{http://www.w3.org/2000/svg}path")
+    return (f'<svg x="{x}" y="{y}" width="{width}" height="{height}" viewBox="0 0 216 100">'
+            f'<path d="{path.attrib["d"]}" fill="none" stroke="{path.attrib["stroke"]}" stroke-width="2.6"/></svg>')
+
+
 def carousel(n):
     w,h=1080,1350
     if n==1:
@@ -204,12 +217,29 @@ def carousel(n):
             stamp(40,325,time,256,color),mono(1029,300,stage,28,color,"end"),
             photo(src,0,365,838,715,focus),photo(detail,850,365,230,715,(.47,.5)),
             mono(49,1151,name.upper()+"  /  RIBBED GLASS",27,color),poetic(46,1262,head,77,color)])
-    return "".join([rect(0,0,w,h,CHALK),brand(48,86,65),mono(1028,81,"05 / 05",27,INK,"end"),
-        heading(42,273,"Choose the",163),poetic(44,405,"hour.",146),
-        photo("register/ivory-evening",0,474,356,492),photo("register/amber-evening",362,474,356,492),
-        photo("register/plum-evening",724,474,356,492),
-        mono(47,1048,"20:15  /  ALL THREE FINISHES",26),text(47,1147,"One evening. Three kinds of glass.",49,weight=550,tracking=-1.3),
-        cue(49,1276,"Compare finishes",INK)])
+    # Close on a controlled observation. The three crops use an identical frame and hour.
+    column = 340
+    specimens = []
+    for index, (finish, tint, foreground) in enumerate([
+        ("Ivory", "#E3E8D9", "#253528"), ("Amber", "#D8A56E", "#2E271C"), ("Plum", "#501F36", "#F4F2E9")
+    ]):
+        x = 22 + index * 348
+        specimens.append(group(
+            f"{finish} / 20:15",
+            photo("register/" + finish.lower() + "-evening", x, 495, column, 448),
+            rect(x, 943, column, 106, tint),
+            text(x + 16, 1014, finish, 49, foreground, BRAND, 650, -1.7),
+            specimen_register(finish, x + 216, 970, 101, 50),
+        ))
+    return "".join([
+        rect(0,0,w,h,CHALK),brand(48,86,65),mono(1028,81,"05 / 05",27,INK,"end"),
+        rule(49,109,1031,109,INK,1.7),
+        heading(42,268,"One hour.",178),poetic(44,398,"Three finishes.",142),
+        mono(48,463,"20:15  /  EVENING",29),*specimens,
+        text(49,1158,"Compare finishes",73,INK,BRAND,650,-2.9),
+        rule(49,1193,1030,1193,INK,2),mono(49,1264,"STUDIO COMPARISON",27),mono(1028,1264,"LINK IN PROFILE",27,INK,"end"),
+    ])
+
 
 def masters():
     frames=[
@@ -222,8 +252,8 @@ def masters():
         Master("landscape-ivory",(1200,628),"Landscape","First light picks out the edge of the Ivory shade. Explore Ivory.","Ivory stands beside a reeded window. A cream text panel reads 07:10, First light.","ivory",landscape("ivory")),
         Master("landscape-plum",(1200,628),"Landscape","A shaft of light crosses the wall. Plum holds the last reflection. Explore the finish.","A wine-colored lamp in a grazing beam sits beside the words 20:15, Still warm.","plum",landscape("plum")),
     ]
-    labels=["Borrowed hours. Follow one lamp through the day.","Ivory at 07:10. Light through milk glass.","Amber at 16:40. Gold spills onto stone.","Plum at 20:15. A rim in the dark.","Choose the hour. Compare the three glass finishes in the same evening light."]
-    alts=["An Amber lamp in a high concrete alcove beneath the title Borrowed hours.","Ivory beside a window, paired with a detail of its opal shade and metal collar.","An Amber lamp in afternoon sun, paired with bands of refracted light on stone.","A lamp glows at dusk beside a narrow study of its dark Plum silhouette.","Ivory, Amber and Plum table lamps side by side in evening light."]
+    labels=["Borrowed hours. Follow one lamp through the day.","Ivory at 07:10. Light through milk glass.","Amber at 16:40. Gold spills onto stone.","Plum at 20:15. A rim in the dark.","One hour. Three finishes. Compare Ivory, Amber and Plum at 20:15 using the profile link."]
+    alts=["An Amber lamp in a high concrete alcove beneath the title Borrowed hours.","Ivory beside a window, paired with a detail of its opal shade and metal collar.","An Amber lamp in afternoon sun, paired with bands of refracted light on stone.","A lamp glows at dusk beside a narrow study of its dark Plum silhouette.","Ivory, Amber and Plum stand side by side at 20:15. A ribbed oval with a high, middle or low break identifies each finish. The text reads “Compare finishes.”"]
     for n,(label,alt,finish) in enumerate(zip(labels,alts,["ivory","ivory","amber","plum","plum"]),1):
         frames.append(Master(f"carousel-{n:02d}",(1080,1350),"Carousel",label,alt,finish,carousel(n)))
     return frames
@@ -261,60 +291,11 @@ def screenshot(page,path,size,svg,transparent=False):
     page.locator("svg").screenshot(path=str(path),omit_background=transparent,
         **({"type":"jpeg","quality":90} if path.suffix==".jpg" else {}))
 
-def make_film(page,temp):
-    overlays=[]; sources=[]
-    for idx,shot in enumerate(SHOTS):
-        path=temp/f"film-{idx}.png"
-        screenshot(page,path,FILM.size,doc(*FILM.size,film_overlay(shot),shot[1]),True)
-        overlays.append(Image.open(path).convert("RGBA"))
-        with Image.open(PLATES/(shot[2]+".webp")) as im:
-            sources.append(im.convert("RGB"))
-    end=temp/"end.jpg"
-    screenshot(page,end,FILM.size,doc(*FILM.size,film_end(),"Borrowed hours end card"))
-    endcard=Image.open(end).convert("RGB")
-    poster=EXPORTS/(FILM.filename+"-poster.jpg")
-    fps=24; per_shot=66; duration=12
-    path=EXPORTS/(FILM.filename+".mp4")
-    ffmpeg=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24",
-        "-s","1080x1920","-r",str(fps),"-i","-","-an","-c:v","libx264","-preset","medium",
-        "-crf","20","-threads","3","-pix_fmt","yuv420p","-movflags","+faststart",str(path)],stdin=subprocess.PIPE)
-    layer_boxes = [(0,0,1080,516),(0,1336,1080,1920)]
-    static_layers=[[overlay.crop(box).convert("RGB") for box in layer_boxes] for overlay in overlays]
-    def build_scene(idx,n):
-        if idx==3: return endcard.copy()
-        src=sources[idx]
-        t=min(1,max(0,n/(per_shot-1)))
-        ease=.5-.5*math.cos(math.pi*t)
-        zoom=1.016+.06*ease
-        sw,sh=src.size
-        crop_w=min(sw,sh*1080/820)/zoom
-        crop_h=crop_w*820/1080
-        left=(sw-crop_w)*SHOTS[idx][3]
-        top=(sh-crop_h)*(.48+.12*ease)
-        view=src.transform((1080,820),Image.Transform.EXTENT,(left,top,left+crop_w,top+crop_h),Image.Resampling.BICUBIC)
-        frame=Image.new("RGB",(1080,1920));frame.paste(static_layers[idx][0],(0,0));frame.paste(view,(0,516));frame.paste(static_layers[idx][1],(0,1336))
-        return frame
-    for tick in range(duration*fps):
-        idx=min(3,tick//per_shot);n=tick-idx*per_shot
-        frame=build_scene(idx,n)
-        if idx and n<11:
-            previous=build_scene(idx-1,per_shot-1)
-            t=(n+1)/11
-            # A traveling photographic splice reveals the next observation.
-            edge=round(1080*(.5-.5*math.cos(math.pi*t)))
-            previous.paste(frame.crop((0,0,edge,1920)),(0,0))
-            if 0<edge<1080:ImageDraw.Draw(previous).rectangle((edge-3,0,edge+2,1920),fill=SIGNAL)
-            frame=previous
-        if tick==17:frame.save(poster,quality=89,optimize=True)
-        ffmpeg.stdin.write(frame.tobytes())
-    ffmpeg.stdin.close()
-    if ffmpeg.wait():raise RuntimeError("FFmpeg export failed")
-
 def write_delivery(frames):
     with (SOCIAL/"placements.csv").open("w",newline="",encoding="utf-8") as f:
         writer=csv.writer(f);writer.writerow(["Placement","File","Caption","Alt or description","Click-through destination","Publishing note"])
         for frame in [*frames,FILM]:
-            mechanism={"Portrait":"Organic feed: use campaign profile link.","Story":"Set the native link sticker beside the printed CTA.","Carousel":"Publish slides 01–05 in order; use campaign profile link.","Film":"Place the native paid CTA below the end card.","Square":"Set the destination on the native paid CTA.","Landscape":"Set the destination on the native paid CTA."}[frame.channel]
+            mechanism={"Portrait":"Organic feed: use campaign profile link.","Story":"Set the native link sticker beside the printed CTA.","Carousel":"Publish slides 01–05 in order. Set this one profile URL for the carousel.","Film":"Place the native paid CTA below the end card.","Square":"Set the destination on the native paid CTA.","Landscape":"Set the destination on the native paid CTA."}[frame.channel]
             writer.writerow([frame.channel,frame.filename+(".mp4" if frame.channel=="Film" else ".jpg"),frame.caption,frame.alt,frame.url,mechanism])
 
 def main():
@@ -322,8 +303,7 @@ def main():
     parser.add_argument("--film",action="store_true");args=parser.parse_args()
     frames=masters()
     EXPORTS.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory() as tmp, sync_playwright() as play:
-        temp=Path(tmp)
+    with sync_playwright() as play:
         browser=play.chromium.launch(executable_path=os.environ.get("BRUME_CHROME") or shutil.which("chromium") or None,args=["--no-sandbox","--disable-gpu"])
         page=browser.new_page(device_scale_factor=1)
         with zipfile.ZipFile(SOCIAL/"source"/"brume-hours-social-editable.zip","w",zipfile.ZIP_DEFLATED,compresslevel=8) as archive:
@@ -331,12 +311,15 @@ def main():
                 svg=doc(*frame.size,frame.content,frame.caption)
                 archive.writestr(frame.filename+".svg",svg)
                 screenshot(page,EXPORTS/(frame.filename+".jpg"),frame.size,svg)
+            archive.writestr("film/README.txt", 'These four SVGs document the earlier portrait film. The review-edition MP4 and poster are generated from brume/hours/anatomy/motion/source/render.py --only portrait. The current static social artwork is at the root of this ZIP.')
             archive.writestr("film/end-card.svg",doc(*FILM.size,film_end(),"End card"))
             for shot in SHOTS:
                 archive.writestr("film/"+shot[1].lower()+"-type-overlay.svg",doc(*FILM.size,film_overlay(shot),shot[1]))
         write_delivery(frames)
-        if args.film:make_film(page,temp)
         browser.close()
+    if args.film:
+        renderer = SOCIAL.parent / "anatomy" / "motion" / "source" / "render.py"
+        subprocess.run([sys.executable, str(renderer), "--only", "portrait"], check=True)
 
 if __name__=="__main__":
     main()

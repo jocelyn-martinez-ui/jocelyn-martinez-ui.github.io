@@ -2,18 +2,22 @@
   const times = { morning: "07:10", afternoon: "16:40", evening: "20:15" };
   const get = id => document.getElementById(id);
   const picker = get("picker");
+  const detailPicker = get("detail-picker");
+  const detailNames = {whole: "Whole lamp", rim: "Shade rim", foot: "Fluted foot"};
   const photo = get("study-photo");
   const button = get("save-study");
   const status = get("save-status");
   let finish;
   let light;
+  let detail;
 
   function report(name, selected = finish, hour = light) {
     const url = new URL(location.href);
     document.dispatchEvent(new CustomEvent("brume:study", {
       detail: {
         action: name, finish: selected, light: hour, campaign: url.searchParams.get("utm_campaign"),
-        source: url.searchParams.get("utm_source"), creative: url.searchParams.get("utm_content")
+        source: url.searchParams.get("utm_source"), medium: url.searchParams.get("utm_medium"),
+        creative: url.searchParams.get("utm_content"), detail
       }
     }));
   }
@@ -22,12 +26,32 @@
     const study = brumeStudies[finish];
     const view = study.views[light];
     photo.src = "../images/register/" + finish + "-" + light + ".webp";
-    photo.alt = view.alt;
+    const detailCopy = detail === "whole" ? "" : brumeDetails[finish][light][detail === "rim" ? 0 : 1];
+    photo.alt = detailCopy ? detailNames[detail] + " of " + study.name + ". " + detailCopy : view.alt;
+    get("study-frame").dataset.detail = detail;
+    get("locator-photo").src = photo.src;
+    get("detail-observation").textContent = detailCopy;
+    for (const input of detailPicker.elements) input.checked = input.value === detail;
     get("finish-name").textContent = study.name;
     get("study-code").textContent = study.code + " / " + study.name;
     get("study-clock").textContent = times[light] + " / " + light[0].toUpperCase() + light.slice(1);
     get("study-observation").textContent = view.copy;
-    get("full-register").href = "../collection.html?light=" + light + "#" + finish;
+    const register = new URL("../collection.html", location.href);
+    const incoming = new URL(location.href).searchParams;
+    for (const [name, value] of incoming) {
+      if (name.startsWith("utm_")) register.searchParams.append(name, value);
+    }
+    register.searchParams.set("light", light);
+    register.hash = finish;
+    get("full-register").href = register.href;
+    for (const link of document.querySelectorAll("[data-signature]")) {
+      const target = new URL(location.href);
+      target.searchParams.set("finish", link.dataset.signature);
+      target.searchParams.set("light", brumeStudies[link.dataset.signature].signature);
+      target.searchParams.delete("detail");
+      target.hash = "compare";
+      link.href = target.href;
+    }
     for (const input of picker.querySelectorAll("input")) {
       input.checked = input.value === (input.name === "finish" ? finish : light);
     }
@@ -38,6 +62,7 @@
     const params = new URL(location.href).searchParams;
     finish = Object.hasOwn(brumeStudies, params.get("finish")) ? params.get("finish") : "plum";
     light = Object.hasOwn(times, params.get("light")) ? params.get("light") : brumeStudies[finish].signature;
+    detail = Object.hasOwn(detailNames, params.get("detail")) ? params.get("detail") : "whole";
     show();
   }
 
@@ -45,6 +70,8 @@
     const url = new URL(location.href);
     url.searchParams.set("finish", finish);
     url.searchParams.set("light", light);
+    if (detail === "whole") url.searchParams.delete("detail");
+    else url.searchParams.set("detail", detail);
     url.hash = "compare";
     history[method](null, "", url);
   }
@@ -58,6 +85,13 @@
     show();
     report(input.name + "_change");
   });
+  detailPicker.addEventListener("change", event => {
+    if (!Object.hasOwn(detailNames, event.target.value)) return;
+    detail = event.target.value;
+    setUrl("replaceState");
+    show();
+    report("detail_change");
+  });
   for (const link of document.querySelectorAll("[data-signature]")) {
     link.addEventListener("click", event => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -65,6 +99,7 @@
       const previous = finish;
       finish = link.dataset.signature;
       light = brumeStudies[finish].signature;
+      detail = "whole";
       setUrl("pushState");
       show();
       const section = get("compare");
@@ -77,6 +112,7 @@
   window.addEventListener("popstate", fromUrl);
   fromUrl();
   picker.hidden = false;
+  detailPicker.hidden = false;
 
   async function renderCard(selected, hour) {
     const study = brumeStudies[selected];
