@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";import {test} from "node:test";import {profiles,evaluate,metrics,sample} from "./model.mjs";
+test("eligible journey",()=>assert.ok(evaluate(profiles[0],5).every(r=>r.status==="Simulated send")));
+test("delay",()=>assert.equal(evaluate(profiles[0],0)[1].status,"Scheduled"));
+test("no visit",()=>assert.equal(evaluate(profiles[1],5)[1].status,"Skipped"));
+test("save exit",()=>assert.equal(evaluate(profiles[2],5)[2].status,"Suppressed"));
+test("unsubscribe",()=>assert.ok(evaluate(profiles[3],5).slice(1).every(r=>r.status==="Suppressed")));
+test("consent",()=>assert.ok(evaluate(profiles[4],5).every(r=>r.status==="Suppressed")));
+test("bounce",()=>assert.equal(evaluate(profiles[5],5)[1].status,"Suppressed"));
+test("no return",()=>assert.equal(evaluate(profiles[6],5)[2].status,"Skipped"));
+test("variant",()=>{assert.equal(evaluate(profiles[0],5)[0].variant,"A");assert.equal(evaluate(profiles[1],5)[0].variant,"B")});
+test("zero denominator",()=>assert.equal(metrics([]).delivery,null));
+test("totals",()=>{assert.equal(metrics(sample).sent,610);assert.equal(metrics(sample).delivered,599)});
+test("sample consistency",()=>assert.ok(sample.every(r=>r.opens<=r.sent-r.bounced&&r.clicks<=r.sent-r.bounced&&r.conversions<=r.clicks&&r.unsubs<=r.sent-r.bounced)));
