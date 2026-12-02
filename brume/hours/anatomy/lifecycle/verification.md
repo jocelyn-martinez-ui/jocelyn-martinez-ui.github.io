@@ -1,10 +1,10 @@
 # Studio letter verification
 
-The portfolio review used the actual three email templates in a desktop browser. The [workbench](index.html) can reproduce four viewport widths, two appearances and the image-blocking check. Choose **Delivery HTML** to inspect the Mailchimp markup. Its photographs resolve to the local branch, while campaign and mailing-list links retain their exported values. The [standalone letters](../../email/) have active campaign links.
+The portfolio review used the actual three email templates in a desktop browser. The [workbench](index.html) can reproduce four viewport widths, two appearances and the image-blocking check. Choose **Delivery HTML** to inspect the Mailchimp markup. Its photographs resolve to the local branch, while campaign and mailing-list links retain their exported values. The [standalone letters](../../email/) have active campaign links. Each of the six gallery WebPs came from a single complete browser exposure at the stated width. [Desktop and mobile proofs](../../email/index.html) · [390 px dark, images-blocked delivery capture](conversion-dark-blocked.webp).
 
 | Check | Evidence |
 | --- | --- |
-| Responsive layout | All three delivery letters were inspected at 320, 390, 640 and 768 CSS px in light with images and in dark with images blocked. The letter fitted the 320, 390 and 640 px widths and centered at 640 px in the 768 px viewport. Horizontal content width matched the letter at all four sizes. |
+| Responsive layout | All three delivery letters were inspected at 320, 390, 640 and 768 CSS px, with images visible and blocked in both light and dark appearances. The [48 measured layouts](browser-matrix.csv) record viewport and letter bounds, image loading, action heights and stacking. The letter fitted the 320, 390 and 640 px widths and centered at 640 px in the 768 px viewport. The document stayed within each viewport. |
 | Hierarchy and actions | Launch and discovery each kept a 48 px-high primary target. Each of the three named return links measured 45 px. Below 540 px the finish notes stacked in Ivory, Amber, Plum order and the fixed-hour photographs stayed together above them. |
 | Dark and blocked images | The paper panel changed from `#f5f4ee` to `#2a282d`. The browser reported the expected loaded image count of one, two or three per letter, and zero loaded images with blocking enabled. Subjects, product names, material notes and campaign actions remained live text. [Open the 390 px return-letter condition](index.html?letter=conversion&width=390&theme=dark&images=off&view=delivery). |
 | Fall-back typography | The source declares Arial / Helvetica / sans-serif, Georgia / Times New Roman / serif and Courier New / Courier / monospace. No external font request is needed to read an email. Exact native glyph substitution remains client-dependent. |
@@ -21,6 +21,8 @@ Each link below was clicked in its standalone letter. At the comparison page the
 | Return — Compare Ivory | Ivory · Evening, 20:15 | `conversion_ivory` |
 | Return — Compare Amber | Amber · Evening, 20:15 | `conversion_amber` |
 | Return — Compare Plum | Plum · Evening, 20:15 | `conversion_plum` |
+
+The organic carousel’s profile link also opened Amber at 20:15 with `utm_source=instagram`, `utm_medium=organic_social`, `utm_campaign=borrowed_hours`, `utm_content=carousel_evening_comparison` and `#compare`. Both pointer activation and the Enter key reached the selected finish. The five cards share this one profile destination. [Carousel](../../social/index.html#carousel) · [Placement sheet](../../social/placements.csv)
 
 ## Inbox and release checks
 
