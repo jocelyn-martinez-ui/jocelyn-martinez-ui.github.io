@@ -1,6 +1,6 @@
 # BRUME — lifecycle marketing implementation
 
-**Status:** executable local prototype, no connected ESP, no actual recipients or delivery. All reporting values are synthetic. Existing Mailchimp HTML/TXT are in [delivery](../delivery/). Use only an authorized test audience. Do not import the scenario CSV as real contacts.
+**Status:** executable local prototype plus real Klaviyo draft assets; no actual recipients or delivery. All reporting values are synthetic. Existing Mailchimp HTML/TXT are in [delivery](../delivery/). Use only an authorized test audience. Do not import the scenario CSV as real contacts.
 
 ## Audience and automation
 One consented audience, marketing opt-in required. Record opt-in date, source, consent version, subscribed status, hard-bounce status, last visit, last return, saved-study date, assigned experiment arm. Suppress non-consent, unsubscribed, hard bounced and saved-study profiles before each send. Use one enrollment per campaign; enforce an idempotency key per profile/campaign/message. No re-enrollment unless a separately approved future campaign.
@@ -25,7 +25,9 @@ Use server-side authenticated event collection in an approved deployment, not an
 5. Create draft experiment variants using the protocol below. Maintain matching HTML/TXT and accessibility; preserve destination and attribution.
 6. Test seed deliveries and record actual sender-side screenshots, status and timestamps. Never use sample dashboard numbers as genuine results.
 
-Klaviyo alternative: recreate the same list opt-in, metric-triggered event rules, flow filters and delays; translate Mailchimp merge tags to the chosen platform's required unsubscribe/preferences tags, verify preview, keep messages in draft/manual until seed approval. Do not import unchanged Mailchimp footer tags into Klaviyo.
+## Klaviyo draft implementation — December 2, 2026
+
+Created via connected Klaviyo account: six hosted images, five HTML/code templates with platform-specific footer tags and plain-text alternatives, three unsent seed-only campaigns (launch subject A/B, discovery CTA A/B, return visit), one empty double-opt-in list, and a draft list-triggered flow with three email actions and two delays (2 and 3 days). Flow creation returned draft status and an email marketing consent filter. The actual draft flow is linear; the browser simulation demonstrates additional behavioral gates that are not yet wired in Klaviyo. Custom visit/return/save events, dynamic segments, winner criteria, allocation, inbox proofs, sender authentication and live suppression checks remain pending. No contact details or private account identifiers are published here. No emails were sent. The dashboard remains synthetic.
 
 ## Experiment protocol
 Launch subject A: Plum, just after dusk. B: A different light at 20:15. Same body/preheader/time. Discovery CTA A: Study Amber at 16:40. B: Explore the Amber finish. Same subject, placement, destination and time. Record variant in utm_content while retaining message identity, e.g. launch_plum_a and launch_plum_b; use equivalent distinct content tags for discovery. Assign 50/50 before sending; test one variable at a time. Primary unique click rate (unique clickers/delivered), secondary attributed save rate; bounce and unsubscribe guardrails. Opens diagnostic only. Predefine minimum detectable effect and sample size from a real baseline, run for the full seven-day attribution window, avoid peeking and report confidence intervals; if sample insufficient report inconclusive. Synthetic numbers do not imply a winner.
