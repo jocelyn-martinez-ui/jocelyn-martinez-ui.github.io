@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="325mm" height="54mm" viewBox="-3 -3 325 54" role="img"><title>belly band tooling</title>
+<g id="layer-1" inkscape:groupmode="layer" inkscape:label="Cut" aria-label="Cut">
+<path d="M0 0 L319 0 L319 48 L0 48 Z" fill="none" fill-rule="evenodd" stroke="#e70083" stroke-width="0.105"/>
+</g>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Score" aria-label="Score">
+<path d="M150 0 L150 48" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M152 0 L152 48" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M302 0 L302 48" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M304 0 L304 48" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+</g>
+</svg>

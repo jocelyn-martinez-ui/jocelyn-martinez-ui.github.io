@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="466mm" height="380mm" viewBox="-3 -3 466 380" role="img"><title>presentation folder tooling</title>
+<g id="layer-1" inkscape:groupmode="layer" inkscape:label="Cut" aria-label="Cut">
+<path d="M0 0 L446 0 L446 312 L446 315 L460 321 L460 365 L446 371 L446 374 L226 374 L226 371 L212 365 L212 321 L226 315 L226 312 L0 312 Z" fill="none" fill-rule="evenodd" stroke="#e70083" stroke-width="0.105"/>
+</g>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Score" aria-label="Score">
+<path d="M220 0 L220 312" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M226 0 L226 312" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M226 312 L446 312" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M226 315 L226 371" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M446 315 L446 371" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+</g>
+</svg>

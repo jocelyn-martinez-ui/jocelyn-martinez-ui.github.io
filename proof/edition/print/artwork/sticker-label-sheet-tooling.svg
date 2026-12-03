@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="154mm" height="111mm" viewBox="-3 -3 154 111" role="img"><title>sticker label sheet tooling</title>
+<g id="layer-1" inkscape:groupmode="layer" inkscape:label="Trim" aria-label="Trim">
+<path d="M0 0 L148 0 L148 105 L0 105 Z" fill="none" fill-rule="evenodd" stroke="#e70083" stroke-width="0.105"/>
+</g>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Kiss cut" aria-label="Kiss cut">
+<path d="M5 6 L69 6 L69 39 L5 39 Z" fill="none" fill-rule="evenodd" stroke="#00866d" stroke-width="0.105"/>
+<path d="M5 48 L69 48 L69 96 L5 96 Z" fill="none" fill-rule="evenodd" stroke="#00866d" stroke-width="0.105"/>
+<path d="M75 6 L139 6 L139 39 L75 39 Z" fill="none" fill-rule="evenodd" stroke="#00866d" stroke-width="0.105"/>
+<path d="M75 48 L139 48 L139 96 L75 96 Z" fill="none" fill-rule="evenodd" stroke="#00866d" stroke-width="0.105"/>
+</g>
+</svg>
