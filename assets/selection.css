@@ -34,15 +34,8 @@
   padding: 5% 4%; aspect-ratio: 1.83; min-width: 0;
 }
 .folio-plate img { display: block; height: auto; min-width: 0; }
-.folio-plate--proof {
-  background: #d6cabb;
-  background-image: linear-gradient(118deg,#dfd5c8 8%,#d0c1b0 78%,#c2ae99);
-}
-.folio-plate--proof img {
-  object-fit: contain; box-shadow: .18rem .38rem .65rem #3b211c32;
-}
-.folio-plate--proof img:first-child { width: 30%; }
-.folio-plate--proof img:last-child { width: 63%; }
+.folio-journal-cover { display: block; background: #df3915; }
+.folio-journal-cover img { display: block; width: 100%; height: auto; }
 .folio-plate--read { background: #383124; gap: 1px; }
 .folio-plate--read img { width: 31.5%; box-shadow: .08rem .24rem .45rem #100f0b80; }
 .folio-plate--record { background: #e0ebe6; color: #19342e; font-family: var(--sans); }
