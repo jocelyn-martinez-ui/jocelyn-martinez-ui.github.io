@@ -1,0 +1,9 @@
+Channel,Review scenario,Master,Delivery evidence,Outstanding sign-off
+Journal,Editor checks sequence and reading type,Structured layout and reconstruction,24 A5 pages and output-property report,Adobe host and printer profile
+Print,Producer checks dimensions and finishing,SVG and Illustrator reconstruction,Full-size flats and separate spot finishing plates,Die tolerances and physical samples
+Imaging,Art director checks paper edge and contact shadow,Layered PSD plus masks,Three rebuilds and source-to-finish plates,Native Photoshop review
+Advertising,Marketing lead checks copy and placement,Editable SVG,JPEG at each specified placement size,Media vendor acceptance
+Email,Editor checks message and destination,HTML with plain-text companion,Eight templates and campaign source checks,ESP delivery and inbox testing
+Motion,Studio producer checks frame count and captions,Python render and Adobe reconstruction,Six decoded H.264 files and caption tracks,Premiere and After Effects host test
+Capabilities,Client lead checks scope and decision owners,PPTX DOCX and SVG,Ten-slide capabilities deck and eight companion materials,Native Office rendering and display hardware
+Revision desk,Fictional reviewer inspects each R02,Three briefs and source build,Downloadable draft and revised pairs with measured print properties,Simulated review only
