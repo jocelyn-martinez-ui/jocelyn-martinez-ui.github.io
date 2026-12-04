@@ -39,7 +39,7 @@ for name in ('source.zip','issue-01-screen.pdf','issue-01-print.pdf','preflight.
     add(edition/'journal'/name)
 for name in ('print/proof-print-room.zip','image/proof-image-masters.zip','image/assets/acetate-source.jpg','image/assets/fold-final.webp','image/assets/index-final.webp','image/assets/signal-final.webp','motion/motion-handoff.zip'):
     add(edition/name)
-for folder in ('motion/renders','motion/captions','review','campaign','capabilities/files'):
+for folder in ('motion/renders','motion/masters','motion/captions','review','campaign','capabilities/files'):
     for path in files(edition/folder):
         add(path)
 add(edition/'capabilities/README.md')

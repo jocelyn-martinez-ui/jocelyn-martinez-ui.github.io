@@ -1,48 +1,140 @@
-"""Write an FCP 7 XML sequence for Premiere Pro import using renders from render.py --shots."""
+"""Build the feature's FCP 7 XML timeline or relink a delivered timeline on this machine."""
+import argparse
 from pathlib import Path
-import xml.etree.ElementTree as E
-from render import SEQUENCES,FPS,ROOT
+import xml.etree.ElementTree as ET
 
-size, clips = SEQUENCES["release-film"]
-def leaf(node,key,value):
-    e=E.SubElement(node,key);e.text=str(value);return e
-def rate(node):
-    r=E.SubElement(node,"rate");leaf(r,"timebase",FPS);leaf(r,"ntsc","FALSE")
-def video_format(node):
-    rate(node);leaf(node,"width",size[0]);leaf(node,"height",size[1])
-    leaf(node,"anamorphic","FALSE");leaf(node,"pixelaspectratio","square");leaf(node,"fielddominance","none")
-def audio_format(node):
-    leaf(node,"depth",16);leaf(node,"samplerate",48000)
-def timing(node,duration,start,end):
-    leaf(node,"duration",duration);rate(node)
-    for label,value in (("start",start),("end",end),("in",0),("out",end-start)):leaf(node,label,value)
-def media_file(node,name,n,kind):
-    f=E.SubElement(node,"file",id="file-"+name);leaf(f,"name",name)
-    leaf(f,"pathurl",(ROOT/"edit-media"/name).as_uri());rate(f);leaf(f,"duration",n)
-    media=E.SubElement(f,"media");k=E.SubElement(media,kind)
-    detail=E.SubElement(k,"samplecharacteristics")
-    if kind=="video":video_format(detail)
-    else:audio_format(detail);leaf(k,"channelcount",2)
-def write():
-    root=E.Element("xmeml",version="4");seq=E.SubElement(root,"sequence",id="PROOF-film")
-    total=sum(n for _,n in clips);leaf(seq,"name","A margin of error – picture edit")
-    leaf(seq,"duration",total);rate(seq)
-    time=E.SubElement(seq,"timecode");rate(time);leaf(time,"string","00:00:00:00");leaf(time,"frame",0);leaf(time,"displayformat","NDF")
-    media=E.SubElement(seq,"media");vid=E.SubElement(media,"video");fmt=E.SubElement(vid,"format");video_format(E.SubElement(fmt,"samplecharacteristics"))
-    vt=E.SubElement(vid,"track");cursor=0
-    for name,n in clips:
-        clip=E.SubElement(vt,"clipitem",id="clip-"+name);leaf(clip,"name",name.capitalize())
-        timing(clip,n,cursor,cursor+n);media_file(clip,name+".mp4",n,"video");cursor+=n
-    a=E.SubElement(media,"audio");leaf(a,"numOutputChannels",2)
-    af=E.SubElement(a,"format");audio_format(E.SubElement(af,"samplecharacteristics"))
-    for channel in (1,2):
-        at=E.SubElement(a,"track");clip=E.SubElement(at,"clipitem",id="original-mix-"+str(channel))
-        leaf(clip,"name","Original sound design");timing(clip,total,0,total)
-        if channel==1:media_file(clip,"original-mix.wav",total,"audio")
-        else:E.SubElement(clip,"file",id="file-original-mix.wav")
-        src=E.SubElement(clip,"sourcetrack");leaf(src,"mediatype","audio");leaf(src,"trackindex",channel)
-        leaf(at,"outputchannelindex",channel)
-    path=ROOT/"edit-media"/"picture-edit.xml";path.parent.mkdir(exist_ok=True)
-    E.indent(root);E.ElementTree(root).write(path,encoding="utf-8",xml_declaration=True)
-    print(path)
-if __name__=="__main__":write()
+ROOT = Path(__file__).resolve().parents[1]
+VIDEO_SIZE = 1280, 720
+SCORE = "score.wav"
+
+
+def field(node, name, value):
+    item = ET.SubElement(node, name)
+    item.text = str(value)
+    return item
+
+
+def timebase(node, fps):
+    rate = ET.SubElement(node, "rate")
+    field(rate, "timebase", fps)
+    field(rate, "ntsc", "FALSE")
+
+
+def picture_format(node, fps):
+    timebase(node, fps)
+    for key, value in zip(("width", "height"), VIDEO_SIZE):
+        field(node, key, value)
+    field(node, "anamorphic", "FALSE")
+    field(node, "pixelaspectratio", "square")
+    field(node, "fielddominance", "none")
+
+
+def sound_format(node):
+    field(node, "depth", 16)
+    field(node, "samplerate", 48000)
+
+
+def clip_timing(node, start, end, fps):
+    duration = end - start
+    field(node, "duration", duration)
+    timebase(node, fps)
+    for key, value in (("start", start), ("end", end), ("in", 0), ("out", duration)):
+        field(node, key, value)
+
+
+def add_file(parent, filename, duration, kind, fps):
+    entry = ET.SubElement(parent, "file", id="media-" + filename)
+    field(entry, "name", filename)
+    field(entry, "pathurl", filename)
+    timebase(entry, fps)
+    field(entry, "duration", duration)
+    stream = ET.SubElement(ET.SubElement(entry, "media"), kind)
+    characteristics = ET.SubElement(stream, "samplecharacteristics")
+    if kind == "video":
+        picture_format(characteristics, fps)
+    else:
+        sound_format(characteristics)
+        field(stream, "channelcount", 2)
+
+
+def sequence(shots, fps):
+    total = sum(count for _, count in shots)
+    document = ET.Element("xmeml", version="4")
+    edit = ET.SubElement(document, "sequence", id="PROOF-film")
+    field(edit, "name", "A margin of error — The Turning Edge")
+    field(edit, "duration", total)
+    timebase(edit, fps)
+    timecode = ET.SubElement(edit, "timecode")
+    timebase(timecode, fps)
+    field(timecode, "string", "00:00:00:00")
+    field(timecode, "frame", 0)
+    field(timecode, "displayformat", "NDF")
+
+    media = ET.SubElement(edit, "media")
+    video = ET.SubElement(media, "video")
+    picture_format(ET.SubElement(ET.SubElement(video, "format"), "samplecharacteristics"), fps)
+    v1 = ET.SubElement(video, "track")
+    start = 0
+    for number, (scene, count) in enumerate(shots, 1):
+        name = f"{number:02d}-{scene}.mp4"
+        clip = ET.SubElement(v1, "clipitem", id="cut-" + scene)
+        field(clip, "name", name)
+        clip_timing(clip, start, start + count, fps)
+        add_file(clip, name, count, "video", fps)
+        start += count
+
+    audio = ET.SubElement(media, "audio")
+    field(audio, "numOutputChannels", 2)
+    sound_format(ET.SubElement(ET.SubElement(audio, "format"), "samplecharacteristics"))
+    for channel in (1, 2):
+        track = ET.SubElement(audio, "track")
+        clip = ET.SubElement(track, "clipitem", id=f"mix-{channel}")
+        field(clip, "name", "Original score")
+        clip_timing(clip, 0, total, fps)
+        if channel == 1:
+            add_file(clip, SCORE, total, "audio", fps)
+        else:
+            ET.SubElement(clip, "file", id="media-" + SCORE)
+        source_track = ET.SubElement(clip, "sourcetrack")
+        field(source_track, "mediatype", "audio")
+        field(source_track, "trackindex", channel)
+        field(track, "outputchannelindex", channel)
+    return ET.ElementTree(document)
+
+
+def resolve_media(document, directory, portable):
+    """Portable XML uses sibling file names. Local XML contains escaped absolute file URLs."""
+    for file_node in document.findall(".//file[pathurl]"):
+        name = file_node.findtext("name")
+        if not name or Path(name).name != name:
+            raise ValueError(f"Invalid media filename {name!r}")
+        path = (directory / name).resolve()
+        if not path.is_file():
+            raise FileNotFoundError(f"Missing edit media: {path}")
+        file_node.find("pathurl").text = name if portable else path.as_uri()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--media-dir", type=Path, default=ROOT / "edit-media")
+    parser.add_argument("--output", type=Path, help="Default: picture-edit.xml in the media directory.")
+    parser.add_argument("--portable", action="store_true", help="Write sibling filenames for transport.")
+    parser.add_argument("--relink", action="store_true", help="Relocate existing XML with Python's standard library.")
+    args = parser.parse_args()
+    source = args.media_dir / "picture-edit.xml"
+    if args.relink:
+        document = ET.parse(source)
+    else:
+        from render import FEATURE_SHOTS, FPS
+
+        document = sequence(FEATURE_SHOTS, FPS)
+    resolve_media(document, args.media_dir, args.portable)
+    ET.indent(document)
+    target = args.output or source
+    target.parent.mkdir(parents=True, exist_ok=True)
+    document.write(target, encoding="utf-8", xml_declaration=True)
+    print(target)
+
+
+if __name__ == "__main__":
+    main()
