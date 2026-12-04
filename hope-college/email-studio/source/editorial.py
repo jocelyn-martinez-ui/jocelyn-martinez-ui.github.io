@@ -1,12 +1,13 @@
 """Image and typography layouts used by the donor correspondence builder."""
 from html import escape
 
-PAPER, NAVY, ORANGE = "#f8f4ea", "#002244", "#f47434"
+PAPER, NAVY, ORANGE = "#f8f4ea", "#002244", "#f46a1f"
 CREAM, GREY, INK = "#fffdf7", "#53606a", "#17303e"
 SANS, SERIF = "Arial,Helvetica,sans-serif", "Georgia,'Times New Roman',serif"
 TABLE = 'role="presentation" cellpadding="0" cellspacing="0" border="0"'
 PUBLIC = "https://jocelyn-martinez-ui.github.io/hope-college/"
 PHOTOS = {
+    "chapel-portrait": ("jpg",610,850,"Dimnent Memorial Chapel rises above the walk on Hope’s campus.","chapel"),
     "bench-portrait": ("jpg",812,1000,"An imagined printmaker rolls ink over a block in a sunlit studio.","studio"),
     "work-in-detail": ("jpg",1200,576,"Detail of the printmaker, brayer and worktable in the illustrative studio.","studio"),
     "press-detail": ("jpg",1200,420,"Ink, paper and a brayer in the illustrative print studio.","studio"),
@@ -17,7 +18,7 @@ PHOTOS = {
     "year-end": ("png",1200,304,"A letter, envelope and orange postage mark.","vector"),
     "monthly": ("png",1200,304,"A shelf of books with the first volume picked out in orange.","vector"),
 }
-HERO = {"launch":"bench-portrait","scholarships":"scholarships","alumni":"campus-panorama",
+HERO = {"launch":"chapel-portrait","scholarships":"scholarships","alumni":"campus-panorama",
         "giving-day":"giving-day","reminder":"press-detail","returning":"campus-door",
         "thank-you":"work-in-detail","impact":"press-detail","monthly":"monthly","year-end":"year-end"}
 
@@ -39,6 +40,10 @@ def label_row(text, bg=PAPER, fg=INK, top=18, bottom=12):
 def title(msg, color, emphasis, size=52, centre=False, br=True):
     sep = '<br>' if br else ' '
     alignment = 'center' if centre else 'left'
+    if msg["slug"] in {"launch", "alumni"}:
+        return (f'<h1 class="headline" style="margin:0;color:{color};font:700 {size}px/{size-2}px {SANS};'
+                f'letter-spacing:-2.4px;text-align:{alignment}">{escape(msg["head"])}{sep}'
+                f'<span style="color:{emphasis}">{escape(msg["emphasis"])}</span></h1>')
     return (f'<h1 class="headline" style="margin:0;color:{color};font:normal {size}px/{size}px {SERIF};'
             f'letter-spacing:-1.8px;text-align:{alignment}">{escape(msg["head"])}{sep}'
             f'<em style="font-weight:normal;color:{emphasis}">{escape(msg["emphasis"])}</em></h1>')
@@ -57,19 +62,20 @@ def cover(msg, preview):
                 +f'<p style="margin:14px 0 0;color:{fg};font:normal 18px/25px {SERIF};text-align:{align}">{deck}</p></td></tr>')
     if slug in ("launch","returning"):
         is_launch = slug=="launch"
-        bg, fg, accent = (NAVY,CREAM,"#ff9b65") if is_launch else (PAPER,NAVY,"#8b361c")
-        width = 250 if is_launch else 168
+        bg, fg, accent = (NAVY,"#ffffff",ORANGE) if is_launch else (PAPER,NAVY,"#8b361c")
+        width = 270 if is_launch else 168
         text = (f'<td class="split-text" width="{600-width}" valign="middle" bgcolor="{bg}" '
-                f'style="width:{(600-width)/6:.2f}%;padding:27px 19px 27px 30px;background:{bg}">'
-                +small(kicker,fg)+'<div style="height:17px;font-size:1px;line-height:17px">&nbsp;</div>'
-                +title(msg,fg,accent,53)+f'<p style="margin:14px 0 0;font:normal 16px/23px {SERIF};color:{fg}">{deck}</p></td>')
+                f'style="width:{(600-width)/6:.2f}%;padding:27px 18px 27px 30px;background:{bg}">'
+                +small(kicker,ORANGE if is_launch else fg)+'<div style="height:17px;font-size:1px;line-height:17px">&nbsp;</div>'
+                +title(msg,fg,accent,51)+f'<p style="margin:14px 0 0;font:normal 16px/23px {SERIF};color:{fg}">{deck}</p></td>')
         plate = (f'<td class="split-plate" width="{width}" valign="middle" align="center" '
                  f'style="width:{width/6:.2f}%;padding:0;line-height:0;background:{bg}">{image(key,preview,width)}</td>')
         return f'<tr><td bgcolor="{bg}"><table width="100%" {TABLE}><tr>{text+plate}</tr></table></td></tr>'
     if slug=="scholarships":
         return label_row(kicker)+heading(PAPER,NAVY,"#8b361c",size=58,br=False,before=4,after=21)+picture()
     if slug=="alumni":
-        return (label_row(kicker,NAVY,"#f7ae7d",22,11)+heading(NAVY,CREAM,CREAM,size=53,br=False,before=0)+picture())
+        return (label_row(kicker,ORANGE,NAVY,9,9)+picture()
+                +heading(PAPER,NAVY,NAVY,size=54,br=False,before=22,after=23))
     if slug=="giving-day":
         return label_row(kicker,ORANGE,NAVY,22,8)+heading(ORANGE,NAVY,NAVY,size=65,before=2,after=28)+picture()
     if slug=="reminder":
@@ -99,8 +105,9 @@ def credits(msg, preview):
         copy='Illustrative studio scene · AI-generated for the campaign.'
         link=f'<a href="{href}" style="{style}">Image notes</a>'
     else:
-        copy='Graves Hall · MSwierenga, 2023. Cropped and color-graded.'
-        link=(f'<a href="https://commons.wikimedia.org/wiki/File:Graves_Hall_at_Hope_College.jpg" style="{style}">Source</a>'
+        name, page, treatment = ('Dimnent Memorial Chapel', 'Dimnent_Memorial_Chapel', 'Portrait crop') if kind=='chapel' else ('Graves Hall', 'Graves_Hall_at_Hope_College', 'Color edit and crop')
+        copy=f'{name} · MSwierenga, 2023. {treatment}.'
+        link=(f'<a href="https://commons.wikimedia.org/wiki/File:{page}.jpg" style="{style}">Source</a>'
               f' · <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="{style}">CC BY-SA 4.0</a>')
     target=' target="_top"' if preview else ''
     return (f'<tr><td class="pad" bgcolor="{PAPER}" style="padding:13px 36px;background:{PAPER};border-top:1px solid #b9bab0;'

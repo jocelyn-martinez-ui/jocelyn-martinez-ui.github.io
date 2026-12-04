@@ -1,0 +1,26 @@
+Room to Learn · Hope College portfolio specimen
+
+A gift deserves a note of its own.
+
+You made room.
+
+A small note for a decision that mattered.
+
+Dear *|FNAME|*,
+
+Thank you for choosing to make room for a student. Whether you remembered a particular classroom or simply wanted to help someone begin, we appreciate the thought you put into that choice.
+
+We have gathered a few campus stories for you to take away. This note is yours to read at your own pace.
+
+Open the appreciation page
+https://jocelyn-martinez-ui.github.io/hope-college/giving/thanks.html?utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=thank_you_primary
+
+Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
+
+*|LIST:ADDRESSLINE|*
+
+Email preferences
+*|UPDATE_PROFILE|*
+
+Unsubscribe
+*|UNSUB|*

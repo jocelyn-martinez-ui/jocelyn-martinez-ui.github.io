@@ -1,4 +1,4 @@
-"""Build the portfolio previews, Klaviyo sources, module fragments and campaign manifest."""
+"""Build the portfolio previews, Klaviyo and Mailchimp sources, module fragments and campaign manifest."""
 import json
 from html import escape
 from editorial import cover, endplate, credits, HERO, PHOTOS
@@ -44,11 +44,11 @@ def label(text, color=NAVY):
 
 
 def paragraph(text, margin="0 0 15px", color=INK):
-    return f'<p style="margin:{margin};font:normal 17px/27px {SANS};color:{color}">{escape(text, quote=False)}</p>'
+    return f'<p style="margin:{margin};font:normal 18px/27px {SERIF};color:{color}">{escape(text, quote=False)}</p>'
 
 
 def h2(text, color=NAVY):
-    return f'<h2 style="margin:0 0 9px;color:{color};font:normal 28px/33px {SERIF}">{escape(text)}</h2>'
+    return f'<h2 style="margin:0 0 9px;color:{color};font:700 25px/30px {SANS}">{escape(text)}</h2>'
 
 
 def row(content, bg=WHITE, pad="0 44px 24px", cls="pad"):
@@ -105,7 +105,7 @@ def footer(preview):
 
 
 def masthead():
-    return row(f'<table {TABLE} width="100%"><tr><td style="font:normal 25px/29px {SERIF};color:{NAVY};letter-spacing:-.8px">Room to <em>Learn.</em></td><td align="right" style="font:700 12px/16px {SANS};letter-spacing:.4px;color:{NAVY}">HOPE COLLEGE<br><span style="font-weight:400">Portfolio edition</span></td></tr></table>',
+    return row(f'<table {TABLE} width="100%"><tr><td style="font:700 22px/25px {SANS};color:{NAVY};letter-spacing:-1px">Room to Learn<span style="color:#c45114">.</span></td><td align="right" style="font:700 12px/16px {SANS};letter-spacing:.4px;color:{NAVY}">HOPE COLLEGE<br><span style="font-weight:400">Portfolio edition</span></td></tr></table>',
                "#FAF8F1", "15px 30px")
 
 
@@ -141,12 +141,12 @@ body{{margin:0!important;padding:0!important;-webkit-text-size-adjust:100%;-ms-t
 table{{border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0}}
 img{{-ms-interpolation-mode:bicubic}}
 a:focus{{outline:3px solid #5482AB;outline-offset:2px}}
-@media only screen and (max-width:480px){{.pad{{padding-left:21px!important;padding-right:21px!important}}.headline{{font-size:38px!important;line-height:40px!important}}.split-text{{padding:17px 12px 17px 17px!important}}.split-text .headline{{font-size:33px!important;line-height:34px!important;letter-spacing:-1px!important}}}}
+@media only screen and (max-width:480px){{.pad{{padding-left:21px!important;padding-right:21px!important}}.headline{{font-size:38px!important;line-height:40px!important}}.split-text{{padding:17px 10px 17px 17px!important}}.split-text p{{overflow-wrap:break-word}}.split-text .headline{{font-size:33px!important;line-height:34px!important;letter-spacing:-1px!important}}}}
 </style>
 </head>
-<body style="margin:0;padding:0;background:#EAE9E2">
+<body style="margin:0;padding:0;background:#e9eef1">
 <div style="display:none;font-size:1px;line-height:1px;color:#EAE9E2;max-height:0;max-width:0;overflow:hidden;opacity:0;mso-hide:all">{escape(message["preheader"])}</div>
-<table {TABLE} width="100%" bgcolor="#EAE9E2" style="background:#EAE9E2"><tr><td align="center">
+<table {TABLE} width="100%" bgcolor="#EAE9E2" style="background:#e9eef1"><tr><td align="center">
 <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600"><tr><td><![endif]-->
 <table {TABLE} width="100%" align="center" bgcolor="#FFFFFF" style="width:100%;max-width:600px;background:#FFFFFF">
 {content}
@@ -184,20 +184,37 @@ def plaintext(message):
     return "\n\n".join(lines) + "\n"
 
 
+def mailchimp_source(content, html):
+    fields = {NAME: "*|FNAME|*", PREFS: "*|UPDATE_PROFILE|*", UNSUB: "*|UNSUB|*",
+              ADDRESS: "*|HTML:LIST_ADDRESS_HTML|*" if html else "*|LIST:ADDRESSLINE|*"}
+    for original, replacement in fields.items():
+        if original not in content:
+            raise ValueError(f"Missing platform field {original}")
+        content = content.replace(original, replacement)
+    return content
+
+
 def write_templates():
     export = []
+    (ROOT / "mailchimp").mkdir(exist_ok=True)
     for msg in MESSAGES:
         slug = msg["slug"]
         html_path = f"templates/{slug}.html"
         text_path = f"templates/{slug}.txt"
         preview_path = f"previews/{slug}.html"
-        (ROOT/html_path).write_text(render(msg,False))
-        (ROOT/text_path).write_text(plaintext(msg))
+        html = render(msg, False)
+        text = plaintext(msg)
+        (ROOT/html_path).write_text(html)
+        (ROOT/text_path).write_text(text)
+        mail_html = f"mailchimp/{slug}.html"
+        mail_text = f"mailchimp/{slug}.txt"
+        (ROOT/mail_html).write_text(mailchimp_source(html, True))
+        (ROOT/mail_text).write_text(mailchimp_source(text, False))
         (ROOT/preview_path).write_text(render(msg,True))
         if msg.get("module"):
             (ROOT/f'modules/{msg["module"]["kind"]}.html').write_text(module(msg,False) + "\n")
         export.append({**{k:msg[k] for k in ["slug","title","stage","subject","preheader","audience","objective","eligibility","measurement","cta","schedule","stream"]},
-                       "html":html_path,"text":text_path,"preview":preview_path,"image":f"assets/{HERO[slug]}.{PHOTOS[HERO[slug]][0]}",
+                       "mailchimp_html":mail_html,"mailchimp_text":mail_text,"html":html_path,"text":text_path,"preview":preview_path,"image":f"assets/{HERO[slug]}.{PHOTOS[HERO[slug]][0]}",
                        "url":destination(msg,False)})
     (ROOT/"modules/button.html").write_text(row(cta(MESSAGES[0],False)) + "\n")
     (ROOT/"modules/institutional-footer.html").write_text(footer(False) + "\n")

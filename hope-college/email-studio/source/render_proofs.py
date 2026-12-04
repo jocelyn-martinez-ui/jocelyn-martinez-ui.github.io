@@ -6,13 +6,12 @@ import shutil
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
-from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT/"manifest.json").read_text())
-PAPER = "#e9e1d4"
+PAPER = "#eff2f3"
 NAVY = "#002244"
-RUST = "#82391f"
+RUST = "#994117"
 SUBTLE = "#9d9a8e"
 
 
@@ -60,7 +59,8 @@ def compose(shots, caption="browser proof"):
         d.text((x,y+dh+17),label,font=proof_font(24,True),fill=NAVY)
         d.text((x,y+dh+51),size+" "+caption,font=proof_font(17),fill=RUST)
     art.save(ROOT/'proofs/correspondence-spread.webp',quality=87,method=6)
-    mobile=shots['alumni',375].crop((0,0,750,1110))
+    mobile=shots['alumni',375]
+    mobile=mobile.crop((0,0,mobile.width,round(555*mobile.width/375)))
     mobile.save(ROOT/'proofs/alumni-mobile.webp',quality=86,method=6)
 
 
@@ -70,6 +70,7 @@ def main():
     args=parser.parse_args()
     wanted={('launch',600),('alumni',375),('thank-you',375)}
     proof_rows=[];shots={}
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as runner:
         options={'executable_path':args.browser} if args.browser else {}
         browser=runner.chromium.launch(**options,args=['--no-sandbox'])

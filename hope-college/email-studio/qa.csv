@@ -1,11 +1,11 @@
-message,html_bytes,header_export,html_text_cta_parity,h1_alt_preheader,consent_and_personalization_tags,utm_and_route,local_preview_links,fluid_layout_and_outlook_fallback,responsive_markup,native_devices,inbox_clients
-launch,6458,812 x 1000 JPEG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-scholarships,7161,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-alumni,8022,1200 x 510 JPEG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-giving-day,6591,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-reminder,7108,1200 x 420 JPEG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-returning,6736,520 x 760 JPEG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-thank-you,5959,1200 x 576 JPEG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-impact,7939,1200 x 420 JPEG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-monthly,6776,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-year-end,6010,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+message,html_bytes,header_export,html_text_cta_parity,mailchimp_fields_and_destination,h1_alt_preheader,consent_and_personalization_tags,utm_and_route,local_preview_links,fluid_layout_and_outlook_fallback,responsive_markup,native_devices,inbox_clients
+launch,6659,610 x 850 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+scholarships,7224,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+alumni,8032,1200 x 510 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+giving-day,6654,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+reminder,7166,1200 x 420 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+returning,6797,520 x 760 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+thank-you,6025,1200 x 576 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+impact,8002,1200 x 420 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+monthly,6834,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+year-end,6081,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending

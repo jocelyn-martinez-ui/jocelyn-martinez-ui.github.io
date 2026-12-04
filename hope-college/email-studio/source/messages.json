@@ -9,9 +9,9 @@
     "objective": "Introduce the Hope Fund and invite a first visit to the scholarship gift form.",
     "eligibility": "At launch, require email marketing consent. Exclude active monthly donors, anyone within fourteen days of a gift, updates-only profiles, and readers at the contact cap.",
     "measurement": "Unique recipients clicking through to the scholarship gift form, divided by delivered emails.",
-    "kicker": "Annual giving",
-    "headline": "A seat at the table.",
-    "dek": "A scholarship invitation for the people who remember what it felt like to begin.",
+    "kicker": "The Hope Fund · Scholarships",
+    "headline": "Make room to learn.",
+    "dek": "Give another student the chance to pull up a chair.",
     "body": [
       "Think of the first time you pulled a chair up to a seminar table. Perhaps you had more questions than answers. The chance to sit there and ask was worth something.",
       "The Hope Fund supports student scholarships at Hope College. If someone once made room for you to learn, consider helping another student find that same opening."
@@ -22,13 +22,13 @@
     "params": {
       "fund": "scholarships"
     },
-    "alt": "An open book, its pages fanning across a reading table.",
+    "alt": "Dimnent Memorial Chapel rises above the walk on Hope’s campus.",
     "theme": "navy",
     "module": null,
     "schedule": "Week 1 · Monday, 10 a.m. ET",
     "stream": "Scholarship acquisition",
-    "head": "A seat at",
-    "emphasis": "the table.",
+    "head": "Make room",
+    "emphasis": "to learn.",
     "ab": {
       "a": "What would you make room for at Hope?",
       "b": "Make room for a scholarship seat"
@@ -80,9 +80,9 @@
     "objective": "Encourage a return to campus stories with an optional route to the Giving Day event page.",
     "eligibility": "Send on a newsletter cadence to readers with an alumni or campus-news preference. A donation is optional.",
     "measurement": "Unique visits to the student-story section. Track the optional event link separately.",
-    "kicker": "The alumni notebook",
-    "headline": "A closer look at campus.",
-    "dek": "Two details worth coming back for, even if it’s been years since your last walk across campus.",
+    "kicker": "Campus notebook · Alumni edition",
+    "headline": "The walk back.",
+    "dek": "From the Kruizenga gallery to the Macatawa watershed, two ways to revisit Hope.",
     "body": [
       "This issue begins with two tools students use to share what they are learning: the wall label and the field notebook."
     ],
@@ -107,12 +107,12 @@
     "path": "",
     "anchor": "stories",
     "params": {},
-    "alt": "A campus notebook below an arched window looking out on a field.",
+    "alt": "The brick walk leads past trees to the entrance of Graves Hall.",
     "theme": "navy",
     "schedule": "Week 2 · Thursday, 10 a.m. ET",
     "stream": "Consented alumni digest",
-    "head": "A closer look",
-    "emphasis": "at campus."
+    "head": "The walk",
+    "emphasis": "back."
   },
   {
     "slug": "giving-day",

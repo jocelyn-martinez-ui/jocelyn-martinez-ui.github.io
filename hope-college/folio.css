@@ -17,3 +17,7 @@
 .strip{background:white;font-weight:650;justify-content:flex-start}.alumni-edition{padding:clamp(3rem,6vw,6rem) 0;background:#f1f1ed;border-top:1px solid var(--rule)}
 h2,h3{font-family:Arial,sans-serif;font-weight:700;letter-spacing:-.062em}h2 em,h3 em{font-family:Georgia,serif;font-weight:400}.lede{font-family:Georgia,serif}.imageessay,.night{background:#002244}
 @media(max-width:680px){.campus-cover{grid-template-columns:1fr}.cover-copy{display:block;min-height:auto;padding:1.9rem var(--m) 2.1rem}.cover-copy h1{font-size:clamp(3.35rem,11.6vw,5.1rem);padding-top:1.5rem}.cover-copy h1 br{display:none}.cover-copy .deck{margin-top:1rem;max-width:23rem}.cover-copy>a{display:inline-block;padding-top:1.3rem}.landmark{height:clamp(15.5rem,72vw,24rem)}.landmark figcaption{font-size:.72rem}.folio-foot{display:block;font-size:.69rem;line-height:1.5}.folio-foot span{display:block}.strip{gap:.4rem 1rem}.alumni-edition .section-title{gap:1.1rem}}
+
+.college{flex-wrap:wrap}.credit-kind{border-left:1px solid #92a3b2;padding-left:.8rem;font-size:.75rem;letter-spacing:.055em;font-weight:400}.intro .links{margin-top:1.4rem}
+
+.cover-copy h1 strong{display:block}@media(max-width:680px){.cover-copy h1 strong{display:inline}}

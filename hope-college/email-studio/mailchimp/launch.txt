@@ -1,0 +1,26 @@
+Room to Learn · Hope College portfolio specimen
+
+An invitation to help the next student take a seat.
+
+Make room to learn.
+
+Give another student the chance to pull up a chair.
+
+Dear *|FNAME|*,
+
+Think of the first time you pulled a chair up to a seminar table. Perhaps you had more questions than answers. The chance to sit there and ask was worth something.
+
+The Hope Fund supports student scholarships at Hope College. If someone once made room for you to learn, consider helping another student find that same opening.
+
+Explore scholarship giving
+https://jocelyn-martinez-ui.github.io/hope-college/giving/?fund=scholarships&utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=launch_primary#give
+
+Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
+
+*|LIST:ADDRESSLINE|*
+
+Email preferences
+*|UPDATE_PROFILE|*
+
+Unsubscribe
+*|UNSUB|*
