@@ -191,3 +191,9 @@ footer.shell { padding-block:32px 50px; }
   .print-nav nav { gap: 8px; }
   .print-nav .brand { font-size: 1.45rem; }
 }
+
+#open-register .filepanel { grid-template-columns: minmax(0,2.2fr) minmax(13rem,.85fr); align-items: start; }
+.register-sheet { display: block; border: 1px solid var(--rule); }
+#open-register .register-sheet img { height: auto; padding: 0; }
+#open-register .register-caption { margin-bottom: 1.2rem; font: italic clamp(1.35rem,2vw,2rem)/1.18 Georgia,serif; }
+@media (max-width: 760px) { #open-register .filepanel { grid-template-columns: minmax(0,1fr); } }
