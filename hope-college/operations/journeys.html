@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#002244"><meta name="description" content="Explore seven donor engagement workflows with fictional profiles, eligibility checks and conditional messages in Jocelyn Martinez’s retrospective Hope College campaign.">
+<title>Donor journeys · Room to Learn | Jocelyn Martinez</title>
+<link rel="stylesheet" href="operations.css"><script defer src="journey-rules.js"></script><script defer src="journeys.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to journey explorer</a>
+<header class="mast"><div class="shell mast-inner">
+<a class="brand" href="../"><svg class="folio" aria-hidden="true" viewBox="0 0 46 36"><path fill="#002244" d="M1 3c9-1 16 0 21 4v26C15 28 8 28 1 28z"/><path fill="#F46A1F" d="M45 3C36 2 29 3 24 7v26c7-5 14-5 21-5z"/></svg>Room to Learn</a>
+<nav aria-label="Campaign"><a href="../">Case study</a><a href="journeys.html" aria-current="page">Donor journeys</a><a href="reporting.html">Campaign report</a></nav>
+</div></header>
+<main id="main" class="shell">
+<div class="hero"><div><p class="kicker">Hope College · Retrospective campaign</p><h1>Donor journeys</h1>
+<p class="deck">A gift can arrive between an invitation and its reminder. Follow a fictional supporter through the decisions that shape their next email.</p></div>
+<aside class="margin-note"><h2>Try the handoff</h2><p>June receives the Giving Day announcement. See what happens if she gives before the afternoon reminder.</p><button type="button" class="text-button" id="gift-example">Run June’s example</button></aside></div>
+<noscript><p>Enable JavaScript to run the interactive cases. The <a href="data/journey-playbook.md">journey playbook</a> contains all seven routes.</p></noscript>
+<section class="block sim-layout" aria-label="Simulated donor journey">
+<form class="controls-pane" id="scenario">
+<h2>Set a scenario</h2>
+<div class="control"><label for="person">Fictional supporter</label><select id="person" name="person"></select><p id="profile-note" class="selection-note"></p></div>
+<div id="segments" class="segment-list" aria-label="Audience memberships"></div>
+<div class="control"><label for="flow">Workflow</label><select id="flow" name="flow"></select></div>
+<div class="control"><label for="change">After the first checkpoint</label><select id="change" name="change"></select></div>
+<fieldset><legend>Contact rules</legend>
+<label class="check"><input id="consent" type="checkbox" checked>Email consent on file</label>
+<label class="check"><input id="pause-asks" type="checkbox">Updates only, pause fundraising asks</label>
+<label class="check"><input id="at-cap" type="checkbox">Two recent marketing contacts</label>
+<label class="check"><input id="replay" type="checkbox">Replay the same trigger ID</label>
+</fieldset>
+<button type="button" id="reset">Reset scenario</button>
+</form>
+<div class="flow-output">
+<header><p class="kicker">Decision trace · Simulation</p><h2 id="flow-title">Giving Day reminders</h2><p id="flow-note">Thursday of the fourth sample week is Giving Day.</p></header>
+<ol class="timeline" id="timeline"></ol>
+<p class="result-strip" role="status" id="result" aria-live="polite" aria-atomic="true"></p>
+<p class="source-note">All actions run in memory. The people, event IDs and contact histories are fictional. This explorer never sends a message.</p>
+</div>
+</section>
+<section class="block"><div class="section-head"><h2>Routing rules</h2><p>Memberships overlap. Consent, circumstances and time determine whether the next message is eligible.</p></div>
+<details open><summary>Eligibility across seven workflows</summary><div><ul class="rule-list" id="rule-index"></ul></div></details>
+<details><summary>Permission, priority and contact frequency</summary><div class="stack"><p>Check marketing consent and deliverability when each message is due. Withdrawing consent or recording a hard bounce stops all portfolio marketing. An updates-only preference limits appeals and keeps eligible editorial messages available.</p>
+<p>A recent gift pauses new asks for 14 days. Active monthly supporters are excluded from general appeals. The schedule allows at most two regular marketing contacts in a rolling seven-day window. A courtesy acknowledgment takes priority over the regular cap and counts toward subsequent contact frequency. Formal receipts are outside this simulation.</p>
+<p>New gift events take precedence over queued solicitations. Only the appreciation workflow owns the first goodwill note for a settled gift. The first-time stewardship workflow owns that donor’s later follow-up. A replayed trigger is keyed to the supporter, workflow and event so repeat delivery cannot create another enrollment.</p></div></details>
+<details><summary>Timing and conditional content</summary><div class="stack"><p>The model uses Eastern time and offsets from a sample trigger. On Giving Day the announcement is due the preceding Thursday at 10 a.m., and the reminder is due on Giving Day at 4 p.m. Most other editorial messages are scheduled at 10 a.m. on their due day.</p><p>The interest field selects a scholarship, academic or campus-life module. Role changes the Giving Day opening. Event and recurring follow-ups require a click on the first message. A newly settled gift, a new monthly plan or withdrawal of consent supersedes stale instructions.</p></div></details>
+</section>
+<section class="block split-pane"><div class="stack"><h2>Journey handoff</h2><p>Use the matrix to review how interests, giving history and permission interact. The source implements the same conditions shown here.</p></div>
+<ul class="file-list"><li><a href="data/journey-playbook.md" download>Workflow playbook</a><small>Markdown · triggers, timing, exclusions and verification cases</small></li><li><a href="data/segment-matrix.csv" download>Audience and suppression matrix</a><small>CSV · eight overlapping segments</small></li><li><a href="journey-rules.js" download>Simulation rules</a><small>JavaScript · fictional profiles, cadence and branching</small></li><li><a href="../email-studio/">Explore the eight email designs</a></li></ul></section>
+</main>
+<footer class="shell foot"><a href="../">Hope College case study</a><a href="reporting.html">Open the campaign report</a></footer>
+</body></html>

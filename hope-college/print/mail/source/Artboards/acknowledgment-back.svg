@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="414pt" height="324pt" viewBox="-9 -9 414 324">
+  <title>Acknowledgment card · reverse | Room to Learn</title>
+  <g id="Print-art">
+    <rect x="-9" y="-9" width="414" height="324" fill="#fffdf9" />
+    <text x="23" y="28" font-size="7.2" letter-spacing="0.756" font-family="Liberation Sans" font-style="normal" font-weight="bold" fill="#002244">SCHOLARSHIP STEWARDSHIP</text>
+    <rect x="23" y="42" width="350" height="0.6" fill="#002244" />
+    <text x="22" y="85" font-size="24" letter-spacing="0" font-family="Liberation Serif" font-style="italic" font-weight="normal" fill="#002244">Dear friend,</text>
+    <text x="23" y="119" font-size="13.4" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">Thank you for making a scholarship part of your giving. A gift</text>
+    <text x="23" y="137.2" font-size="13.4" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">like yours helps a student meet the cost of a semester and return</text>
+    <text x="23" y="155.39999999999998" font-size="13.4" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">to the work they have begun.</text>
+    <text x="23" y="185.59999999999997" font-size="13.4" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">We hope you think of this studio, and of the rooms that shaped</text>
+    <text x="23" y="203.79999999999995" font-size="13.4" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">your own curiosity.</text>
+    <text x="23" y="238.99999999999994" font-size="16" letter-spacing="0" font-family="Liberation Serif" font-style="italic" font-weight="normal" fill="#002244">Room to Learn</text>
+    <rect x="23" y="261" width="350" height="0.6" fill="#002244" />
+    <text x="23" y="282" font-size="7.4" letter-spacing="0" font-family="Liberation Sans" font-style="normal" font-weight="normal" fill="#555656">Portfolio stewardship specimen</text>
+    <text x="288.096" y="282" font-size="7.4" letter-spacing="0" font-family="Liberation Sans" font-style="normal" font-weight="normal" fill="#555656">Front  /  Studio illustration</text>
+  </g>
+  <g id="Trim-and-safe-guides" display="none" fill="none">
+    <rect x="0" y="0" width="396" height="306" stroke="#00a4ff" />
+    <rect x="18" y="18" width="360" height="270" stroke="#ec0097" />
+  </g>
+</svg>

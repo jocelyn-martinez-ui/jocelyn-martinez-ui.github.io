@@ -1,0 +1,11 @@
+dataset,week,mailing,arm,attempted,delivered,unique_clickers,unsubscribes
+synthetic_demo,1,Annual giving launch,A,2000,1978,86,2
+synthetic_demo,1,Annual giving launch,B,2000,1975,106,3
+synthetic_demo,1,First-time donor thank-you,,14,14,2,0
+synthetic_demo,2,Scholarship field note,,3420,3382,171,3
+synthetic_demo,2,First-time donor thank-you,,24,24,4,0
+synthetic_demo,3,Alumni newsletter,,2730,2708,121,2
+synthetic_demo,3,Giving Day announcement,,3440,3400,182,4
+synthetic_demo,3,First-time donor thank-you,,12,11,2,0
+synthetic_demo,4,Giving Day reminder,,3090,3054,208,5
+synthetic_demo,4,First-time donor thank-you,,39,39,6,0

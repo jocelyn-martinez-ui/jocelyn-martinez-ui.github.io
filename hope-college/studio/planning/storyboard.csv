@@ -1,0 +1,12 @@
+film,in_seconds,out_seconds,overline,kinetic_title,on_screen_copy,illustration,ground
+giving-day,0,5,HOPE COLLEGE     /     DAY OF GIVING,One day. One purpose.,Make room for student scholarships.,book,dark
+giving-day,5,10,THE HOPE FUND,Scholarships start here.,An annual gift supports access to a Hope education.,chair,orange
+giving-day,10,15,ROOM TO LEARN     /     GIVING DAY,Join the Day of Giving.,Explore the scholarship appeal.,book,light
+scholarship,0,5.5,SCHOLARSHIP FIELD NOTES,Before the first page.,What makes room for a semester of learning?,book,light
+scholarship,5.5,11,THE SEMINAR,A seat at the table.,A reading. A question. A new way to see.,chair,dark
+scholarship,11,16.5,THE WORKBENCH,A second attempt.,"Time to test a first idea, then try again.",notebook,orange
+scholarship,16.5,22,AFTER CLASS,One more chapter.,The work continues beyond the classroom.,lamp,light
+scholarship,22,30,ROOM TO LEARN     /     THE HOPE FUND,Help make that room.,Annual gifts to the Hope Fund support student scholarships.,book,dark
+progress,0,6,GIVING DAY     /     PROGRESS STUDY,Example gifts,Each filled folio represents ten example gifts. Simulated counts for this portfolio specimen.,counter,dark
+appreciation,0,4,A NOTE OF APPRECIATION,For the seat at the table.,For the chance to keep learning.,chair,light
+appreciation,4,8,ROOM TO LEARN     /     THANK YOU,You made room.,Thank you for supporting scholarships.,book,orange

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="690" viewBox="0 0 1600 690" role="img" aria-labelledby="title desc"><title id="title">Room for a second try</title><desc id="desc">An ink-blue title panel joins an uninterrupted studio photograph at the face and brayer.</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="749" y="0" width="851" height="690"/></clipPath></defs>
+<rect x="0" y="0" width="1600" height="690" fill="#002244"/>
+<g clip-path="url(#clip-0)"><image x="565.357" y="0.000" width="1034.643" height="690.000" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="60" y="82" font-family="DM Sans" font-style="normal" font-weight="500" font-size="24" fill="#F7F3E8" text-anchor="start">ROOM TO LEARN</text>
+<rect x="60" y="111" width="628" height="2" fill="#F46A1F"/>
+<text x="51" y="302" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="124" fill="#F7F3E8" text-anchor="start">Room for</text>
+<text x="50" y="440" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="114" fill="#F7F3E8" text-anchor="start">a second try.</text>
+<text x="64" y="557" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="27" fill="#F7F3E8" text-anchor="start">A scholarship appeal from the workbench.</text>
+<text x="63" y="640" font-family="DM Sans" font-style="normal" font-weight="500" font-size="19" fill="#F7F3E8" text-anchor="start">EXPLORE THE HOPE FUND</text>
+</svg>

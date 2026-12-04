@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc"><title id="title">The second pull</title><desc id="desc">A printmaker draws a brayer across a carved block. A paper panel reads “The second pull. One more chance to learn from the first.”</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="0" y="103" width="1080" height="660"/></clipPath></defs>
+<rect x="0" y="0" width="1080" height="1350" fill="#F7F3E8"/>
+<rect x="0" y="0" width="1080" height="103" fill="#002244"/>
+<path d="M0 4 Q11 1 20 8 L20 28 Q10 21 0 24Z M24 8 Q33 1 44 4 L44 24 Q34 21 24 28Z" transform="translate(59 35) scale(1.1)" fill="#F46A1F"/>
+<text x="130" y="69" font-family="DM Sans" font-style="normal" font-weight="500" font-size="27" fill="#F7F3E8" text-anchor="start">ROOM TO LEARN</text>
+<text x="1020" y="69" font-family="DM Sans" font-style="normal" font-weight="500" font-size="22" fill="#F7F3E8" text-anchor="end">SCHOLARSHIP FIELD NOTES</text>
+<g clip-path="url(#clip-0)"><image x="0.000" y="58.471" width="1080.000" height="720.248" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="61" y="934" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="148" fill="#002244" text-anchor="start">The second</text>
+<text x="55" y="1100" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="174" fill="#002244" text-anchor="start">pull.</text>
+<rect x="61" y="1163" width="957" height="2" fill="#002244"/>
+<text x="61" y="1228" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="37" fill="#002244" text-anchor="start">One more chance to learn from the first.</text>
+<text x="61" y="1311" font-family="DM Sans" font-style="normal" font-weight="500" font-size="20" fill="#002244" text-anchor="start">AN ANNUAL GIVING EDITION</text>
+<text x="1018" y="1311" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="21" fill="#002244" text-anchor="end">01 / 04</text>
+</svg>

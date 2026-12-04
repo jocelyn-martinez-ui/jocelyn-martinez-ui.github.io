@@ -1,0 +1,36 @@
+# Room to Learn donor correspondence
+
+Ten retrospective, AI-assisted portfolio specimens for Jocelyn Martinez’s Hope College case study. Open index.html for the gallery or a file in previews for a single message. Each displayed recipient is fictional. Five photographic JPEG crops sit alongside the original PNG/SVG artwork in assets. Layout, reading order and image treatment are set in source/editorial.py.
+
+## Edit and hand off
+
+1. Use send-sheet.csv to choose the message, audience, subject and preheader.
+2. Give the matching templates/ HTML and TXT to the email producer. Browser previews substitute a fictional profile and local consent controls. The send sources contain Klaviyo merge tags, full public asset URLs and UTM-tagged links to the demonstration microsite.
+3. Import the HTML as a coded Klaviyo template. Set the subject and preheader from the sheet and use the TXT as the plain-text alternative. Keep the recipient list restricted to controlled fictional fixtures for this portfolio campaign. A live account supplies the sender address and preference destinations.
+4. Inspect rendered results for a named profile and an empty first name. Apply consent, current gift status, deduplication, frequency and audience exclusions before enabling any production use. See handoff.html and qa.csv for test coverage.
+
+The download opens offline with its local artwork. The cross-channel campaign links in downloaded previews point to the published demonstration and require a connection. Local browser security can limit automatic iframe sizing for files opened directly. Opening individual previews or serving the folder locally gives the full reading experience.
+
+## Source
+
+The manifest describes all ten messages. Reusable row fragments in modules/ can be inserted in the main table. Each fragment is a complete table row with inline styles. Text and student-story facts are edited in source/messages.json.
+
+From the repository’s email-studio directory, use Python 3 to run source/build.py, then source/gallery.py, then source/package.py. source/make_art.py optionally regenerates the PNGs from the illustrated artwork with Inkscape and Pillow. The JSON, CSS, HTML, SVG, JavaScript and plain text remain directly editable. No build is required for the published static site.
+
+## Editorial notes
+
+The scholarship story cites Hope’s exhibition record. The museum program and the scholarship fund are described independently. The Giving Day progress example and monthly arithmetic are illustrative. The archive includes the eight recovered vector artwork masters, their PNG exports and the five photographic crops. The supplied sources use standard Georgia/Times and Arial/Helvetica stacks.
+
+Klaviyo personalization reference  
+https://help.klaviyo.com/hc/en-us/articles/4408802648731
+
+Hope College annual giving  
+https://hope.edu/give/annual-giving.html
+
+Kruizenga student-curated exhibit record  
+https://calendar.hope.edu/event/telling-their-stories-student-curated-exhibitions
+
+
+## Presentation evidence
+
+The photographic montage in proofs/correspondence-spread.webp presents three art-directed excerpts based on the message copy and assets. Reproduce it with source/render_layout_proof.py. Open the corresponding previews for the full HTML at a selectable width. source/render_proofs.py can produce a separate Chromium rendering check for 320, 375, 600 and 768 CSS pixels on a computer with Chromium and Playwright installed. qa.csv records the structural checks actually performed. Native inbox, dark-mode, and sender-account tests remain pending.

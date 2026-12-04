@@ -1,0 +1,353 @@
+[
+  {
+    "slug": "launch",
+    "title": "Scholarship campaign launch",
+    "stage": "Invitation",
+    "subject": "What would you make room for at Hope?",
+    "preheader": "An invitation to help the next student take a seat.",
+    "audience": "Opted-in alumni, families and friends who are new to the campaign.",
+    "objective": "Introduce the Hope Fund and invite a first visit to the scholarship gift form.",
+    "eligibility": "At launch, require email marketing consent. Exclude active monthly donors, anyone within fourteen days of a gift, updates-only profiles, and readers at the contact cap.",
+    "measurement": "Unique recipients clicking through to the scholarship gift form, divided by delivered emails.",
+    "kicker": "Annual giving",
+    "headline": "A seat at the table.",
+    "dek": "A scholarship invitation for the people who remember what it felt like to begin.",
+    "body": [
+      "Think of the first time you pulled a chair up to a seminar table. Perhaps you had more questions than answers. The chance to sit there and ask was worth something.",
+      "The Hope Fund supports student scholarships at Hope College. If someone once made room for you to learn, consider helping another student find that same opening."
+    ],
+    "cta": "Explore scholarship giving",
+    "path": "",
+    "anchor": "give",
+    "params": {
+      "fund": "scholarships"
+    },
+    "alt": "An open book, its pages fanning across a reading table.",
+    "theme": "navy",
+    "module": null,
+    "schedule": "Week 1 · Monday, 10 a.m. ET",
+    "stream": "Scholarship acquisition",
+    "head": "A seat at",
+    "emphasis": "the table.",
+    "ab": {
+      "a": "What would you make room for at Hope?",
+      "b": "Make room for a scholarship seat"
+    }
+  },
+  {
+    "slug": "scholarships",
+    "title": "Student impact story",
+    "stage": "Cultivation",
+    "subject": "Who writes the museum label?",
+    "preheader": "How Hope students chose what visitors would read at the Kruizenga.",
+    "audience": "Opted-in scholarship prospects and supporters interested in student life.",
+    "objective": "Show how students shape a museum visit and invite an interested reader to learn more.",
+    "eligibility": "Send to consented campus-story readers. In a donor stewardship branch, use this editorial edition after the gift thank-you. Apply the rolling contact cap.",
+    "measurement": "Distinct readers opening the student-story section per delivered message. Track the source record separately.",
+    "kicker": "Student work / Museum notes",
+    "headline": "Who writes the label?",
+    "dek": "Sometimes the most revealing part of an exhibition is the small card beside the frame.",
+    "body": [
+      "A museum label has room for only a few sentences. What would you want a stranger to notice? At Hope’s Kruizenga Art Museum, students got to answer that question themselves."
+    ],
+    "module": {
+      "kind": "story",
+      "label": "From the campus archive",
+      "title": "An exhibition in students’ own words",
+      "body": "In a series that began in 2023, members of multicultural student organizations selected works from the collection and wrote about what their choices meant to them. Their labels made room for a visitor to encounter the work through a student’s eyes.",
+      "link": "Read the museum’s exhibition record",
+      "url": "https://calendar.hope.edu/event/telling-their-stories-student-curated-exhibitions"
+    },
+    "closing": "Their labels offer a way to see a college education in use. Read this account alongside a student fieldwork story and spend a little more time with the work itself.",
+    "cta": "Read the student stories",
+    "path": "",
+    "anchor": "stories",
+    "params": {},
+    "alt": "A framed print and a museum label alongside an open museum notebook.",
+    "theme": "paper",
+    "schedule": "Week 2 · Monday, 10 a.m. ET",
+    "stream": "Campus-interest or stewardship touch",
+    "head": "Who writes",
+    "emphasis": "the label?"
+  },
+  {
+    "slug": "alumni",
+    "title": "Alumni engagement newsletter",
+    "stage": "Engagement",
+    "subject": "Campus notebook: the labels students wrote",
+    "preheader": "A museum story, a field notebook and an invitation to Giving Day.",
+    "audience": "Opted-in alumni and previous event participants who have chosen campus updates.",
+    "objective": "Encourage a return to campus stories with an optional route to the Giving Day event page.",
+    "eligibility": "Send on a newsletter cadence to readers with an alumni or campus-news preference. A donation is optional.",
+    "measurement": "Unique visits to the student-story section. Track the optional event link separately.",
+    "kicker": "The alumni notebook",
+    "headline": "A closer look at campus.",
+    "dek": "Two details worth coming back for, even if it’s been years since your last walk across campus.",
+    "body": [
+      "This issue begins with two tools students use to share what they are learning: the wall label and the field notebook."
+    ],
+    "module": {
+      "kind": "digest",
+      "label": "Inside this issue",
+      "items": [
+        {
+          "title": "From the museum wall",
+          "body": "Students selected objects and wrote labels for a series at the Kruizenga. Follow their choices into the gallery."
+        },
+        {
+          "title": "From the watershed",
+          "body": "Follow a campus research story into the Macatawa watershed, where fieldwork gives students a different kind of classroom."
+        }
+      ],
+      "eventTitle": "Giving Day, from wherever you are",
+      "eventBody": "Preview the campaign event and the areas you can choose to support.",
+      "eventCta": "View the Giving Day program"
+    },
+    "cta": "Read the campus stories",
+    "path": "",
+    "anchor": "stories",
+    "params": {},
+    "alt": "A campus notebook below an arched window looking out on a field.",
+    "theme": "navy",
+    "schedule": "Week 2 · Thursday, 10 a.m. ET",
+    "stream": "Consented alumni digest",
+    "head": "A closer look",
+    "emphasis": "at campus."
+  },
+  {
+    "slug": "giving-day",
+    "title": "Giving Day announcement",
+    "stage": "Event invitation",
+    "subject": "Which part of Hope would you give to?",
+    "preheader": "Choose a fund before the sample Giving Day begins.",
+    "audience": "Opted-in alumni, parents and community members eligible for the Giving Day campaign.",
+    "objective": "Help readers choose the area they want to support before the day opens.",
+    "eligibility": "Week three, Thursday at 10 a.m. Eastern. Recheck ask preferences, recurring status, the fourteen-day post-gift pause and the frequency cap before the sample invitation.",
+    "measurement": "Eligible recipients who visit the Giving Day page and explore a designation.",
+    "kicker": "Day of Giving / Save the day",
+    "headline": "One day. Your choice.",
+    "dek": "Think of the corner of campus you would return to first.",
+    "body": [
+      "Would you head straight for the studio, the stacks or a familiar classroom? Chances are, there’s a reason that place came to mind.",
+      "In this Giving Day preview, you can choose the area that means something to you. Start with student scholarships, then explore the other example designations."
+    ],
+    "module": {
+      "kind": "event",
+      "label": "Sample Giving Day",
+      "title": "What happens on the day",
+      "body": "The campaign page opens with three fund choices. Take a moment to read them and decide where you would direct a sample gift."
+    },
+    "cta": "Preview Giving Day",
+    "path": "giving-day.html",
+    "anchor": "",
+    "params": {},
+    "alt": "Three open doorways lead to books, a desk lamp and an easel.",
+    "theme": "orange",
+    "schedule": "Week 3 · Thursday, 10 a.m. ET",
+    "stream": "Giving Day invitation",
+    "head": "One day.",
+    "emphasis": "Your choice."
+  },
+  {
+    "slug": "reminder",
+    "title": "Giving Day fundraising reminder",
+    "stage": "Event reminder",
+    "subject": "Still thinking about a Giving Day gift?",
+    "preheader": "One reminder and a direct route to choose your fund.",
+    "audience": "Consented Giving Day visitors who requested or qualified for one reminder.",
+    "objective": "Offer one short return path while the sample Giving Day is still open.",
+    "eligibility": "Check before the final scheduled reminder. Suppress same-day gifts, recurring supporters, opted-out profiles and anyone already reminded.",
+    "measurement": "Unique reminder recipients who complete the demonstration gift, with reminder frequency held to one.",
+    "kicker": "Day of Giving / Afternoon note",
+    "headline": "There’s still room.",
+    "dek": "A short note for anyone who meant to come back today.",
+    "body": [
+      "If today got away from you, the sample Giving Day form is still open. You can go straight to fund selection, choose an amount and review it before confirming."
+    ],
+    "module": {
+      "kind": "progress",
+      "label": "Participation meter · Synthetic example",
+      "title": "60 of 100 sample gifts",
+      "body": "The meter counts individual demo gifts. Every gift advances it by one."
+    },
+    "cta": "Choose a fund",
+    "path": "",
+    "anchor": "give",
+    "params": {},
+    "alt": "A stack of paper slips next to an afternoon clock.",
+    "theme": "paper",
+    "schedule": "Week 4 · Thursday, 4 p.m. ET",
+    "stream": "Giving Day reminder",
+    "head": "There’s",
+    "emphasis": "still room."
+  },
+  {
+    "slug": "returning",
+    "title": "Returning donor appeal",
+    "stage": "Renewal",
+    "subject": "Would you make room again?",
+    "preheader": "A scholarship invitation for someone who has supported students before.",
+    "audience": "Consented past supporters with a scholarship interest, at least one previous gift and a gap of 365 days or more.",
+    "objective": "Recognize a previous choice and make it easy to consider one new scholarship gift.",
+    "eligibility": "After a campus reading note, wait ten days. Recheck new giving, monthly status, the fourteen-day ask pause, fundraising preference and contact cap.",
+    "measurement": "Distinct renewing donors divided by eligible delivered recipients in the renewal send. Count a settled gift once.",
+    "kicker": "A letter to a returning supporter",
+    "headline": "A place for you again.",
+    "dek": "When you gave before, you made a choice about who belongs in the room.",
+    "body": [
+      "The last time you supported students, you may have thought of a professor, a friend or a room on campus where someone took your ideas seriously. Whatever brought you to that decision, thank you.",
+      "A new class is finding its own rooms. If student scholarships still feel close to your reasons for giving, the Hope Fund offers a way to take part again. You can review the designation and choose the amount that suits you."
+    ],
+    "cta": "Consider a scholarship gift",
+    "path": "",
+    "anchor": "give",
+    "params": {
+      "fund": "scholarships"
+    },
+    "module": null,
+    "theme": "paper",
+    "schedule": "Ten days after a lapsed donor’s reading note",
+    "stream": "Conditional renewal branch",
+    "head": "A place for",
+    "emphasis": "you again."
+  },
+  {
+    "slug": "thank-you",
+    "title": "Donor thank-you",
+    "stage": "Stewardship",
+    "subject": "Thank you for making room",
+    "preheader": "A gift deserves a note of its own.",
+    "audience": "Consented first-time, returning or monthly supporters with a settled fictional gift event.",
+    "objective": "Acknowledge the gift and offer a campus reading without a new ask.",
+    "eligibility": "One acknowledgment per settled demo gift ID, subject to consent and deliverability. An acknowledgment has priority and counts toward later contact caps.",
+    "measurement": "Unique eligible settled gift events acknowledged once. Revenue is outside this message’s purpose.",
+    "kicker": "A note of thanks",
+    "headline": "You made room.",
+    "dek": "A small note for a decision that mattered.",
+    "body": [
+      "Thank you for choosing to make room for a student. Whether you remembered a particular classroom or simply wanted to help someone begin, we appreciate the thought you put into that choice.",
+      "We have gathered a few campus stories for you to take away. This note is yours to read at your own pace."
+    ],
+    "cta": "Open the appreciation page",
+    "path": "thanks.html",
+    "anchor": "",
+    "params": {},
+    "alt": "An open envelope with a folded orange note inside.",
+    "theme": "paper",
+    "module": null,
+    "schedule": "On each eligible settled sample gift",
+    "stream": "Gift appreciation flow",
+    "head": "You made",
+    "emphasis": "room."
+  },
+  {
+    "slug": "impact",
+    "title": "Post-campaign impact update",
+    "stage": "Stewardship",
+    "subject": "After Giving Day, a note from campus",
+    "preheader": "A final field note on participation and the student work behind the appeal.",
+    "audience": "Consented supporters or subscribers who have requested campaign updates, including monthly donors.",
+    "objective": "Close the loop on participation and return readers to the student stories behind the appeal.",
+    "eligibility": "Send after the sample four-week window closes and the data owner reconciles the totals. Respect preferences and the contact cap. On collision, give the individual gift thank-you priority.",
+    "measurement": "Unique readers of campus stories divided by delivered updates. Use the fictional donor cohort for the labeled participation example.",
+    "kicker": "The scholarship field report",
+    "headline": "After the appeal.",
+    "dek": "The campaign has a closing date. A student’s education keeps going.",
+    "body": [
+      "Thank you for following Room to Learn. We began at a seminar table, stopped at a museum label and followed a field notebook out into the watershed. The point of each visit was the same: what does a student get the chance to do once they are here?"
+    ],
+    "module": {
+      "kind": "impact",
+      "label": "Four-week portfolio example · Synthetic data",
+      "title": "Who took part",
+      "first": "150",
+      "firstLabel": "distinct supporters",
+      "second": "89",
+      "secondLabel": "first-time supporters",
+      "body": "The same fictional four-week cohort supplies both counts. A first-time supporter is included in the total. These measures describe participation. They do not establish a scholarship award or a student outcome."
+    },
+    "closing": "The two campus stories are still here if you would like to read them. Thank you for making time for the work students do.",
+    "cta": "Return to the student stories",
+    "path": "",
+    "anchor": "stories",
+    "params": {},
+    "theme": "navy",
+    "schedule": "After four-week close and reconciliation",
+    "stream": "Campaign close",
+    "head": "After",
+    "emphasis": "the appeal."
+  },
+  {
+    "slug": "monthly",
+    "title": "Recurring giving invitation",
+    "stage": "Recurring giving",
+    "subject": "A smaller gift, month by month",
+    "preheader": "See what a recurring scholarship gift could look like.",
+    "audience": "Consented returning one-time supporters eligible for a recurring giving invitation.",
+    "objective": "Show what a monthly commitment adds up to and open the form with monthly giving selected.",
+    "eligibility": "Invite one-time supporters with at least two gifts in the prior year, whose latest gift was 30–364 days ago. Exclude active monthly supporters and updates-only readers. A follow-up requires a click.",
+    "measurement": "New monthly selections among eligible one-time supporters who visit the form.",
+    "kicker": "Monthly scholarship giving",
+    "headline": "Page by page.",
+    "dek": "A monthly gift gives you a way to spread a commitment across the year.",
+    "body": [
+      "If you prefer smaller, regular gifts to a single larger one, you can explore monthly giving. The example below shows the arithmetic so you can decide whether that rhythm suits you."
+    ],
+    "module": {
+      "kind": "stats",
+      "label": "Illustrative gift schedule",
+      "title": "A year of monthly gifts",
+      "first": "$10",
+      "firstLabel": "each month",
+      "second": "$120",
+      "secondLabel": "over 12 payments",
+      "body": "The total assumes twelve equal payments. You can try a different amount in the demonstration form."
+    },
+    "cta": "Try a monthly scholarship gift",
+    "path": "",
+    "anchor": "give",
+    "params": {
+      "fund": "scholarships",
+      "frequency": "monthly",
+      "amount": "10"
+    },
+    "alt": "Twelve slim books on a shelf with the first volume picked out in orange.",
+    "theme": "orange",
+    "schedule": "Eligible one-time supporter review, 10 a.m. ET",
+    "stream": "Optional recurring invitation",
+    "head": "Page",
+    "emphasis": "by page."
+  },
+  {
+    "slug": "year-end",
+    "title": "Year-end appeal",
+    "stage": "Seasonal appeal",
+    "subject": "Before the calendar turns",
+    "preheader": "A year-end note about the cost of getting to the classroom.",
+    "audience": "Consented previous and prospective donors eligible for a year-end appeal.",
+    "objective": "Invite an end-of-year scholarship gift with enough context to choose freely.",
+    "eligibility": "Run in a separate year-end window. Suppress anyone in a thank-you hold, giving monthly or already included in the current appeal.",
+    "measurement": "First and returning sample gifts attributed to the year-end message.",
+    "kicker": "A year-end letter",
+    "headline": "Before the calendar turns.",
+    "dek": "A note from the Room to Learn campaign.",
+    "body": [
+      "At the end of a term, it’s easy to remember the big things: the final exhibition, the last paper, the walk out of a difficult exam. It’s harder to see the decisions that made it possible to be there.",
+      "If you’ve been considering a year-end gift, the Hope Fund supports student scholarships. You can choose an amount that feels right for you and see exactly where you would direct it.",
+      "Thank you for taking a moment, in a busy season, to think about the student who is just beginning."
+    ],
+    "cta": "Consider a year-end gift",
+    "path": "",
+    "anchor": "give",
+    "params": {
+      "fund": "scholarships"
+    },
+    "alt": "An unfolded letter with a dark blue envelope and an orange postage mark.",
+    "theme": "paper",
+    "module": null,
+    "schedule": "Separate year-end window, 10 a.m. ET",
+    "stream": "Seasonal one-time appeal",
+    "head": "Before the",
+    "emphasis": "calendar turns."
+  }
+]

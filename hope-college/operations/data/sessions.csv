@@ -1,0 +1,21 @@
+dataset,week,channel,sessions,engaged_sessions,gift_starts
+synthetic_demo,1,Email,218,148,45
+synthetic_demo,1,Organic social,168,84,14
+synthetic_demo,1,Display,126,46,7
+synthetic_demo,1,Print QR,38,27,7
+synthetic_demo,1,Direct or untagged,68,41,10
+synthetic_demo,2,Email,188,135,40
+synthetic_demo,2,Organic social,213,111,21
+synthetic_demo,2,Display,131,45,8
+synthetic_demo,2,Print QR,54,38,10
+synthetic_demo,2,Direct or untagged,71,49,9
+synthetic_demo,3,Email,302,201,42
+synthetic_demo,3,Organic social,186,99,16
+synthetic_demo,3,Display,145,55,8
+synthetic_demo,3,Print QR,67,47,11
+synthetic_demo,3,Direct or untagged,90,59,13
+synthetic_demo,4,Email,295,208,86
+synthetic_demo,4,Organic social,340,175,36
+synthetic_demo,4,Display,238,82,13
+synthetic_demo,4,Print QR,82,60,17
+synthetic_demo,4,Direct or untagged,142,101,24

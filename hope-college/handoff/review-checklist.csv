@@ -1,0 +1,18 @@
+Discipline,Inspect,Method,Acceptance,Stage
+Brand,Color assignments,Compare Hex values and coated print definitions,Hope Blue or Hope Orange present and no tints of Hope Orange,Design review
+Brand,Logo and naming,Inspect campaign headings and credit line,Independent campaign title distinct from official logo,Design review
+Editorial,Fund naming,Open Hope annual giving reference,The Hope Fund named for scholarship support and demonstration designations labeled,Copy review
+Rights,Photography,Read source license and placement credit,Creator year alteration and license available at point of use or linked credit,Copy review
+Print,Pagination and folds,Make a paper dummy at final size,Every panel reads in correct order and page count suits binding,Physical proof pending
+Print,Bleed and margins,Inspect PDF MediaBox TrimBox BleedBox and artwork,Required bleed outside final trim and copy inside safe area,Digital preflight
+Print,Color and stock,Use separation preview and request printer output intent,Process values and K text checked then hard proof on chosen stock before release,Printer proof pending
+Print,Fonts and links,Open rebuild and run InDesign Preflight,No missing fonts links or overset text then create press-specific PDF/X,Adobe desktop and printer check pending
+Email,Copy with images off,Read title body CTA and footer without the image,One meaningful action and an understandable story remain,Template QA
+Email,Personalization,Render with a fictional first name and with no name,Greeting reads naturally in both cases,Template QA
+Email,Responsive tables,Compare the wide and narrow gallery viewport,Content reflows without sideways scroll and CTAs remain reachable,Template QA
+Email,Deliverability and inbox proof,Run approved real-client seeds before a production send,Native Gmail Outlook Apple Mail proofs recorded before release,Native inbox check pending
+Stewardship,Consent and suppression,Replay a gift opt-out and duplicate event in the explorer,No reminder after gift and no promotional send after withdrawal,Demo QA
+Web,Keyboard and focus,Complete donor form and change fund using keyboard,Every field labeled errors explained and confirmation announced,Demo QA
+Web,Data minimization,Inspect form names browser storage and network,No payment or personal fields and no external tracking,Demo QA
+Motion,Captions and playback,Play with audio muted and read timed captions,Message legible without audio and video starts on request,Export QA
+Measurement,Reconciliation,Recompute totals from source rows,Distinct donor and gift counts distinguished and channel totals reconcile,Report QA

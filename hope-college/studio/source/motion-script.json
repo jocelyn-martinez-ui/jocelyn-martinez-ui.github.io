@@ -1,0 +1,40 @@
+{
+  "fps": 24,
+  "films": [
+    {
+      "slug": "giving-day", "name": "One day for scholarships", "w": 720, "h": 1280,
+      "purpose": "15-second vertical social advertisement. Sound-off Giving Day invitation.",
+      "shots": [
+        {"a":0,"b":5,"theme":"dark","over":"HOPE COLLEGE     /     DAY OF GIVING","lines":["One day.","One purpose."],"body":["Make room for student scholarships."],"object":"book"},
+        {"a":5,"b":10,"theme":"orange","over":"THE HOPE FUND","lines":["Scholarships","start here."],"body":["An annual gift supports access","to a Hope education."],"object":"chair"},
+        {"a":10,"b":15,"theme":"light","over":"ROOM TO LEARN     /     GIVING DAY","lines":["Join the","Day of Giving."],"body":["Explore the scholarship appeal."],"object":"book"}
+      ]
+    },
+    {
+      "slug":"scholarship","name":"Before the first page","w":1280,"h":720,
+      "purpose":"30-second horizontal scholarship film. An illustrated academic day, without depicting a recipient.",
+      "shots":[
+        {"a":0,"b":5.5,"theme":"light","over":"SCHOLARSHIP FIELD NOTES","lines":["Before the","first page."],"body":["What makes room for a semester of learning?"],"object":"book"},
+        {"a":5.5,"b":11,"theme":"dark","over":"THE SEMINAR","lines":["A seat at","the table."],"body":["A reading. A question. A new way to see."],"object":"chair"},
+        {"a":11,"b":16.5,"theme":"orange","over":"THE WORKBENCH","lines":["A second","attempt."],"body":["Time to test a first idea, then try again."],"object":"notebook"},
+        {"a":16.5,"b":22,"theme":"light","over":"AFTER CLASS","lines":["One more","chapter."],"body":["The work continues beyond the classroom."],"object":"lamp"},
+        {"a":22,"b":30,"theme":"dark","over":"ROOM TO LEARN     /     THE HOPE FUND","lines":["Help make","that room."],"body":["Annual gifts to the Hope Fund support","student scholarships."],"object":"book"}
+      ]
+    },
+    {
+      "slug":"progress","name":"A milestone in motion","w":720,"h":720,
+      "purpose":"6-second square progress graphic. Standalone synthetic numbers teach the counting convention.",
+      "shots":[
+        {"a":0,"b":6,"theme":"dark","over":"GIVING DAY     /     PROGRESS STUDY","lines":["Example gifts"],"body":["Each filled folio represents ten example gifts.","Simulated counts for this portfolio specimen."],"object":"counter"}
+      ]
+    },
+    {
+      "slug":"appreciation","name":"You made room","w":720,"h":720,
+      "purpose":"8-second square appreciation post for a post-gift audience.",
+      "shots":[
+        {"a":0,"b":4,"theme":"light","over":"A NOTE OF APPRECIATION","lines":["For the seat","at the table."],"body":["For the chance to keep learning."],"object":"chair"},
+        {"a":4,"b":8,"theme":"orange","over":"ROOM TO LEARN     /     THANK YOU","lines":["You made","room."],"body":["Thank you for supporting scholarships."],"object":"book"}
+      ]
+    }
+  ]
+}

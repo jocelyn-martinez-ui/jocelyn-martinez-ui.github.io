@@ -1,0 +1,854 @@
+[
+  {
+    "slug": "giving-day",
+    "name": "One day for scholarships",
+    "w": 720,
+    "h": 1280,
+    "fps": 24,
+    "shots": [
+      {
+        "a": 0,
+        "b": 5,
+        "bg": "#002244",
+        "ink": "#F7F4EB",
+        "rules": [
+          [
+            56,
+            214,
+            608,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "HOPE COLLEGE     /     DAY OF GIVING",
+            "face": "cap",
+            "size": 16,
+            "x": 56,
+            "y": 197,
+            "color": "#F7F4EB",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "One day.",
+            "face": "serif",
+            "size": 79,
+            "x": 52,
+            "y": 369,
+            "color": "#F7F4EB",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "One purpose.",
+            "face": "serif",
+            "size": 79,
+            "x": 52,
+            "y": 451,
+            "color": "#F7F4EB",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "Make room for student scholarships.",
+            "face": "sans",
+            "size": 29,
+            "x": 56,
+            "y": 1030.0,
+            "color": "#F7F4EB",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "book-dark.png",
+          "x": 83,
+          "y": 575,
+          "w": 554,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 5,
+        "b": 10,
+        "bg": "#F46A1F",
+        "ink": "#002244",
+        "rules": [
+          [
+            56,
+            214,
+            608,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "THE HOPE FUND",
+            "face": "cap",
+            "size": 16,
+            "x": 56,
+            "y": 197,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "Scholarships",
+            "face": "serif",
+            "size": 79,
+            "x": 52,
+            "y": 369,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "start here.",
+            "face": "italic",
+            "size": 79,
+            "x": 52,
+            "y": 451,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "An annual gift supports access",
+            "face": "sans",
+            "size": 29,
+            "x": 56,
+            "y": 1030.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          },
+          {
+            "text": "to a Hope education.",
+            "face": "sans",
+            "size": 29,
+            "x": 56,
+            "y": 1069.15,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "chair-orange.png",
+          "x": 83,
+          "y": 575,
+          "w": 554,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 10,
+        "b": 15,
+        "bg": "#F7F4EB",
+        "ink": "#002244",
+        "rules": [
+          [
+            56,
+            214,
+            608,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "ROOM TO LEARN     /     GIVING DAY",
+            "face": "cap",
+            "size": 16,
+            "x": 56,
+            "y": 197,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "Join the",
+            "face": "serif",
+            "size": 79,
+            "x": 52,
+            "y": 369,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "Day of Giving.",
+            "face": "serif",
+            "size": 79,
+            "x": 52,
+            "y": 451,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "Explore the scholarship appeal.",
+            "face": "sans",
+            "size": 29,
+            "x": 56,
+            "y": 1030.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "book-light.png",
+          "x": 83,
+          "y": 575,
+          "w": 554,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      }
+    ]
+  },
+  {
+    "slug": "scholarship",
+    "name": "Before the first page",
+    "w": 1280,
+    "h": 720,
+    "fps": 24,
+    "shots": [
+      {
+        "a": 0,
+        "b": 5.5,
+        "bg": "#F7F4EB",
+        "ink": "#002244",
+        "rules": [
+          [
+            64,
+            108,
+            1152,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "SCHOLARSHIP FIELD NOTES",
+            "face": "cap",
+            "size": 19,
+            "x": 64,
+            "y": 91,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "Before the",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 281,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "first page.",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 374,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "What makes room for a semester of learning?",
+            "face": "sans",
+            "size": 27,
+            "x": 64,
+            "y": 523.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "book-light.png",
+          "x": 718,
+          "y": 180,
+          "w": 500,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 5.5,
+        "b": 11,
+        "bg": "#002244",
+        "ink": "#F7F4EB",
+        "rules": [
+          [
+            64,
+            108,
+            1152,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "THE SEMINAR",
+            "face": "cap",
+            "size": 19,
+            "x": 64,
+            "y": 91,
+            "color": "#F7F4EB",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "A seat at",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 281,
+            "color": "#F7F4EB",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "the table.",
+            "face": "italic",
+            "size": 93,
+            "x": 58,
+            "y": 374,
+            "color": "#F7F4EB",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "A reading. A question. A new way to see.",
+            "face": "sans",
+            "size": 27,
+            "x": 64,
+            "y": 523.0,
+            "color": "#F7F4EB",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "chair-dark.png",
+          "x": 718,
+          "y": 180,
+          "w": 500,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 11,
+        "b": 16.5,
+        "bg": "#F46A1F",
+        "ink": "#002244",
+        "rules": [
+          [
+            64,
+            108,
+            1152,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "THE WORKBENCH",
+            "face": "cap",
+            "size": 19,
+            "x": 64,
+            "y": 91,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "A second",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 281,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "attempt.",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 374,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "Time to test a first idea, then try again.",
+            "face": "sans",
+            "size": 27,
+            "x": 64,
+            "y": 523.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "notebook-orange.png",
+          "x": 718,
+          "y": 180,
+          "w": 500,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 16.5,
+        "b": 22,
+        "bg": "#F7F4EB",
+        "ink": "#002244",
+        "rules": [
+          [
+            64,
+            108,
+            1152,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "AFTER CLASS",
+            "face": "cap",
+            "size": 19,
+            "x": 64,
+            "y": 91,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "One more",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 281,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "chapter.",
+            "face": "italic",
+            "size": 93,
+            "x": 58,
+            "y": 374,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "The work continues beyond the classroom.",
+            "face": "sans",
+            "size": 27,
+            "x": 64,
+            "y": 523.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "lamp-light.png",
+          "x": 718,
+          "y": 180,
+          "w": 500,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 22,
+        "b": 30,
+        "bg": "#002244",
+        "ink": "#F7F4EB",
+        "rules": [
+          [
+            64,
+            108,
+            1152,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "ROOM TO LEARN     /     THE HOPE FUND",
+            "face": "cap",
+            "size": 19,
+            "x": 64,
+            "y": 91,
+            "color": "#F7F4EB",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "Help make",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 281,
+            "color": "#F7F4EB",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "that room.",
+            "face": "serif",
+            "size": 93,
+            "x": 58,
+            "y": 374,
+            "color": "#F7F4EB",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "Annual gifts to the Hope Fund support",
+            "face": "sans",
+            "size": 27,
+            "x": 64,
+            "y": 523.0,
+            "color": "#F7F4EB",
+            "delay": 0.35,
+            "rise": 8
+          },
+          {
+            "text": "student scholarships.",
+            "face": "sans",
+            "size": 27,
+            "x": 64,
+            "y": 559.45,
+            "color": "#F7F4EB",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "book-dark.png",
+          "x": 718,
+          "y": 180,
+          "w": 500,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      }
+    ]
+  },
+  {
+    "slug": "progress",
+    "name": "A milestone in motion",
+    "w": 720,
+    "h": 720,
+    "fps": 24,
+    "shots": [
+      {
+        "a": 0,
+        "b": 6,
+        "bg": "#002244",
+        "ink": "#F7F4EB",
+        "rules": [
+          [
+            50,
+            103,
+            620,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "GIVING DAY     /     PROGRESS STUDY",
+            "face": "cap",
+            "size": 16,
+            "x": 50,
+            "y": 86,
+            "color": "#F7F4EB",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "Example gifts",
+            "face": "serif",
+            "size": 68,
+            "x": 47,
+            "y": 196,
+            "color": "#F7F4EB",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "Each filled folio represents ten example gifts.",
+            "face": "sans",
+            "size": 23,
+            "x": 50,
+            "y": 632.0,
+            "color": "#F7F4EB",
+            "delay": 0.35,
+            "rise": 8
+          },
+          {
+            "text": "Simulated counts for this portfolio specimen.",
+            "face": "sans",
+            "size": 23,
+            "x": 50,
+            "y": 663.05,
+            "color": "#F7F4EB",
+            "delay": 0.35,
+            "rise": 8
+          },
+          {
+            "text": "of 100",
+            "face": "serif",
+            "size": 53,
+            "x": 251,
+            "y": 387,
+            "color": "#F7F4EB",
+            "delay": 0.06,
+            "rise": 0
+          }
+        ],
+        "figure": null,
+        "bars": [
+          [
+            50,
+            463,
+            52,
+            38,
+            true
+          ],
+          [
+            113,
+            463,
+            52,
+            38,
+            true
+          ],
+          [
+            176,
+            463,
+            52,
+            38,
+            true
+          ],
+          [
+            239,
+            463,
+            52,
+            38,
+            true
+          ],
+          [
+            302,
+            463,
+            52,
+            38,
+            true
+          ],
+          [
+            365,
+            463,
+            52,
+            38,
+            true
+          ],
+          [
+            428,
+            463,
+            52,
+            38,
+            false
+          ],
+          [
+            491,
+            463,
+            52,
+            38,
+            false
+          ],
+          [
+            554,
+            463,
+            52,
+            38,
+            false
+          ],
+          [
+            617,
+            463,
+            52,
+            38,
+            false
+          ]
+        ],
+        "counter": {
+          "x": 48,
+          "y": 395,
+          "size": 150,
+          "max": 60,
+          "duration": 2.6
+        }
+      }
+    ]
+  },
+  {
+    "slug": "appreciation",
+    "name": "You made room",
+    "w": 720,
+    "h": 720,
+    "fps": 24,
+    "shots": [
+      {
+        "a": 0,
+        "b": 4,
+        "bg": "#F7F4EB",
+        "ink": "#002244",
+        "rules": [
+          [
+            50,
+            103,
+            620,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "A NOTE OF APPRECIATION",
+            "face": "cap",
+            "size": 16,
+            "x": 50,
+            "y": 86,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "For the seat",
+            "face": "serif",
+            "size": 70,
+            "x": 47,
+            "y": 193,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "at the table.",
+            "face": "italic",
+            "size": 70,
+            "x": 47,
+            "y": 259,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "For the chance to keep learning.",
+            "face": "sans",
+            "size": 23,
+            "x": 50,
+            "y": 632.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "chair-light.png",
+          "x": 220,
+          "y": 302,
+          "w": 315,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      },
+      {
+        "a": 4,
+        "b": 8,
+        "bg": "#F46A1F",
+        "ink": "#002244",
+        "rules": [
+          [
+            50,
+            103,
+            620,
+            2
+          ]
+        ],
+        "texts": [
+          {
+            "text": "ROOM TO LEARN     /     THANK YOU",
+            "face": "cap",
+            "size": 16,
+            "x": 50,
+            "y": 86,
+            "color": "#002244",
+            "delay": 0.05,
+            "rise": 0
+          },
+          {
+            "text": "You made",
+            "face": "serif",
+            "size": 70,
+            "x": 47,
+            "y": 193,
+            "color": "#002244",
+            "delay": 0.08,
+            "rise": 18
+          },
+          {
+            "text": "room.",
+            "face": "serif",
+            "size": 70,
+            "x": 47,
+            "y": 259,
+            "color": "#002244",
+            "delay": 0.19,
+            "rise": 18
+          },
+          {
+            "text": "Thank you for supporting scholarships.",
+            "face": "sans",
+            "size": 23,
+            "x": 50,
+            "y": 632.0,
+            "color": "#002244",
+            "delay": 0.35,
+            "rise": 8
+          }
+        ],
+        "figure": {
+          "file": "book-orange.png",
+          "x": 220,
+          "y": 302,
+          "w": 315,
+          "travel": 25,
+          "delay": 0.12
+        },
+        "bars": []
+      }
+    ]
+  }
+]

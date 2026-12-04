@@ -1,0 +1,180 @@
+dataset,sample_gift_id,sample_session_id,week,channel,sample_donor_id,fund,frequency,amount_usd
+synthetic_demo,G001,S001,1,Email,N039,scholarships,once,150
+synthetic_demo,G002,S002,1,Email,N071,scholarships,once,100
+synthetic_demo,G003,S003,1,Email,C005,scholarships,once,100
+synthetic_demo,G004,S004,1,Email,H004,scholarships,once,250
+synthetic_demo,G005,S005,1,Email,C023,scholarships,once,25
+synthetic_demo,G006,S006,1,Email,N077,academic,once,25
+synthetic_demo,G007,S007,1,Email,C032,scholarships,once,50
+synthetic_demo,G008,S008,1,Email,N053,scholarships,once,100
+synthetic_demo,G009,S009,1,Email,H017,academic,once,500
+synthetic_demo,G010,S010,1,Email,N046,academic,monthly,50
+synthetic_demo,G011,S011,1,Email,N054,scholarships,once,100
+synthetic_demo,G012,S012,1,Email,C028,scholarships,once,100
+synthetic_demo,G013,S013,1,Email,H014,scholarships,once,50
+synthetic_demo,G014,S014,1,Email,N031,scholarships,once,100
+synthetic_demo,G015,S015,1,Email,N004,scholarships,once,75
+synthetic_demo,G016,S016,1,Email,H008,scholarships,monthly,50
+synthetic_demo,G017,S017,1,Email,N076,academic,monthly,50
+synthetic_demo,G018,S018,1,Email,C015,academic,once,50
+synthetic_demo,G019,S019,1,Organic social,N008,scholarships,once,25
+synthetic_demo,G020,S020,1,Organic social,N019,scholarships,once,100
+synthetic_demo,G021,S021,1,Organic social,H007,scholarships,once,50
+synthetic_demo,G022,S022,1,Organic social,N032,scholarships,once,150
+synthetic_demo,G023,S023,1,Display,N074,scholarships,once,25
+synthetic_demo,G024,S024,1,Print QR,H016,scholarships,once,75
+synthetic_demo,G025,S025,1,Print QR,C007,community,once,500
+synthetic_demo,G026,S026,1,Print QR,C008,scholarships,monthly,10
+synthetic_demo,G027,S027,1,Direct or untagged,H020,academic,once,50
+synthetic_demo,G028,S028,1,Direct or untagged,N011,scholarships,once,100
+synthetic_demo,G029,S029,1,Direct or untagged,H005,academic,once,25
+synthetic_demo,G030,S030,2,Email,N070,scholarships,once,250
+synthetic_demo,G031,S031,2,Email,N005,scholarships,once,50
+synthetic_demo,G032,S032,2,Email,N051,scholarships,monthly,20
+synthetic_demo,G033,S033,2,Email,N024,academic,once,100
+synthetic_demo,G034,S034,2,Email,N027,community,once,35
+synthetic_demo,G035,S035,2,Email,N033,scholarships,once,250
+synthetic_demo,G036,S036,2,Email,N072,scholarships,once,150
+synthetic_demo,G037,S037,2,Email,N017,scholarships,once,25
+synthetic_demo,G038,S038,2,Email,N028,scholarships,once,500
+synthetic_demo,G039,S039,2,Email,N042,community,once,50
+synthetic_demo,G040,S040,2,Email,N043,scholarships,once,35
+synthetic_demo,G041,S041,2,Email,C030,scholarships,once,35
+synthetic_demo,G042,S042,2,Email,N075,community,once,100
+synthetic_demo,G043,S043,2,Email,N064,scholarships,once,150
+synthetic_demo,G044,S044,2,Email,N073,community,once,50
+synthetic_demo,G045,S045,2,Email,N025,academic,once,75
+synthetic_demo,G046,S046,2,Organic social,H009,scholarships,once,50
+synthetic_demo,G047,S047,2,Organic social,C031,scholarships,once,50
+synthetic_demo,G048,S048,2,Organic social,H016,scholarships,once,100
+synthetic_demo,G049,S049,2,Organic social,N007,academic,once,50
+synthetic_demo,G050,S050,2,Organic social,N049,academic,once,50
+synthetic_demo,G051,S051,2,Organic social,N069,scholarships,once,25
+synthetic_demo,G052,S052,2,Display,N055,scholarships,monthly,10
+synthetic_demo,G053,S053,2,Print QR,N047,scholarships,once,50
+synthetic_demo,G054,S054,2,Print QR,N079,scholarships,monthly,20
+synthetic_demo,G055,S055,2,Print QR,N041,scholarships,once,50
+synthetic_demo,G056,S056,2,Print QR,N015,scholarships,once,75
+synthetic_demo,G057,S057,2,Direct or untagged,H011,scholarships,once,150
+synthetic_demo,G058,S058,2,Direct or untagged,N025,academic,once,75
+synthetic_demo,G059,S059,2,Direct or untagged,H019,scholarships,monthly,15
+synthetic_demo,G060,S060,2,Direct or untagged,N061,academic,once,50
+synthetic_demo,G061,S061,3,Email,N026,scholarships,once,75
+synthetic_demo,G062,S062,3,Email,N039,academic,once,75
+synthetic_demo,G063,S063,3,Email,H021,scholarships,once,50
+synthetic_demo,G064,S064,3,Email,C034,scholarships,once,250
+synthetic_demo,G065,S065,3,Email,C009,scholarships,once,50
+synthetic_demo,G066,S066,3,Email,C036,scholarships,once,75
+synthetic_demo,G067,S067,3,Email,C004,community,once,100
+synthetic_demo,G068,S068,3,Email,H012,scholarships,once,150
+synthetic_demo,G069,S069,3,Email,N025,scholarships,once,75
+synthetic_demo,G070,S070,3,Email,C011,scholarships,once,15
+synthetic_demo,G071,S071,3,Email,C019,scholarships,once,25
+synthetic_demo,G072,S072,3,Email,N036,community,monthly,40
+synthetic_demo,G073,S073,3,Email,C001,scholarships,once,50
+synthetic_demo,G074,S074,3,Email,N038,scholarships,once,150
+synthetic_demo,G075,S075,3,Email,C013,scholarships,once,150
+synthetic_demo,G076,S076,3,Email,H009,scholarships,once,100
+synthetic_demo,G077,S077,3,Email,N043,scholarships,once,15
+synthetic_demo,G078,S078,3,Email,N050,scholarships,once,25
+synthetic_demo,G079,S079,3,Email,H014,scholarships,once,50
+synthetic_demo,G080,S080,3,Email,C038,scholarships,monthly,20
+synthetic_demo,G081,S081,3,Organic social,N044,scholarships,once,250
+synthetic_demo,G082,S082,3,Organic social,C024,community,monthly,20
+synthetic_demo,G083,S083,3,Organic social,N053,scholarships,once,250
+synthetic_demo,G084,S084,3,Organic social,H018,scholarships,once,25
+synthetic_demo,G085,S085,3,Organic social,N063,scholarships,once,50
+synthetic_demo,G086,S086,3,Display,C015,scholarships,once,50
+synthetic_demo,G087,S087,3,Display,N018,scholarships,once,75
+synthetic_demo,G088,S088,3,Print QR,C002,academic,monthly,10
+synthetic_demo,G089,S089,3,Print QR,N027,academic,once,50
+synthetic_demo,G090,S090,3,Print QR,H022,scholarships,once,35
+synthetic_demo,G091,S091,3,Print QR,N048,community,once,25
+synthetic_demo,G092,S092,3,Print QR,N089,community,monthly,50
+synthetic_demo,G093,S093,3,Direct or untagged,N034,scholarships,once,15
+synthetic_demo,G094,S094,3,Direct or untagged,N080,scholarships,once,25
+synthetic_demo,G095,S095,3,Direct or untagged,C029,scholarships,once,75
+synthetic_demo,G096,S096,3,Direct or untagged,N084,scholarships,once,35
+synthetic_demo,G097,S097,3,Direct or untagged,C033,scholarships,once,75
+synthetic_demo,G098,S098,4,Email,C022,academic,once,100
+synthetic_demo,G099,S099,4,Email,C010,community,once,50
+synthetic_demo,G100,S100,4,Email,N052,scholarships,once,35
+synthetic_demo,G101,S101,4,Email,N082,scholarships,monthly,25
+synthetic_demo,G102,S102,4,Email,H013,scholarships,once,250
+synthetic_demo,G103,S103,4,Email,H006,community,once,35
+synthetic_demo,G104,S104,4,Email,N022,scholarships,once,50
+synthetic_demo,G105,S105,4,Email,C014,scholarships,once,50
+synthetic_demo,G106,S106,4,Email,N057,scholarships,once,15
+synthetic_demo,G107,S107,4,Email,H001,scholarships,once,100
+synthetic_demo,G108,S108,4,Email,C006,scholarships,once,25
+synthetic_demo,G109,S109,4,Email,N071,scholarships,once,100
+synthetic_demo,G110,S110,4,Email,H003,scholarships,once,25
+synthetic_demo,G111,S111,4,Email,C017,scholarships,once,100
+synthetic_demo,G112,S112,4,Email,C003,academic,once,100
+synthetic_demo,G113,S113,4,Email,C018,scholarships,once,50
+synthetic_demo,G114,S114,4,Email,C026,academic,once,100
+synthetic_demo,G115,S115,4,Email,N020,scholarships,monthly,20
+synthetic_demo,G116,S116,4,Email,N002,academic,once,25
+synthetic_demo,G117,S117,4,Email,C006,scholarships,once,50
+synthetic_demo,G118,S118,4,Email,N062,scholarships,monthly,15
+synthetic_demo,G119,S119,4,Email,N006,scholarships,once,150
+synthetic_demo,G120,S120,4,Email,N003,scholarships,once,25
+synthetic_demo,G121,S121,4,Email,N016,academic,once,25
+synthetic_demo,G122,S122,4,Email,N001,scholarships,once,100
+synthetic_demo,G123,S123,4,Email,C021,academic,once,50
+synthetic_demo,G124,S124,4,Email,N014,academic,once,35
+synthetic_demo,G125,S125,4,Email,N045,academic,once,100
+synthetic_demo,G126,S126,4,Email,N014,scholarships,once,50
+synthetic_demo,G127,S127,4,Email,N056,academic,monthly,20
+synthetic_demo,G128,S128,4,Email,N029,academic,once,100
+synthetic_demo,G129,S129,4,Email,H010,scholarships,once,50
+synthetic_demo,G130,S130,4,Email,N078,scholarships,once,75
+synthetic_demo,G131,S131,4,Email,H015,scholarships,monthly,20
+synthetic_demo,G132,S132,4,Email,C035,community,monthly,20
+synthetic_demo,G133,S133,4,Email,N025,scholarships,once,75
+synthetic_demo,G134,S134,4,Email,N021,academic,once,50
+synthetic_demo,G135,S135,4,Email,N001,scholarships,once,75
+synthetic_demo,G136,S136,4,Email,N087,scholarships,monthly,50
+synthetic_demo,G137,S137,4,Email,N040,scholarships,once,25
+synthetic_demo,G138,S138,4,Email,C037,scholarships,monthly,25
+synthetic_demo,G139,S139,4,Email,N009,academic,monthly,50
+synthetic_demo,G140,S140,4,Email,C032,scholarships,once,75
+synthetic_demo,G141,S141,4,Email,N071,scholarships,once,150
+synthetic_demo,G142,S142,4,Email,N004,scholarships,once,25
+synthetic_demo,G143,S143,4,Email,N059,scholarships,once,50
+synthetic_demo,G144,S144,4,Email,C027,community,monthly,50
+synthetic_demo,G145,S145,4,Email,N035,academic,once,25
+synthetic_demo,G146,S146,4,Email,C031,academic,once,25
+synthetic_demo,G147,S147,4,Organic social,N012,academic,once,75
+synthetic_demo,G148,S148,4,Organic social,C025,scholarships,once,25
+synthetic_demo,G149,S149,4,Organic social,N067,scholarships,once,100
+synthetic_demo,G150,S150,4,Organic social,N066,scholarships,monthly,25
+synthetic_demo,G151,S151,4,Organic social,C012,scholarships,once,25
+synthetic_demo,G152,S152,4,Organic social,N013,scholarships,once,25
+synthetic_demo,G153,S153,4,Organic social,N037,scholarships,once,25
+synthetic_demo,G154,S154,4,Organic social,H002,academic,once,50
+synthetic_demo,G155,S155,4,Organic social,N007,scholarships,once,250
+synthetic_demo,G156,S156,4,Organic social,N086,scholarships,once,50
+synthetic_demo,G157,S157,4,Organic social,C016,academic,once,100
+synthetic_demo,G158,S158,4,Organic social,C039,scholarships,monthly,40
+synthetic_demo,G159,S159,4,Display,N065,scholarships,once,15
+synthetic_demo,G160,S160,4,Display,N041,scholarships,once,35
+synthetic_demo,G161,S161,4,Print QR,N058,scholarships,once,100
+synthetic_demo,G162,S162,4,Print QR,N085,scholarships,once,25
+synthetic_demo,G163,S163,4,Print QR,N030,scholarships,once,50
+synthetic_demo,G164,S164,4,Print QR,N060,scholarships,once,50
+synthetic_demo,G165,S165,4,Print QR,N043,academic,once,25
+synthetic_demo,G166,S166,4,Print QR,N083,scholarships,once,15
+synthetic_demo,G167,S167,4,Print QR,H004,scholarships,once,15
+synthetic_demo,G168,S168,4,Print QR,C020,scholarships,monthly,40
+synthetic_demo,G169,S169,4,Direct or untagged,H014,scholarships,once,15
+synthetic_demo,G170,S170,4,Direct or untagged,N081,academic,once,100
+synthetic_demo,G171,S171,4,Direct or untagged,N088,scholarships,once,150
+synthetic_demo,G172,S172,4,Direct or untagged,N040,academic,once,75
+synthetic_demo,G173,S173,4,Direct or untagged,N075,scholarships,once,500
+synthetic_demo,G174,S174,4,Direct or untagged,N023,academic,once,25
+synthetic_demo,G175,S175,4,Direct or untagged,H013,scholarships,once,35
+synthetic_demo,G176,S176,4,Direct or untagged,N012,scholarships,once,75
+synthetic_demo,G177,S177,4,Direct or untagged,N068,scholarships,once,150
+synthetic_demo,G178,S178,4,Direct or untagged,N049,scholarships,once,100
+synthetic_demo,G179,S179,4,Direct or untagged,N010,scholarships,once,50

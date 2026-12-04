@@ -1,0 +1,14 @@
+metric,numerator,denominator,filter_scope,counting_rule
+Email delivery rate,Delivered messages,Attempted messages,Email channel and selected weeks,A hard or soft failure is excluded from delivered.
+Unique click-through rate,Unique recipients with at least one click per deployment,Delivered messages,Email channel and selected weeks,A person can appear in multiple deployments; no opens are required.
+Unsubscribe rate,Unique unsubscribes per deployment,Delivered messages,Email channel and selected weeks,Numerators aggregate message-level unsubscribe actions.
+Website engagement rate,Engaged sessions,Sessions,Week and channel,One session per count.
+Donation conversion rate,Distinct sessions with a settled sample gift,Sessions,Week and channel,One modeled gift per converting session.
+Form completion rate,Distinct sessions with a settled sample gift,Distinct sessions with a form start,Week and channel,Distinct from donation conversion across all sessions.
+Donor acquisition,Count of first lifetime gift IDs in selection,None,Week and channel,One first event per fictional donor.
+Donor retention rate,Prior comparable campaign donors giving in current four-week campaign,All 72 prior comparable campaign donors,Fixed four-week comparison,Includes prior-only donors in denominator.
+Recurring giving participation,Distinct donors with a monthly installment,Distinct donors giving,Week and channel,"Counts people, not installments."
+Average gift,Total settled modeled amount,Settled gifts including untagged,Week and channel,USD cash basis.
+Campaign-attributed revenue,Sum of settled amounts from tagged converting sessions,None,Week and channel,Direct or untagged remains unallocated.
+Channel attribution,Gifts and USD for a single last tagged arrival in converting session,No fractional weights,Week and channel,All channels plus untagged reconcile to total giving.
+A/B subject-line lift,B unique CTR minus A unique CTR,Independent delivered counts for A and B,Fixed launch arms,Difference in percentage points; approximate 95% normal interval.

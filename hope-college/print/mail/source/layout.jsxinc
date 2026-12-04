@@ -1,0 +1,1584 @@
+var roomMail = {
+ "colors": {
+  "navy": [
+   100,
+   76,
+   10,
+   65
+  ],
+  "orange": [
+   0,
+   74,
+   100,
+   0
+  ],
+  "paper": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ink": [
+   0,
+   0,
+   0,
+   100
+  ],
+  "gray": [
+   0,
+   0,
+   0,
+   72
+  ],
+  "rust": [
+   16,
+   85,
+   92,
+   24
+  ],
+  "tint": [
+   0,
+   3,
+   10,
+   0
+  ]
+ },
+ "pages": [
+  {
+   "name": "Outer envelope · face",
+   "slug": "envelope-front",
+   "w": 684,
+   "h": 297,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 702,
+     "h": 315,
+     "color": "paper"
+    },
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 242,
+     "h": 270,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 29,
+     "txt": "THE STUDIO LETTER",
+     "sz": 7.2,
+     "face": "bold",
+     "color": "paper",
+     "track": 0.756,
+     "measure": 85.696,
+     "role": "Running type"
+    },
+    {
+     "kind": "rect",
+     "x": 22,
+     "y": 43,
+     "w": 190,
+     "h": 0.5,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 20,
+     "y": 108,
+     "txt": "A letter",
+     "sz": 45,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 136.187,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 20,
+     "y": 153,
+     "txt": "from the",
+     "sz": 45,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 153.699,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 19,
+     "y": 203,
+     "txt": "studio.",
+     "sz": 52,
+     "face": "italic",
+     "color": "orange",
+     "track": 0,
+     "measure": 140.131,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 239,
+     "txt": "ROOM TO LEARN",
+     "sz": 6.7,
+     "face": "bold",
+     "color": "paper",
+     "track": 0.7035,
+     "measure": 65.389,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 267,
+     "y": 33,
+     "txt": "SCHOLARSHIP CORRESPONDENCE",
+     "sz": 7.2,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.756,
+     "measure": 144.914,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 267,
+     "y": 47,
+     "txt": "HOLLAND, MICHIGAN",
+     "sz": 7,
+     "face": "bold",
+     "color": "gray",
+     "track": 0.735,
+     "measure": 85.253,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 339,
+     "y": 148,
+     "txt": "A friend of the studio",
+     "sz": 15,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 129.141,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 339,
+     "y": 166,
+     "txt": "Sample address panel",
+     "sz": 10,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 99.507,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 339,
+     "y": 181,
+     "txt": "Holland, Michigan",
+     "sz": 10,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 79.487,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 267,
+     "y": 237,
+     "txt": "Independent portfolio specimen",
+     "sz": 8,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 111.633,
+     "role": "Typography"
+    }
+   ]
+  },
+  {
+   "name": "Outer envelope · reverse",
+   "slug": "envelope-back",
+   "w": 684,
+   "h": 297,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 702,
+     "h": 315,
+     "color": "paper"
+    },
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 702,
+     "h": 315,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 170.125,
+     "y": 132,
+     "txt": "Room to Learn.",
+     "sz": 55,
+     "face": "italic",
+     "color": "paper",
+     "track": 0,
+     "measure": 343.75,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 257.467,
+     "y": 161,
+     "txt": "SCHOLARSHIP CORRESPONDENCE",
+     "sz": 8.4,
+     "face": "bold",
+     "color": "orange",
+     "track": 0.882,
+     "measure": 169.066,
+     "role": "Running type"
+    },
+    {
+     "kind": "rect",
+     "x": 59,
+     "y": 231,
+     "w": 566,
+     "h": 0.5,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 59,
+     "y": 252,
+     "txt": "The Studio Letter",
+     "sz": 11,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 77.591,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 541.904,
+     "y": 252,
+     "txt": "Holland, Michigan",
+     "sz": 11,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 83.096,
+     "role": "Typography"
+    }
+   ]
+  },
+  {
+   "name": "Scholarship appeal letter",
+   "slug": "studio-letter",
+   "w": 612,
+   "h": 792,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 630,
+     "h": 810,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 44,
+     "txt": "Room to Learn.",
+     "sz": 30,
+     "face": "italic",
+     "color": "navy",
+     "track": 0,
+     "measure": 187.5,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 430.261,
+     "y": 29,
+     "txt": "ANNUAL SCHOLARSHIP APPEAL",
+     "sz": 7.5,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7875,
+     "measure": 139.739,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 498.235,
+     "y": 44,
+     "txt": "Holland, Michigan",
+     "sz": 9.5,
+     "face": "roman",
+     "color": "gray",
+     "track": 0,
+     "measure": 71.765,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 40,
+     "y": 57,
+     "w": 532,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 90,
+     "txt": "A LETTER FROM THE PRINT STUDIO",
+     "sz": 7.6,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7979999999999999,
+     "measure": 157.827,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 37,
+     "y": 150,
+     "txt": "Room for a",
+     "sz": 49,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 223.18,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 37,
+     "y": 201,
+     "txt": "second try.",
+     "sz": 52,
+     "face": "italic",
+     "color": "rust",
+     "track": 0,
+     "measure": 228.16,
+     "role": "Typography"
+    },
+    {
+     "kind": "photo",
+     "name": "press-letter",
+     "x": 327,
+     "y": 72,
+     "w": 245,
+     "h": 166
+    },
+    {
+     "kind": "rect",
+     "x": 40,
+     "y": 259,
+     "w": 532,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 287,
+     "txt": "IN THE MARGIN",
+     "sz": 7.1,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7454999999999999,
+     "measure": 62.983,
+     "role": "Running type"
+    },
+    {
+     "kind": "photo",
+     "name": "press-tool",
+     "x": 40,
+     "y": 303,
+     "w": 108,
+     "h": 89
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 408,
+     "txt": "Ink on a brayer. A new sheet",
+     "sz": 9.3,
+     "face": "italic",
+     "color": "gray",
+     "track": 0,
+     "measure": 106.664,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 420.5,
+     "txt": "on the worktable.",
+     "sz": 9.3,
+     "face": "italic",
+     "color": "gray",
+     "track": 0,
+     "measure": 64.832,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 457,
+     "txt": "Studio illustration",
+     "sz": 7.5,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 57.114,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 295,
+     "txt": "Dear friend,",
+     "sz": 15,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 72.458,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 326,
+     "txt": "Imagine lifting a sheet from a printing block. One edge has taken the ink",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 380.514,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 344.25,
+     "txt": "beautifully. The other is almost bare. The work gets interesting just when",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 383.808,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 362.5,
+     "txt": "it asks you to begin again.",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 136.802,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 391.75,
+     "txt": "A college education is full of moments like that. A student stays to ask a",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 379.459,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 410.0,
+     "txt": "question, tries a different approach, or returns to a class that has opened",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 375.403,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 428.25,
+     "txt": "up something new.",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 99.331,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 457.5,
+     "txt": "A scholarship helps a family meet the cost of that education. Would you",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 378.71,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 475.75,
+     "txt": "consider a gift to the Hope Fund so another student can find a place at the",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 385.97,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 494.0,
+     "txt": "table?",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 31.272,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 523.25,
+     "txt": "If this letter brings one of your own classrooms to mind, keep that",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 345.992,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 541.5,
+     "txt": "memory close. It is a good place to begin.",
+     "sz": 13.1,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 219.003,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 571.75,
+     "txt": "With gratitude,",
+     "sz": 13.3,
+     "face": "italic",
+     "color": "navy",
+     "track": 0,
+     "measure": 80.534,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 592.75,
+     "txt": "Room to Learn",
+     "sz": 14.5,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 87.786,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 40,
+     "y": 716,
+     "w": 532,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 738,
+     "txt": "ENCLOSED",
+     "sz": 7.1,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7454999999999999,
+     "measure": 44.667,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 177,
+     "y": 738,
+     "txt": "A response slip with the scholarship giving preview.",
+     "sz": 11.2,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 235.162,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 767,
+     "txt": "Independent portfolio edition  /  Illustrative studio scene",
+     "sz": 7.5,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 183.032,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 516.445,
+     "y": 767,
+     "txt": "The Studio Letter",
+     "sz": 8,
+     "face": "italic",
+     "color": "gray",
+     "track": 0,
+     "measure": 55.555,
+     "role": "Typography"
+    }
+   ]
+  },
+  {
+   "name": "Response slip · front",
+   "slug": "reply-front",
+   "w": 594,
+   "h": 252,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 612,
+     "h": 270,
+     "color": "paper"
+    },
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 612,
+     "h": 270,
+     "color": "tint"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 29,
+     "txt": "THE HOPE FUND",
+     "sz": 7.5,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7875,
+     "measure": 70.702,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 439.437,
+     "y": 29,
+     "txt": "SCHOLARSHIP RESPONSE SLIP",
+     "sz": 7.2,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.756,
+     "measure": 130.563,
+     "role": "Running type"
+    },
+    {
+     "kind": "rect",
+     "x": 22,
+     "y": 40,
+     "w": 548,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 20,
+     "y": 109,
+     "txt": "A place",
+     "sz": 57,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 175.648,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 20,
+     "y": 165,
+     "txt": "at the table.",
+     "sz": 58,
+     "face": "italic",
+     "color": "rust",
+     "track": 0,
+     "measure": 275.443,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 344,
+     "y": 84,
+     "txt": "If you would like to help a student",
+     "sz": 14,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 192.466,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 344,
+     "y": 102,
+     "txt": "meet the cost of a Hope education,",
+     "sz": 14,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 193.983,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 344,
+     "y": 120,
+     "txt": "start with a scholarship gift.",
+     "sz": 14,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 155.914,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 344,
+     "y": 158,
+     "txt": "GIVING OPTIONS",
+     "sz": 7.2,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.756,
+     "measure": 69.435,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 344,
+     "y": 178,
+     "txt": "One-time or monthly",
+     "sz": 12,
+     "face": "sans",
+     "color": "navy",
+     "track": 0,
+     "measure": 108.703,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 22,
+     "y": 198,
+     "w": 548,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 224,
+     "txt": "Room to Learn.",
+     "sz": 14,
+     "face": "italic",
+     "color": "navy",
+     "track": 0,
+     "measure": 87.5,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 428.536,
+     "y": 223,
+     "txt": "Turn over for the giving preview",
+     "sz": 10.1,
+     "face": "sans",
+     "color": "navy",
+     "track": 0,
+     "measure": 141.464,
+     "role": "Typography"
+    }
+   ]
+  },
+  {
+   "name": "Response slip · reverse",
+   "slug": "reply-back",
+   "w": 594,
+   "h": 252,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 612,
+     "h": 270,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 28,
+     "txt": "THE STUDIO LETTER",
+     "sz": 7.3,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7665,
+     "measure": 86.886,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 502.035,
+     "y": 28,
+     "txt": "A GIVING GUIDE",
+     "sz": 7.3,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.7665,
+     "measure": 67.965,
+     "role": "Running type"
+    },
+    {
+     "kind": "rect",
+     "x": 22,
+     "y": 41,
+     "w": 548,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 21,
+     "y": 85,
+     "txt": "Choose your next step.",
+     "sz": 28,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 256.635,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 115,
+     "txt": "01",
+     "sz": 10,
+     "face": "bold",
+     "color": "rust",
+     "track": 0,
+     "measure": 11.123,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 50,
+     "y": 116,
+     "txt": "Open the sample giving experience.",
+     "sz": 13,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 186.627,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 144,
+     "txt": "02",
+     "sz": 10,
+     "face": "bold",
+     "color": "rust",
+     "track": 0,
+     "measure": 11.123,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 50,
+     "y": 145,
+     "txt": "Choose a scholarship designation and amount.",
+     "sz": 13,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 241.179,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 173,
+     "txt": "03",
+     "sz": 10,
+     "face": "bold",
+     "color": "rust",
+     "track": 0,
+     "measure": 11.123,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 50,
+     "y": 174,
+     "txt": "Review the gift and try the thank-you screen.",
+     "sz": 13,
+     "face": "roman",
+     "color": "navy",
+     "track": 0,
+     "measure": 234.647,
+     "role": "Typography"
+    },
+    {
+     "kind": "qr",
+     "name": "studio-reply",
+     "x": 456,
+     "y": 54,
+     "w": 108,
+     "h": 108
+    },
+    {
+     "kind": "text",
+     "x": 475.845,
+     "y": 184,
+     "txt": "Scan the preview",
+     "sz": 10,
+     "face": "italic",
+     "color": "navy",
+     "track": 0,
+     "measure": 68.311,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 22,
+     "y": 199,
+     "w": 548,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 221,
+     "txt": "jocelyn-martinez-ui.github.io/hope-college/giving/",
+     "sz": 9,
+     "face": "sans",
+     "color": "navy",
+     "track": 0,
+     "measure": 194.607,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 461.585,
+     "y": 221,
+     "txt": "Portfolio demo · no payments",
+     "sz": 8.3,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 108.415,
+     "role": "Typography"
+    },
+    {
+     "kind": "url",
+     "x": 21,
+     "y": 208,
+     "w": 335,
+     "h": 18,
+     "dest": "https://jocelyn-martinez-ui.github.io/hope-college/giving/?utm_source=direct_mail&utm_medium=print&utm_campaign=room_to_learn&utm_content=studio_reply#give"
+    }
+   ]
+  },
+  {
+   "name": "Acknowledgment card · front",
+   "slug": "acknowledgment-front",
+   "w": 396,
+   "h": 306,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 414,
+     "h": 324,
+     "color": "paper"
+    },
+    {
+     "kind": "photo",
+     "name": "press-card",
+     "x": -9,
+     "y": -9,
+     "w": 236,
+     "h": 324
+    },
+    {
+     "kind": "rect",
+     "x": 227,
+     "y": -9,
+     "w": 178,
+     "h": 324,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 241,
+     "y": 33,
+     "txt": "ROOM TO LEARN",
+     "sz": 7.6,
+     "face": "bold",
+     "color": "paper",
+     "track": 0.7979999999999999,
+     "measure": 74.172,
+     "role": "Running type"
+    },
+    {
+     "kind": "rect",
+     "x": 241,
+     "y": 47,
+     "w": 132,
+     "h": 0.55,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 238,
+     "y": 122,
+     "txt": "With",
+     "sz": 45,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 89.978,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 237,
+     "y": 169,
+     "txt": "thanks.",
+     "sz": 49,
+     "face": "italic",
+     "color": "orange",
+     "track": 0,
+     "measure": 140.181,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 241,
+     "y": 246,
+     "txt": "For the room",
+     "sz": 14,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 73.104,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 241,
+     "y": 263,
+     "txt": "you make.",
+     "sz": 14,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 58.317,
+     "role": "Typography"
+    }
+   ]
+  },
+  {
+   "name": "Acknowledgment card · reverse",
+   "slug": "acknowledgment-back",
+   "w": 396,
+   "h": 306,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 414,
+     "h": 324,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 28,
+     "txt": "SCHOLARSHIP STEWARDSHIP",
+     "sz": 7.2,
+     "face": "bold",
+     "color": "navy",
+     "track": 0.756,
+     "measure": 124.238,
+     "role": "Running type"
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 42,
+     "w": 350,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 22,
+     "y": 85,
+     "txt": "Dear friend,",
+     "sz": 24,
+     "face": "italic",
+     "color": "navy",
+     "track": 0,
+     "measure": 118.652,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 119,
+     "txt": "Thank you for making a scholarship part of your giving. A gift",
+     "sz": 13.4,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 336.42,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 137.2,
+     "txt": "like yours helps a student meet the cost of a semester and return",
+     "sz": 13.4,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 342.341,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 155.39999999999998,
+     "txt": "to the work they have begun.",
+     "sz": 13.4,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 155.546,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 185.59999999999997,
+     "txt": "We hope you think of this studio, and of the rooms that shaped",
+     "sz": 13.4,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 336.806,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 203.79999999999995,
+     "txt": "your own curiosity.",
+     "sz": 13.4,
+     "face": "roman",
+     "color": "ink",
+     "track": 0,
+     "measure": 104.583,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 238.99999999999994,
+     "txt": "Room to Learn",
+     "sz": 16,
+     "face": "italic",
+     "color": "navy",
+     "track": 0,
+     "measure": 96.0,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 261,
+     "w": 350,
+     "h": 0.6,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 23,
+     "y": 282,
+     "txt": "Portfolio stewardship specimen",
+     "sz": 7.4,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 102.415,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 288.096,
+     "y": 282,
+     "txt": "Front  /  Studio illustration",
+     "sz": 7.4,
+     "face": "sans",
+     "color": "gray",
+     "track": 0,
+     "measure": 83.904,
+     "role": "Typography"
+    }
+   ]
+  },
+  {
+   "name": "Scholarship poster",
+   "slug": "studio-poster",
+   "w": 792,
+   "h": 1224,
+   "ops": [
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 810,
+     "h": 1242,
+     "color": "paper"
+    },
+    {
+     "kind": "rect",
+     "x": -9,
+     "y": -9,
+     "w": 810,
+     "h": 1242,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 38,
+     "y": 59,
+     "txt": "Room to Learn.",
+     "sz": 33,
+     "face": "italic",
+     "color": "paper",
+     "track": 0,
+     "measure": 206.25,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 580.921,
+     "y": 38,
+     "txt": "SCHOLARSHIP CORRESPONDENCE",
+     "sz": 8.5,
+     "face": "bold",
+     "color": "paper",
+     "track": 0.8925,
+     "measure": 171.079,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 657.573,
+     "y": 58,
+     "txt": "Holland, Michigan",
+     "sz": 12.5,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 94.427,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 40,
+     "y": 78,
+     "w": 712,
+     "h": 0.6,
+     "color": "paper"
+    },
+    {
+     "kind": "photo",
+     "name": "graves-poster",
+     "x": -9,
+     "y": 97,
+     "w": 810,
+     "h": 487
+    },
+    {
+     "kind": "rect",
+     "x": 34,
+     "y": 523,
+     "w": 238,
+     "h": 42,
+     "color": "navy"
+    },
+    {
+     "kind": "text",
+     "x": 47,
+     "y": 550,
+     "txt": "Graves Hall  /  Holland, Michigan",
+     "sz": 12,
+     "face": "italic",
+     "color": "paper",
+     "track": 0,
+     "measure": 165.65,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 630,
+     "txt": "ANNUAL SCHOLARSHIP APPEAL",
+     "sz": 9,
+     "face": "bold",
+     "color": "orange",
+     "track": 0.945,
+     "measure": 167.686,
+     "role": "Running type"
+    },
+    {
+     "kind": "text",
+     "x": 33,
+     "y": 766,
+     "txt": "Leave",
+     "sz": 155,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 378.569,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 31,
+     "y": 912,
+     "txt": "room.",
+     "sz": 172,
+     "face": "italic",
+     "color": "orange",
+     "track": 0,
+     "measure": 406.148,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 445,
+     "y": 758,
+     "txt": "For the question after class.",
+     "sz": 22.5,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 248.06,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 445,
+     "y": 785.8,
+     "txt": "For a second impression at the",
+     "sz": 22.5,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 274.318,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 445,
+     "y": 813.5999999999999,
+     "txt": "press. For someone still",
+     "sz": 22.5,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 213.739,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 445,
+     "y": 841.3999999999999,
+     "txt": "finding their way.",
+     "sz": 22.5,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 160.587,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "rect",
+     "x": 40,
+     "y": 957,
+     "w": 712,
+     "h": 0.6,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 1010,
+     "txt": "Make a place for a student.",
+     "sz": 33,
+     "face": "roman",
+     "color": "paper",
+     "track": 0,
+     "measure": 357.344,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 42,
+     "y": 1048,
+     "txt": "Explore a scholarship gift through the Room to Learn giving",
+     "sz": 16,
+     "face": "sans",
+     "color": "paper",
+     "track": 0,
+     "measure": 420.688,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "text",
+     "x": 42,
+     "y": 1069,
+     "txt": "prototype.",
+     "sz": 16,
+     "face": "sans",
+     "color": "paper",
+     "track": 0,
+     "measure": 71.156,
+     "role": "Correspondence"
+    },
+    {
+     "kind": "qr",
+     "name": "studio-poster",
+     "x": 641,
+     "y": 989,
+     "w": 111,
+     "h": 111
+    },
+    {
+     "kind": "text",
+     "x": 662.245,
+     "y": 1121,
+     "txt": "Giving preview",
+     "sz": 11,
+     "face": "italic",
+     "color": "paper",
+     "track": 0,
+     "measure": 67.509,
+     "role": "Typography"
+    },
+    {
+     "kind": "rect",
+     "x": 40,
+     "y": 1150,
+     "w": 712,
+     "h": 0.6,
+     "color": "paper"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 1172,
+     "txt": "Graves Hall at Hope College · MSwierenga, 2023 · cropped and toned · CC BY-SA 4.0",
+     "sz": 8.2,
+     "face": "sans",
+     "color": "paper",
+     "track": 0,
+     "measure": 314.951,
+     "role": "Typography"
+    },
+    {
+     "kind": "text",
+     "x": 40,
+     "y": 1192,
+     "txt": "Independent portfolio edition  /  jocelyn-martinez-ui.github.io/hope-college/giving/",
+     "sz": 8.2,
+     "face": "sans",
+     "color": "paper",
+     "track": 0,
+     "measure": 292.193,
+     "role": "Typography"
+    },
+    {
+     "kind": "url",
+     "x": 41,
+     "y": 1178,
+     "w": 428,
+     "h": 20,
+     "dest": "https://jocelyn-martinez-ui.github.io/hope-college/giving/?utm_source=campus_poster&utm_medium=print&utm_campaign=room_to_learn&utm_content=studio_poster#give"
+    }
+   ]
+  }
+ ]
+};
