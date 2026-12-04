@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc"><title id="title">A little more room to learn</title><desc id="desc">A Giving Day sign pairs oversized blue lettering on cream with a close crop of the printmaker.</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="1075" y="0" width="845" height="1080"/></clipPath></defs>
+<rect x="0" y="0" width="1920" height="1080" fill="#F7F3E8"/>
+<g clip-path="url(#clip-0)"><image x="558.224" y="0.000" width="1619.442" height="1080.000" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="84" y="123" font-family="DM Sans" font-style="normal" font-weight="500" font-size="35" fill="#002244" text-anchor="start">ROOM TO LEARN</text>
+<text x="989" y="123" font-family="DM Sans" font-style="normal" font-weight="500" font-size="29" fill="#002244" text-anchor="end">GIVING DAY</text>
+<rect x="83" y="161" width="906" height="2" fill="#002244"/>
+<text x="70" y="413" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="186" fill="#002244" text-anchor="start">A little</text>
+<text x="70" y="622" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="169" fill="#002244" text-anchor="start">more room</text>
+<text x="68" y="816" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="166" fill="#002244" text-anchor="start">to learn.</text>
+<rect x="0" y="911" width="1075" height="169" fill="#F46A1F"/>
+<text x="81" y="1014" font-family="DM Sans" font-style="normal" font-weight="500" font-size="38" fill="#002244" text-anchor="start">The Hope Fund supports student scholarships.</text>
+</svg>

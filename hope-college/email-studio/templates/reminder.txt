@@ -1,0 +1,30 @@
+Room to Learn · Hope College portfolio specimen
+
+One reminder and a direct route to choose your fund.
+
+There’s still room.
+
+A short note for anyone who meant to come back today.
+
+Dear {{ first_name|default:'friend' }},
+
+If today got away from you, the sample Giving Day form is still open. You can go straight to fund selection, choose an amount and review it before confirming.
+
+Participation meter · Synthetic example
+
+60 of 100 sample gifts
+
+The meter counts individual demo gifts. Every gift advances it by one.
+
+Choose a fund
+https://jocelyn-martinez-ui.github.io/hope-college/giving/?utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=reminder_primary#give
+
+Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
+
+{{ organization.full_address }}
+
+Email preferences
+{% manage_preferences_link %}
+
+Unsubscribe
+{% unsubscribe_link %}

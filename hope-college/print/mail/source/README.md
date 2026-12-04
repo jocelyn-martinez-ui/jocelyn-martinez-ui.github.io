@@ -1,0 +1,6 @@
+# Studio correspondence
+Eight artboards in five finished formats. Open the SVGs in Artboards with Links alongside them. The labels and letters remain editable. Use the top-level PDF to inspect actual-size type, alignment and reverse sides. The envelope is a face-and-back design, without a manufacturing dieline or postal approval.
+ 
+The 0.125-inch bleed and trim measurements are recorded in mail-preflight.csv. The folded letter, USPS placement, paper, envelope seams, stock show-through and final press profile require physical verification. The campus photograph is an adaptation of Graves Hall at Hope College, MSwierenga, 2023, CC BY-SA 4.0. The crop and its derivatives are offered under the same license. https://commons.wikimedia.org/wiki/File:Graves_Hall_at_Hope_College.jpg | https://creativecommons.org/licenses/by-sa/4.0/ . The printmaker is an AI-generated illustrative adult and setting.
+ 
+Run python source/build.py with Python, Pillow, PyMuPDF and ReportLab. The build uses the included linked JPEGs and the source/fonts directory, or local Liberation fonts. Install an RGB-to-CMYK ICC profile and set ROOM_CMYK_PROFILE to its path. The PDF is a digital process-color proof. The QR codes resolve to the portfolio giving demo. The SVGs work without Adobe desktop. layout.jsxinc is layout data for ExtendScript.

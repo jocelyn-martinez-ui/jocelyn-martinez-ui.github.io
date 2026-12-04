@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "launch-square",
+    "title": "Annual giving launch",
+    "w": 1080,
+    "h": 1080,
+    "category": "Social",
+    "alt": "Orange campaign poster with the headline “Room to Learn” above an engraved book opening outwards.",
+    "decision": "The fold reaches across the square. A single line at the foot carries the ask."
+  },
+  {
+    "slug": "scholarship-01",
+    "title": "Scholarship field notes · 1 of 4",
+    "w": 1080,
+    "h": 1350,
+    "category": "Social",
+    "alt": "Before the first page. Illustration of a book. What makes room for a semester of learning?",
+    "decision": "One idea per frame. Progress is written as a slide number and the ask follows the story."
+  },
+  {
+    "slug": "scholarship-02",
+    "title": "Scholarship field notes · 2 of 4",
+    "w": 1080,
+    "h": 1350,
+    "category": "Social",
+    "alt": "A seat in the circle. Illustration of a chair. A reading comes alive when there is time to ask one more question.",
+    "decision": "One idea per frame. Progress is written as a slide number and the ask follows the story."
+  },
+  {
+    "slug": "scholarship-03",
+    "title": "Scholarship field notes · 3 of 4",
+    "w": 1080,
+    "h": 1350,
+    "category": "Social",
+    "alt": "Room to try again. Illustration of a notebook. A draft, a test, another attempt. Learning asks for more than one try.",
+    "decision": "One idea per frame. Progress is written as a slide number and the ask follows the story."
+  },
+  {
+    "slug": "scholarship-04",
+    "title": "Scholarship field notes · 4 of 4",
+    "w": 1080,
+    "h": 1350,
+    "category": "Social",
+    "alt": "Help make that room. Illustration of a lamp. Annual gifts to the Hope Fund support student scholarships.",
+    "decision": "One idea per frame. Progress is written as a slide number and the ask follows the story."
+  },
+  {
+    "slug": "alumni-spotlight",
+    "title": "Alumni spotlight template",
+    "w": 1080,
+    "h": 1350,
+    "category": "Social",
+    "alt": "Alumni interview template with a line-drawn chair and prompts for an approved name, class year, and interview excerpt.",
+    "decision": "The chair stands in for a portrait until a release is recorded. The excerpt stays editable."
+  },
+  {
+    "slug": "countdown-story",
+    "title": "Day of Giving countdown",
+    "w": 1080,
+    "h": 1920,
+    "category": "Social",
+    "alt": "Vertical navy story with an orange 03, the words “days to go,” and an open book below.",
+    "decision": "The first and last 250 pixels stay clear of essential copy to accommodate Story controls."
+  },
+  {
+    "slug": "thank-you-square",
+    "title": "Donor appreciation post",
+    "w": 1080,
+    "h": 1080,
+    "category": "Social",
+    "alt": "A cream thank-you card surrounded by an orange ground, with an engraved reading lamp and the words “You made room.”",
+    "decision": "A quieter, centered composition recognizes supporters without another solicitation."
+  },
+  {
+    "slug": "milestone-square",
+    "title": "Illustrative milestone tile",
+    "w": 1080,
+    "h": 1080,
+    "category": "Social",
+    "alt": "A large 60/100 and six filled folios illustrate 60 of 100 example gifts. The artwork labels the numbers as simulated.",
+    "decision": "The fraction, unit, legend and progress marks travel together even when color is unavailable."
+  },
+  {
+    "slug": "facebook-giving",
+    "title": "Facebook event announcement",
+    "w": 1200,
+    "h": 628,
+    "category": "Social",
+    "alt": "Navy landscape graphic with an illustrated reading lamp and the headline “One day for scholarships.”",
+    "decision": "An image-led right panel remains recognizable when Facebook adds a linked article card below."
+  },
+  {
+    "slug": "linkedin-alumni",
+    "title": "LinkedIn alumni conversation",
+    "w": 1200,
+    "h": 628,
+    "category": "Social",
+    "alt": "Cream landscape graphic with an illustrated chair on navy and a question about a memorable college class.",
+    "decision": "An open question invites a comment before offering a later opportunity to give."
+  },
+  {
+    "slug": "display-rectangle",
+    "title": "Scholarship display advertisement",
+    "w": 300,
+    "h": 250,
+    "category": "Advertising",
+    "alt": "A compact blue display ad with “Make room to learn” and a high-contrast “Explore giving” action.",
+    "decision": "The small ad uses a short heading, a single action and a compact illustration."
+  },
+  {
+    "slug": "leaderboard",
+    "title": "Giving Day leaderboard",
+    "w": 728,
+    "h": 90,
+    "category": "Advertising",
+    "alt": "A blue leaderboard features a small open book, a one-line scholarship message and one orange action.",
+    "decision": "The headline reads horizontally and the right-hand panel reserves a fixed action area."
+  },
+  {
+    "slug": "hero-banner",
+    "title": "Campaign website hero",
+    "w": 1440,
+    "h": 600,
+    "category": "Web & institutional",
+    "alt": "A cream website hero pairs “Room to Learn” with an engraved, orange-accented book and fine print about scholarships.",
+    "decision": "The line break and binding align on one baseline. Mobile pages use a separate composition and live HTML heading."
+  },
+  {
+    "slug": "giving-day-screen",
+    "title": "Institutional digital signage",
+    "w": 1920,
+    "h": 1080,
+    "category": "Web & institutional",
+    "alt": "A navy digital sign announces Day of Giving with a large open book on a solid orange panel.",
+    "decision": "A lobby screen gets one message readable at a distance, without a small date or QR-code dependency."
+  },
+  {
+    "slug": "email-header",
+    "title": "Email header illustration",
+    "w": 1200,
+    "h": 440,
+    "category": "Web & institutional",
+    "alt": "A full-width open book illustration on navy, with orange inner leaves and paired horizontal rules.",
+    "decision": "All messaging stays in the email as live text so image blocking preserves the appeal."
+  },
+  {
+    "slug": "stewardship-slide",
+    "title": "Advancement presentation slide",
+    "w": 1920,
+    "h": 1080,
+    "category": "Web & institutional",
+    "alt": "A presentation slide shows three donor stewardship stages paired with a book, lamp and notebook.",
+    "decision": "Three parallel panels turn the post-gift sequence into a reusable internal presentation slide."
+  },
+  {
+    "slug": "impact-path",
+    "title": "Scholarship support infographic",
+    "w": 1080,
+    "h": 1350,
+    "category": "Web & institutional",
+    "alt": "An illustrated path links a community gift to the Hope Fund and student scholarships. No monetary equivalents are claimed.",
+    "decision": "Three named stages explain the mechanism without assigning a dollar value to a student outcome."
+  },
+  {
+    "slug": "event-placard",
+    "title": "Alumni conversation event placard",
+    "w": 1200,
+    "h": 1800,
+    "category": "Web & institutional",
+    "alt": "A high-contrast vertical event placard welcomes participants to the illustrative Alumni Conversation Room.",
+    "decision": "Event identification and room confirmation take priority over fundraising copy on the threshold sign."
+  },
+  {
+    "slug": "wordmark",
+    "title": "Campaign wordmark",
+    "w": 800,
+    "h": 220,
+    "category": "Identity",
+    "alt": "An open-folio mark accompanies the editable Room to Learn campaign name.",
+    "decision": "A campaign title treatment stands independently of the official college signature."
+  },
+  {
+    "slug": "sticker",
+    "title": "Open-folio sticker",
+    "w": 500,
+    "h": 500,
+    "category": "Identity",
+    "alt": "A circular orange sticker with a navy illustrated open book and the words “Room to Learn.”",
+    "decision": "The outer transparent margin supports screen previews. A vendor should supply the dieline before print."
+  },
+  {
+    "slug": "icons",
+    "title": "Illustration and icon sheet",
+    "w": 1200,
+    "h": 850,
+    "category": "Identity",
+    "alt": "A labeled sheet of original folio, lamp, notebook, chair and pencil illustrations.",
+    "decision": "Each symbol can be reused independently. Filled leaves and variable-weight contours tie objects to one system."
+  }
+]

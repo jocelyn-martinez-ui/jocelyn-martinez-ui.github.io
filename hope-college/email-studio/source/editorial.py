@@ -1,0 +1,107 @@
+"""Image and typography layouts used by the donor correspondence builder."""
+from html import escape
+
+PAPER, NAVY, ORANGE = "#f8f4ea", "#002244", "#f47434"
+CREAM, GREY, INK = "#fffdf7", "#53606a", "#17303e"
+SANS, SERIF = "Arial,Helvetica,sans-serif", "Georgia,'Times New Roman',serif"
+TABLE = 'role="presentation" cellpadding="0" cellspacing="0" border="0"'
+PUBLIC = "https://jocelyn-martinez-ui.github.io/hope-college/"
+PHOTOS = {
+    "bench-portrait": ("jpg",812,1000,"An imagined printmaker rolls ink over a block in a sunlit studio.","studio"),
+    "work-in-detail": ("jpg",1200,576,"Detail of the printmaker, brayer and worktable in the illustrative studio.","studio"),
+    "press-detail": ("jpg",1200,420,"Ink, paper and a brayer in the illustrative print studio.","studio"),
+    "campus-panorama": ("jpg",1200,510,"Graves Hall at Hope College, seen through trees along the front walk.","campus"),
+    "campus-door": ("jpg",520,760,"The entrance and tower of Graves Hall at Hope College.","campus"),
+    "scholarships": ("png",1200,304,"An illustrated framed print and museum label beside a notebook.","vector"),
+    "giving-day": ("png",1200,304,"A calendar and a marker in the campaign’s ink-and-paper linework.","vector"),
+    "year-end": ("png",1200,304,"A letter, envelope and orange postage mark.","vector"),
+    "monthly": ("png",1200,304,"A shelf of books with the first volume picked out in orange.","vector"),
+}
+HERO = {"launch":"bench-portrait","scholarships":"scholarships","alumni":"campus-panorama",
+        "giving-day":"giving-day","reminder":"press-detail","returning":"campus-door",
+        "thank-you":"work-in-detail","impact":"press-detail","monthly":"monthly","year-end":"year-end"}
+
+
+def small(text, color=INK):
+    return f'<p style="margin:0;font:700 12px/17px {SANS};letter-spacing:1.2px;text-transform:uppercase;color:{color}">{escape(text)}</p>'
+
+
+def image(key, preview, width, cls=""):
+    ext, w, h, alt, _ = PHOTOS[key]
+    root = "../assets/" if preview else PUBLIC + "email-studio/assets/"
+    return f'<img class="{cls}" src="{root}{key}.{ext}" width="{width}" height="{round(width*h/w)}" alt="{escape(alt)}" style="display:block;width:100%;max-width:{width}px;height:auto;border:0;font:normal 15px/22px {SANS};color:{NAVY};background:{PAPER}">'
+
+
+def label_row(text, bg=PAPER, fg=INK, top=18, bottom=12):
+    return f'<tr><td class="pad" bgcolor="{bg}" style="padding:{top}px 36px {bottom}px;background:{bg}">{small(text,fg)}</td></tr>'
+
+
+def title(msg, color, emphasis, size=52, centre=False, br=True):
+    sep = '<br>' if br else ' '
+    alignment = 'center' if centre else 'left'
+    return (f'<h1 class="headline" style="margin:0;color:{color};font:normal {size}px/{size}px {SERIF};'
+            f'letter-spacing:-1.8px;text-align:{alignment}">{escape(msg["head"])}{sep}'
+            f'<em style="font-weight:normal;color:{emphasis}">{escape(msg["emphasis"])}</em></h1>')
+
+
+def cover(msg, preview):
+    slug = msg["slug"]
+    key = HERO[slug]
+    deck = escape(msg["dek"])
+    kicker = msg["kicker"]
+    def picture(key=key, width=600, bg=PAPER):
+        return f'<tr><td align="center" bgcolor="{bg}" style="padding:0;line-height:0;background:{bg}">{image(key,preview,width)}</td></tr>'
+    def heading(bg=PAPER, fg=NAVY, accent=NAVY, align="left", size=52, br=True, before=26, after=24):
+        return (f'<tr><td class="pad" align="{align}" bgcolor="{bg}" style="background:{bg};padding:{before}px 36px {after}px">'
+                +title(msg,fg,accent,size,align=="center",br)
+                +f'<p style="margin:14px 0 0;color:{fg};font:normal 18px/25px {SERIF};text-align:{align}">{deck}</p></td></tr>')
+    if slug in ("launch","returning"):
+        is_launch = slug=="launch"
+        bg, fg, accent = (NAVY,CREAM,"#ff9b65") if is_launch else (PAPER,NAVY,"#8b361c")
+        width = 250 if is_launch else 168
+        text = (f'<td class="split-text" width="{600-width}" valign="middle" bgcolor="{bg}" '
+                f'style="width:{(600-width)/6:.2f}%;padding:27px 19px 27px 30px;background:{bg}">'
+                +small(kicker,fg)+'<div style="height:17px;font-size:1px;line-height:17px">&nbsp;</div>'
+                +title(msg,fg,accent,53)+f'<p style="margin:14px 0 0;font:normal 16px/23px {SERIF};color:{fg}">{deck}</p></td>')
+        plate = (f'<td class="split-plate" width="{width}" valign="middle" align="center" '
+                 f'style="width:{width/6:.2f}%;padding:0;line-height:0;background:{bg}">{image(key,preview,width)}</td>')
+        return f'<tr><td bgcolor="{bg}"><table width="100%" {TABLE}><tr>{text+plate}</tr></table></td></tr>'
+    if slug=="scholarships":
+        return label_row(kicker)+heading(PAPER,NAVY,"#8b361c",size=58,br=False,before=4,after=21)+picture()
+    if slug=="alumni":
+        return (label_row(kicker,NAVY,"#f7ae7d",22,11)+heading(NAVY,CREAM,CREAM,size=53,br=False,before=0)+picture())
+    if slug=="giving-day":
+        return label_row(kicker,ORANGE,NAVY,22,8)+heading(ORANGE,NAVY,NAVY,size=65,before=2,after=28)+picture()
+    if slug=="reminder":
+        return picture()+label_row(kicker,PAPER,INK,24,6)+heading(PAPER,NAVY,NAVY,size=49,br=False,before=2,after=17)
+    if slug=="thank-you":
+        return heading(PAPER,NAVY,"#964221","center",size=69,before=38,after=33)+picture()
+    if slug=="impact":
+        return label_row(kicker,NAVY,"#f7ae7d",24,6)+heading(NAVY,CREAM,"#ffad7c",size=57,br=False,before=4)+picture()
+    if slug=="monthly":
+        return picture()+heading(PAPER,NAVY,"#8b361c",size=54,br=False,before=22,after=21)
+    return label_row(kicker,PAPER,INK,26,10)+heading(PAPER,NAVY,"#8b361c",size=53,before=0,after=24)
+
+
+def endplate(msg,preview):
+    if msg["slug"]!="year-end":
+        return ""
+    return f'<tr><td style="font-size:0;line-height:0">{image("year-end",preview,600)}</td></tr>'
+
+
+def credits(msg, preview):
+    kind = PHOTOS[HERO[msg["slug"]]][4]
+    if kind=="vector":
+        return ""
+    style = f'font:normal 12px/18px {SANS};color:{INK};text-decoration:underline'
+    href = (("../../photo/#credits" if preview else PUBLIC+"photo/#credits"))
+    if kind=="studio":
+        copy='Illustrative studio scene · AI-generated for the campaign.'
+        link=f'<a href="{href}" style="{style}">Image notes</a>'
+    else:
+        copy='Graves Hall · MSwierenga, 2023. Cropped and color-graded.'
+        link=(f'<a href="https://commons.wikimedia.org/wiki/File:Graves_Hall_at_Hope_College.jpg" style="{style}">Source</a>'
+              f' · <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="{style}">CC BY-SA 4.0</a>')
+    target=' target="_top"' if preview else ''
+    return (f'<tr><td class="pad" bgcolor="{PAPER}" style="padding:13px 36px;background:{PAPER};border-top:1px solid #b9bab0;'
+            f'font:normal 12px/18px {SANS};color:{INK}">{copy} {link.replace("<a ", "<a"+target+" ")}</td></tr>')

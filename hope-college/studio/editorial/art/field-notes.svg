@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="628" viewBox="0 0 1200 628" role="img" aria-labelledby="title desc"><title id="title">Field Notes from the studio</title><desc id="desc">A cropped impression at left meets a paper letterpress-style invitation to Field Notes, a proposed community event.</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="0" y="0" width="502" height="628"/></clipPath></defs>
+<rect x="0" y="0" width="1200" height="628" fill="#F7F3E8"/>
+<g clip-path="url(#clip-0)"><image x="-253.267" y="-332.840" width="1440.763" height="960.840" preserveAspectRatio="none" xlink:href="../images/studio-ink.jpg"/></g>
+<text x="554" y="70" font-family="DM Sans" font-style="normal" font-weight="500" font-size="18" fill="#002244" text-anchor="start">ROOM TO LEARN  /  COMMUNITY</text>
+<rect x="554" y="97" width="601" height="2" fill="#002244"/>
+<text x="549" y="254" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="92" fill="#002244" text-anchor="start">Field Notes</text>
+<text x="550" y="337" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="66" fill="#002244" text-anchor="start">from the studio.</text>
+<text x="554" y="424" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="31" fill="#002244" text-anchor="start">A gathering about learning,</text>
+<text x="554" y="468" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="31" fill="#002244" text-anchor="start">practice and scholarships.</text>
+<rect x="554" y="518" width="440" height="64" fill="#002244"/>
+<text x="579" y="562" font-family="DM Sans" font-style="normal" font-weight="500" font-size="27" fill="#F7F3E8" text-anchor="start">Explore event registration</text>
+</svg>

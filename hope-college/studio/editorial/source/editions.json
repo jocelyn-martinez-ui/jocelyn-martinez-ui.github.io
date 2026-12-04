@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "pull-01",
+    "title": "The second pull",
+    "channel": "Instagram carousel · cover",
+    "width": 1080,
+    "height": 1350,
+    "alt": "A printmaker draws a brayer across a carved block. A paper panel reads “The second pull. One more chance to learn from the first.”"
+  },
+  {
+    "slug": "pull-02",
+    "title": "Ink meets paper",
+    "channel": "Instagram carousel · detail",
+    "width": 1080,
+    "height": 1350,
+    "alt": "A blue-toned close view of the roller and carved leaf. The title reads “Ink meets paper.”"
+  },
+  {
+    "slug": "pull-03",
+    "title": "Look again",
+    "channel": "Instagram carousel · observation",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Look again. Three tightly cropped details show the rack, the block and the hand. A line of copy describes the next impression."
+  },
+  {
+    "slug": "pull-04",
+    "title": "Make room for practice",
+    "channel": "Instagram carousel · appeal",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Navy scholarship appeal with a strip of the workbench and the words “Make room for practice.”"
+  },
+  {
+    "slug": "feed",
+    "title": "At the workbench",
+    "channel": "Instagram feed",
+    "width": 1080,
+    "height": 1080,
+    "alt": "A square printmaking poster pairs a brayer detail with “Room for a second try.”"
+  },
+  {
+    "slug": "countdown-3",
+    "title": "Three days to Giving Day",
+    "channel": "Instagram Stories",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Three days until Giving Day. A vertical printmaker portrait sits between two navy panels."
+  },
+  {
+    "slug": "countdown-1",
+    "title": "One day to Giving Day",
+    "channel": "Instagram Stories",
+    "width": 1080,
+    "height": 1920,
+    "alt": "One day until Giving Day. A vertical printmaker portrait sits between two navy panels."
+  },
+  {
+    "slug": "story-thanks",
+    "title": "A note after Giving Day",
+    "channel": "Instagram Stories · stewardship",
+    "width": 1080,
+    "height": 1920,
+    "alt": "A dark photographic detail frames the words “For the next impression, thank you.”"
+  },
+  {
+    "slug": "alumni",
+    "title": "Which room takes you back?",
+    "channel": "LinkedIn",
+    "width": 1200,
+    "height": 628,
+    "alt": "A cropped, warm photograph of Graves Hall accompanies a question for alumni. “Which room takes you back?”"
+  },
+  {
+    "slug": "field-notes",
+    "title": "Field Notes from the studio",
+    "channel": "Facebook · event registration",
+    "width": 1200,
+    "height": 628,
+    "alt": "A cropped impression at left meets a paper letterpress-style invitation to Field Notes, a proposed community event."
+  },
+  {
+    "slug": "web-hero",
+    "title": "Room for a second try",
+    "channel": "Website hero",
+    "width": 1600,
+    "height": 690,
+    "alt": "An ink-blue title panel joins an uninterrupted studio photograph at the face and brayer."
+  },
+  {
+    "slug": "sign",
+    "title": "A little more room to learn",
+    "channel": "Digital signage",
+    "width": 1920,
+    "height": 1080,
+    "alt": "A Giving Day sign pairs oversized blue lettering on cream with a close crop of the printmaker."
+  },
+  {
+    "slug": "display-300x250",
+    "title": "Make room for a second try",
+    "channel": "Display ad",
+    "width": 300,
+    "height": 250,
+    "alt": "A brayer detail sits above a short scholarship headline, with a single “Explore giving” action."
+  },
+  {
+    "slug": "leaderboard-728x90",
+    "title": "Make room for practice",
+    "channel": "Leaderboard",
+    "width": 728,
+    "height": 90,
+    "alt": "Worktable detail, “Room for practice.” and an “Explore giving” call to action form a horizontal ad."
+  },
+  {
+    "slug": "mobile-320x50",
+    "title": "Explore scholarships",
+    "channel": "Mobile banner",
+    "width": 320,
+    "height": 50,
+    "alt": "A narrow orange banner reads “Room to Learn. Explore giving.”"
+  }
+]

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="612pt" height="270pt" viewBox="-9 -9 612 270">
+  <title>Response slip · front | Room to Learn</title>
+  <g id="Print-art">
+    <rect x="-9" y="-9" width="612" height="270" fill="#fffdf9" />
+    <rect x="-9" y="-9" width="612" height="270" fill="#fbf2df" />
+    <text x="22" y="29" font-size="7.5" letter-spacing="0.7875" font-family="Liberation Sans" font-style="normal" font-weight="bold" fill="#002244">THE HOPE FUND</text>
+    <text x="439.437" y="29" font-size="7.2" letter-spacing="0.756" font-family="Liberation Sans" font-style="normal" font-weight="bold" fill="#002244">SCHOLARSHIP RESPONSE SLIP</text>
+    <rect x="22" y="40" width="548" height="0.6" fill="#002244" />
+    <text x="20" y="109" font-size="57" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#002244">A place</text>
+    <text x="20" y="165" font-size="58" letter-spacing="0" font-family="Liberation Serif" font-style="italic" font-weight="normal" fill="#a93f26">at the table.</text>
+    <text x="344" y="84" font-size="14" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">If you would like to help a student</text>
+    <text x="344" y="102" font-size="14" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">meet the cost of a Hope education,</text>
+    <text x="344" y="120" font-size="14" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#171d21">start with a scholarship gift.</text>
+    <text x="344" y="158" font-size="7.2" letter-spacing="0.756" font-family="Liberation Sans" font-style="normal" font-weight="bold" fill="#002244">GIVING OPTIONS</text>
+    <text x="344" y="178" font-size="12" letter-spacing="0" font-family="Liberation Sans" font-style="normal" font-weight="normal" fill="#002244">One-time or monthly</text>
+    <rect x="22" y="198" width="548" height="0.6" fill="#002244" />
+    <text x="22" y="224" font-size="14" letter-spacing="0" font-family="Liberation Serif" font-style="italic" font-weight="normal" fill="#002244">Room to Learn.</text>
+    <text x="428.536" y="223" font-size="10.1" letter-spacing="0" font-family="Liberation Sans" font-style="normal" font-weight="normal" fill="#002244">Turn over for the giving preview</text>
+  </g>
+  <g id="Trim-and-safe-guides" display="none" fill="none">
+    <rect x="0" y="0" width="594" height="252" stroke="#00a4ff" />
+    <rect x="18" y="18" width="558" height="216" stroke="#ec0097" />
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="420" viewBox="0 0 540 420">
+  <title>A field notebook in the gallery</title>
+  <desc>An editorial line illustration of an open field notebook, a pencil and two hanging picture frames.</desc>
+  <defs><pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" fill="none" stroke="#002244" stroke-width=".5" opacity=".32"/></pattern></defs>
+  <rect width="540" height="420" fill="#e7e9e4"/>
+  <g fill="none" stroke="#002244" stroke-width="2" stroke-linejoin="round">
+    <path d="M50 44H204V183H50Z" fill="#f8f4e8"/><path d="M57 51H197V176H57Z"/><path d="M73 64H181V162H73Z" fill="#002244"/>
+    <path d="M76 139 111 105 128 114 151 84 177 106" stroke="#fff9e9"/><path d="M76 149 111 132 134 141 154 121 177 129" stroke="#fff9e9"/><circle cx="95" cy="86" r="7" stroke="#f46a1f"/>
+    <path d="M230 88H302V149H230Z" fill="#f8f4e8"/><path d="M238 96H294V141H238Z" fill="url(#lines)"/>
+    <path d="M184 195h20m-20 4h14m88-39h12" stroke-width="1.4"/>
+    <path d="m-5 275 550-47m-550 80 550-46" stroke="#89948e" stroke-width="1"/>
+    <path d="m71 295 132-44 61 30 116-18 38 52-142 53-71-17-91 32z" fill="#002244"/>
+    <path d="m72 286 127-44 64 29 117-19 41 54-146 54-69-17-92 31z" fill="#f8f4e8"/>
+    <path d="m78 284 123-52 60 30 111-16 41 56-139 48-68-15-94 30z" fill="#f8f4e8"/>
+    <path d="m82 279 119-56 60 34 109-17 39 56-138 46-68-16-95 34z" fill="#fffaf0"/>
+    <path d="m261 257 10 85m-75-98-75 35m83-27-71 33m79-25-65 29m72-20-56 25m65-18-45 19m82-22 64-15m-61 22 86-21m-81 28 81-21" stroke-width="1.1"/>
+    <path d="m356 339 105-84 7 8-103 83-16 7z" fill="#f46a1f"/>
+    <path d="m356 339 9 7-16 7z" fill="#f8f4e8"/><path d="m462 254 5-4 7 8-5 5z" fill="#fffaf0"/>
+  </g>
+</svg>

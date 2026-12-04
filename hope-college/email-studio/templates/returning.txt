@@ -1,0 +1,26 @@
+Room to Learn · Hope College portfolio specimen
+
+A scholarship invitation for someone who has supported students before.
+
+A place for you again.
+
+When you gave before, you made a choice about who belongs in the room.
+
+Dear {{ first_name|default:'friend' }},
+
+The last time you supported students, you may have thought of a professor, a friend or a room on campus where someone took your ideas seriously. Whatever brought you to that decision, thank you.
+
+A new class is finding its own rooms. If student scholarships still feel close to your reasons for giving, the Hope Fund offers a way to take part again. You can review the designation and choose the amount that suits you.
+
+Consider a scholarship gift
+https://jocelyn-martinez-ui.github.io/hope-college/giving/?fund=scholarships&utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=returning_primary#give
+
+Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
+
+{{ organization.full_address }}
+
+Email preferences
+{% manage_preferences_link %}
+
+Unsubscribe
+{% unsubscribe_link %}

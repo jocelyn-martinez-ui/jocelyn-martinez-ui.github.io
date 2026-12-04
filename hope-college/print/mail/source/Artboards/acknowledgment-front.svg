@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="414pt" height="324pt" viewBox="-9 -9 414 324">
+  <title>Acknowledgment card · front | Room to Learn</title>
+  <g id="Print-art">
+    <rect x="-9" y="-9" width="414" height="324" fill="#fffdf9" />
+    <image x="-9" y="-9" width="236" height="324" xlink:href="../Links/press-card.jpg" />
+    <rect x="227" y="-9" width="178" height="324" fill="#002244" />
+    <text x="241" y="33" font-size="7.6" letter-spacing="0.7979999999999999" font-family="Liberation Sans" font-style="normal" font-weight="bold" fill="#fffdf9">ROOM TO LEARN</text>
+    <rect x="241" y="47" width="132" height="0.55" fill="#fffdf9" />
+    <text x="238" y="122" font-size="45" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#fffdf9">With</text>
+    <text x="237" y="169" font-size="49" letter-spacing="0" font-family="Liberation Serif" font-style="italic" font-weight="normal" fill="#f46a1f">thanks.</text>
+    <text x="241" y="246" font-size="14" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#fffdf9">For the room</text>
+    <text x="241" y="263" font-size="14" letter-spacing="0" font-family="Liberation Serif" font-style="normal" font-weight="normal" fill="#fffdf9">you make.</text>
+  </g>
+  <g id="Trim-and-safe-guides" display="none" fill="none">
+    <rect x="0" y="0" width="396" height="306" stroke="#00a4ff" />
+    <rect x="18" y="18" width="360" height="270" stroke="#ec0097" />
+  </g>
+</svg>

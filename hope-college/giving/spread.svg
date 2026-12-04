@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="420" viewBox="0 0 528 420" fill="none">
+  <title>Open pages</title>
+  <desc>Two leaves of an open book unfold around a single orange spine.</desc>
+  <g stroke-linejoin="round">
+    <path d="M32 302 181 382 264 358 347 382 496 302 356 335 264 312 172 335Z" fill="#002244" stroke="#fffaf0" stroke-width="2"/>
+    <g stroke="#fffaf0" stroke-width="1.4">
+      <path d="M32 296 178 366 264 341 350 366 496 296"/>
+      <path d="M32 289 176 353 264 327 352 353 496 289"/>
+      <path d="M32 280 174 339 264 317 354 339 496 280"/>
+    </g>
+    <path d="M33 268C90 248 136 237 172 244 207 250 239 272 264 309 228 289 199 289 166 291 121 294 83 292 33 268Z" fill="#fffaf0"/>
+    <path d="M495 268C438 248 392 237 356 244 321 250 289 272 264 309 300 289 329 289 362 291 407 294 445 292 495 268Z" fill="#fffaf0"/>
+    <path d="M65 208 65 246C154 242 214 261 264 309 220 238 164 207 65 208Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M463 208 463 246C374 242 314 261 264 309 308 238 364 207 463 208Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M91 155 89 210C165 213 221 248 264 309 233 225 168 162 91 155Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M437 155 439 210C363 213 307 248 264 309 295 225 360 162 437 155Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M128 97 126 164C181 186 229 240 264 309 248 215 205 140 128 97Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M400 97 402 164C347 186 299 240 264 309 280 215 323 140 400 97Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M159 40 158 119C207 157 242 226 264 309 259 215 231 108 159 40Z" fill="#f46a1f" stroke="#002244" stroke-width="2"/>
+    <path d="M369 40 370 119C321 157 286 226 264 309 269 215 297 108 369 40Z" fill="#fffaf0" stroke="#002244" stroke-width="2"/>
+    <path d="M264 309 264 350" stroke="#f46a1f" stroke-width="4"/>
+  </g>
+</svg>

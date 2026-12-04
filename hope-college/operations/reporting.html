@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#002244"><meta name="description" content="An interactive synthetic annual giving report with attributed revenue, donor retention, email metrics and a subject-line experiment for Jocelyn Martinez’s Hope College campaign study.">
+<title>Campaign report · Room to Learn | Jocelyn Martinez</title>
+<link rel="stylesheet" href="operations.css"><script defer src="data/report-data.js"></script><script defer src="report-model.js"></script><script defer src="reporting.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to campaign report</a>
+<header class="mast"><div class="shell mast-inner">
+<a class="brand" href="../"><svg class="folio" aria-hidden="true" viewBox="0 0 46 36"><path fill="#002244" d="M1 3c9-1 16 0 21 4v26C15 28 8 28 1 28z"/><path fill="#F46A1F" d="M45 3C36 2 29 3 24 7v26c7-5 14-5 21-5z"/></svg>Room to Learn</a>
+<nav aria-label="Campaign"><a href="../">Case study</a><a href="journeys.html">Donor journeys</a><a href="reporting.html" aria-current="page">Campaign report</a></nav></div></header>
+<main class="shell" id="main">
+<div class="hero"><div><p class="kicker">Hope College · Synthetic demonstration data</p><h1>Campaign report</h1><p class="deck">Which communications brought readers to the giving form? Which supporters came back? A four-week sample follows the path from a campaign link to a completed gift.</p></div>
+<aside class="margin-note"><h2>Reading the numbers</h2><p>Each gift belongs to one session. Tagged links receive channel credit. Direct and untagged gifts stay visible as a separate line in the ledger.</p></aside></div>
+<nav class="jump" aria-label="Report sections"><a href="#giving">Giving</a><a href="#channels">Channel attribution</a><a href="#inbox">Email &amp; web</a><a href="#cohort">Retention &amp; test</a><a href="#files">Data &amp; report</a></nav>
+<noscript><p>Enable JavaScript for filtering or <a href="data/executive-report.html">read the four-week executive report</a>.</p></noscript>
+<section class="block" id="giving" aria-label="Giving performance" style="padding-top:0">
+<div class="filters"><p class="scope">Report filters</p>
+<div class="control"><label for="period">Period</label><select id="period"><option value="all">All four weeks</option><option value="1">Week 1</option><option value="2">Week 2</option><option value="3">Week 3</option><option value="4">Week 4 · Giving Day</option></select></div>
+<div class="control"><label for="channel">Channel</label><select id="channel"><option value="all">All channels</option><option>Email</option><option>Organic social</option><option>Display</option><option>Print QR</option><option>Direct or untagged</option></select></div></div>
+<p class="sr" id="filter-status" role="status"></p>
+<div class="ledger"><div><h2>Campaign-attributed revenue</h2><p class="big" id="revenue">$11,745</p><p class="caption" id="revenue-note">156 gifts from tagged campaign sessions. USD.</p></div>
+<figure class="week-chart"><figcaption id="series-caption">Attributed revenue by sample week · all channels</figcaption><ol id="series"></ol></figure></div>
+<dl class="highlight-grid" id="giving-metrics"></dl>
+<p class="source-note">Only settled installments count as giving. Acquisition counts a donor on their first lifetime gift. Weekly donor counts can overlap across weeks.</p>
+</section>
+<section id="channels" class="block"><div class="section-head"><h2>Channel ledger</h2><p>Each row credits the last tagged campaign arrival in the converting session. A print postcard enters through its QR or tagged short link.</p></div>
+<div class="chart-tools"><label for="compare">Compare channels by</label><select id="compare"><option value="giving">Gift value</option><option value="conversion">Donation conversion</option><option value="engagement">Website engagement</option></select></div>
+<div class="table-scroll"><table><caption class="sr">Channel totals for the selected period and channel</caption><thead><tr><th scope="col">Channel</th><th scope="col" class="chart-cell"><span class="sr">Relative size</span></th><th scope="col" id="compare-label">Gift value</th><th scope="col">Gifts</th><th scope="col">Sessions</th></tr></thead><tbody id="channel-rows"></tbody></table></div>
+<p class="source-note" id="reconcile"></p></section>
+<section id="inbox" class="block"><div class="section-head"><h2>Inbox and website</h2><p>Email rates count unique actions within each deployment. A person can appear in more than one send. Web rates use sessions.</p></div>
+<dl class="scoreline" id="mail-metrics"></dl>
+<div class="split-pane" style="margin-top:1.5rem"><div class="stack"><h3>From arrival to completion</h3><p>Gift starts and completions count distinct sessions. Each completed session in this fixture contains one gift.</p><dl class="pairs" id="funnel"></dl></div>
+<div class="stack"><h3>What qualifies as an engaged session?</h3><p>The fixture treats a session as engaged if it reaches the configured ten-second engagement threshold, records a key event, or contains at least two page or screen views.</p><p class="paired" id="engagement-note"></p><p class="source-note">The microsite emits local demonstration events. These reporting fixtures are independent of visitors’ actions.</p></div></div></section>
+<section id="cohort" class="block"><div class="section-head"><h2>Two fixed comparisons</h2><p>Both comparisons use a prespecified population. The week and channel filters above apply to the giving, email and web sections.</p></div>
+<div class="split-pane"><div class="stack"><p class="group-label">Donor retention</p><h3>Did the prior appeal’s donors return?</h3><p class="metric-value" id="retention">54.2%</p><p id="retention-note">39 of 72 prior donors gave again during the comparable four-week appeal.</p>
+<p>Both groups use the same four-week campaign window one cycle apart. The denominator includes former donors who gave nothing in the current sample.</p><p class="paired">Give the unreturned group a fund update first. An eligible reader can then receive an invitation to reconnect.</p></div>
+<div class="stack"><p class="group-label">Subject-line experiment</p><h3>Did a specific scholarship subject earn more clicks?</h3>
+<div class="variant"><strong>A · What would you make room for at Hope?</strong><span id="arm-a"></span></div><div class="variant"><strong>B · A seat at the table starts with a scholarship</strong><span id="arm-b"></span></div>
+<p class="callout" id="ab-conclusion"></p><p class="source-note">Two disjoint simulated launch groups. Sender, timing, body and preheader match. The primary measure is unique clickers per delivered email. The 95% interval uses independent binomial standard errors.</p></div></div></section>
+<section id="files" class="block"><div class="section-head"><h2>Data and field notes</h2><p>Reconcile the charts against the fixtures, review the proposed events and read the decisions a campaign manager could take from this sample.</p></div>
+<div class="split-pane"><ul class="file-list">
+<li><a href="data/executive-report.html">Executive campaign report</a><small>Printable briefing with sample findings, caveats and actions</small></li>
+<li><a href="operations-handoff.zip" download>Reporting and journey handoff</a><small>ZIP · working offline reports, datasets, rules and measurement plan</small></li>
+<li><a href="data/measurement-plan.md" download>GA4 measurement and UTM plan</a><small>Markdown · local event contract, tagging scheme and QA</small></li>
+<li><a href="data/metric-dictionary.csv" download>Metric dictionary</a><small>CSV · numerators, denominators and filter scope</small></li></ul>
+<ul class="file-list"><li><a href="data/gifts.csv" download>Sample gifts</a><small>CSV · 179 fictional gifts with channel and designation</small></li>
+<li><a href="data/donor-cohort.csv" download>Donor cohort fixture</a><small>CSV · 183 fictional IDs, including prior-only donors</small></li>
+<li><a href="data/sessions.csv" download>Session aggregates</a><small>CSV · 20 week-by-channel combinations</small></li>
+<li><a href="data/email-delivery.csv" download>Email delivery and A/B arms</a><small>CSV · weekly deployments and mutually exclusive launch arms</small></li></ul></div></section>
+</main><footer class="shell foot"><a href="../">Hope College case study</a><a href="journeys.html">Explore donor journeys</a></footer></body></html>

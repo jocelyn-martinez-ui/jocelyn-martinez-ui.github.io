@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="628" viewBox="0 0 1200 628" role="img" aria-labelledby="title desc"><title id="title">Which room takes you back?</title><desc id="desc">A cropped, warm photograph of Graves Hall accompanies a question for alumni. “Which room takes you back?”</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="570" y="0" width="630" height="628"/></clipPath></defs>
+<rect x="0" y="0" width="1200" height="628" fill="#F7F3E8"/>
+<g clip-path="url(#clip-0)"><image x="405.286" y="0.000" width="856.632" height="628.000" preserveAspectRatio="none" xlink:href="../images/graves.jpg"/></g>
+<text x="43" y="65" font-family="DM Sans" font-style="normal" font-weight="500" font-size="19" fill="#002244" text-anchor="start">ROOM TO LEARN  /  ALUMNI</text>
+<rect x="43" y="91" width="488" height="2" fill="#002244"/>
+<text x="42" y="226" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="76" fill="#002244" text-anchor="start">Which room</text>
+<text x="42" y="315" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="85" fill="#002244" text-anchor="start">takes you</text>
+<text x="39" y="429" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="107" fill="#002244" text-anchor="start">back?</text>
+<text x="43" y="559" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="26" fill="#002244" text-anchor="start">Revisit a place at Hope.</text>
+</svg>

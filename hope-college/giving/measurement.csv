@@ -1,0 +1,7 @@
+event,trigger,properties,scope,interpretation
+demo_gift_start,First form input or review attempt in a new preview,"demo=true; fund=scholarships|academic|community; frequency=once|monthly",Once per preview including an incomplete attempt,Denominator for the demonstration gift funnel
+demo_designation_select,Visitor selects a different fund,"demo=true; fund=scholarships|academic|community",Once per visitor change; prefilled URLs do not count,Identify places where visitors change the default
+demo_gift_complete,Visitor confirms after valid amount and review,"demo=true; amount=USD per installment; currency=USD; fund; frequency",Once per completed preview; reload starts fresh,Measure simulated completions; never treat this event as booked revenue
+demo_story_open,Visitor expands a public campus field note,"demo=true; story=museum|watershed",One event per open; collapsing emits no event,Compare interest in public program stories
+demo_newsletter_signup,Visitor confirms a fictional reader opt-in,"demo=true; preference=field_notes|giving_day|both; consent=true",One per successful preview or subsequent explicitly confirmed edit,Count interaction completions; no address is included
+demo_event_rsvp,Visitor confirms attendance at the illustrative Field Notes gathering,"demo=true; attendance=in-person|online",One event per submitted preview or explicitly confirmed edit,Records an in-tab interaction without a name or address
