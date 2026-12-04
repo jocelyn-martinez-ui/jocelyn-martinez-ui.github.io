@@ -1,0 +1,80 @@
+[
+  {
+    "page": 4,
+    "crop": "Studio field",
+    "pixels": [
+      899,
+      507
+    ],
+    "size_mm": [
+      74,
+      41.7
+    ],
+    "effective_ppi": 308.6
+  },
+  {
+    "page": 5,
+    "crop": "Acetate and open book",
+    "pixels": [
+      574,
+      362
+    ],
+    "size_mm": [
+      46,
+      29
+    ],
+    "effective_ppi": 316.9
+  },
+  {
+    "page": 12,
+    "crop": "01 / FIELD",
+    "pixels": [
+      900,
+      495
+    ],
+    "size_mm": [
+      69,
+      38
+    ],
+    "effective_ppi": 330.9
+  },
+  {
+    "page": 12,
+    "crop": "02 / OBJECT",
+    "pixels": [
+      600,
+      367
+    ],
+    "size_mm": [
+      49,
+      30
+    ],
+    "effective_ppi": 310.7
+  },
+  {
+    "page": 12,
+    "crop": "03 / SURFACE",
+    "pixels": [
+      250,
+      200
+    ],
+    "size_mm": [
+      20,
+      16
+    ],
+    "effective_ppi": 317.5
+  },
+  {
+    "page": 13,
+    "crop": "Paper and orange acetate",
+    "pixels": [
+      1525,
+      1024
+    ],
+    "size_mm": [
+      70,
+      47
+    ],
+    "effective_ppi": 553.4
+  }
+]

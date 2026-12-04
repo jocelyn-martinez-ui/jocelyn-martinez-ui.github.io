@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="600mm" height="426mm" viewBox="-3 -3 600 426" role="img"><title>foldout poster tooling</title>
+<g id="layer-1" inkscape:groupmode="layer" inkscape:label="Cut" aria-label="Cut">
+<path d="M0 0 L594 0 L594 420 L0 420 Z" fill="none" fill-rule="evenodd" stroke="#e70083" stroke-width="0.105"/>
+</g>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Score" aria-label="Score">
+<path d="M297 0 L297 420" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M0 210 L594 210" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+</g>
+</svg>

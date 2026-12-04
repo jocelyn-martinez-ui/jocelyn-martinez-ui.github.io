@@ -189,7 +189,8 @@ test('every new specimen is linked from its original case or a collection page',
   for (const [file,href] of routePairs) {
     const html=read(file);
     assert.ok(html.includes('href="' + href + '"'), file + ' missing revision link: ' + href);
-    assert.ok(html.includes('specimen-bridge.css'), file + ' missing bridge style');
+    if (file === 'proof/index.html') assert.ok(html.includes('edition/desk.css'), 'PROOF edition stylesheet');
+    else assert.ok(html.includes('specimen-bridge.css'), file + ' missing bridge style');
   }
 });
 

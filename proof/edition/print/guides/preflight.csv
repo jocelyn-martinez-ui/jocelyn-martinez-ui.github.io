@@ -1,0 +1,25 @@
+file,page,trim_width_mm,trim_height_mm,bleed_each_mm,embedded_font_subsets,image_xobjects,colour_resources
+flats/belly-band.pdf,1,319.0,48.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/business-card.pdf,1,85.0,55.0,3 / 3 / 3 / 3,4,0,DeviceCMYK
+flats/business-card.pdf,2,85.0,55.0,3 / 3 / 3 / 3,4,0,DeviceCMYK
+flats/exhibition-invitation.pdf,1,148.0,105.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/exhibition-invitation.pdf,2,148.0,105.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/exhibition-sign.pdf,1,600.0,220.0,3 / 3 / 3 / 3,1,0,DeviceCMYK
+flats/foldout-poster.pdf,1,594.0,420.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/journal-slip-sleeve.pdf,1,322.0,214.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/letterhead.pdf,1,210.0,297.0,3 / 3 / 3 / 3,2,0,DeviceCMYK
+flats/postcard-reverse.pdf,1,148.0,105.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/presentation-folder.pdf,1,460.0,374.0,3 / 3 / 3 / 3,3,0,DeviceCMYK
+flats/services-brochure.pdf,1,297.0,210.0,3 / 3 / 3 / 3,4,0,DeviceCMYK
+flats/services-brochure.pdf,2,297.0,210.0,3 / 3 / 3 / 3,4,0,DeviceCMYK
+flats/sticker-label-sheet.pdf,1,148.0,105.0,3 / 3 / 3 / 3,1,0,DeviceCMYK
+guides/belly-band-tooling.pdf,1,319.0,48.0,3 / 3 / 3 / 3,0,0,"PROOF_Cut, PROOF_Score"
+guides/business-card-tooling.pdf,1,85.0,55.0,3 / 3 / 3 / 3,0,0,PROOF_BlindFinish
+guides/foldout-poster-tooling.pdf,1,594.0,420.0,3 / 3 / 3 / 3,0,0,"PROOF_Cut, PROOF_Score"
+guides/journal-slip-sleeve-tooling.pdf,1,322.0,214.0,3 / 3 / 3 / 3,0,0,"PROOF_Cut, PROOF_Score"
+guides/presentation-folder-tooling.pdf,1,460.0,374.0,3 / 3 / 3 / 3,0,0,"PROOF_Cut, PROOF_Score"
+guides/services-brochure-tooling.pdf,1,297.0,210.0,3 / 3 / 3 / 3,0,0,"PROOF_Cut, PROOF_Score"
+guides/sticker-label-sheet-tooling.pdf,1,148.0,105.0,3 / 3 / 3 / 3,0,0,"PROOF_Cut, PROOF_KissCut"
+guides/vector-standards.pdf,1,210.0,148.0,3 / 3 / 3 / 3,4,0,DeviceCMYK
+guides/vector-standards.pdf,2,210.0,148.0,3 / 3 / 3 / 3,4,0,DeviceCMYK
+guides/vector-standards.pdf,3,210.0,148.0,3 / 3 / 3 / 3,4,0,DeviceCMYK

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="328mm" height="220mm" viewBox="-3 -3 328 220" role="img"><title>journal slip sleeve tooling</title>
+<g id="layer-1" inkscape:groupmode="layer" inkscape:label="Cut" aria-label="Cut">
+<path d="M0 0 L322 0 L322 214 L0 214 Z" fill="none" fill-rule="evenodd" stroke="#e70083" stroke-width="0.105"/>
+</g>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Score" aria-label="Score">
+<path d="M150 0 L150 214" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M154 0 L154 214" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M304 0 L304 214" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+<path d="M308 0 L308 214" fill="none" fill-rule="evenodd" stroke="#167599" stroke-width="0.15"/>
+</g>
+</svg>

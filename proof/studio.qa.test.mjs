@@ -22,7 +22,9 @@ test("all creative masters exist with self-contained vector content",()=>{
 });
 test("current flagship assets and separate approval workflow resolve",()=>{
  const index=read("index.html");
- for(const name of ["style.css","app.js","workspace.html","PRODUCTION_NOTES.md"])assert.ok(index.includes(name),name);
+ for(const name of ["edition/desk.css","edition/entry.js","workspace.html","archive.html"])assert.ok(index.includes(name),name);
+ const archive=read("archive.html");
+ for(const name of ["style.css","app.js","PRODUCTION_NOTES.md"])assert.ok(archive.includes(name),name);
  const workflow=read("workspace.html");
  assert.ok(workflow.includes("proof.js"));assert.ok(workflow.includes("proof.css"));
  new Script(read("app.js"));new Script(read("proof.js"));
@@ -38,7 +40,7 @@ test("three marketing emails include corresponding text alternatives",()=>{
  }
 });
 test("current campaign and instructional controls remain inspectable",()=>{
- const html=read("index.html");
+ const html=read("archive.html");
  for(let i=1;i<=6;i++)assert.ok(html.includes("assets/campaign-"+String(i).padStart(2,"0")+".webp"));
  for(const name of ["PROOF_Issue_01.pdf","PROOF_Print_Specimens.pdf","marketing/index.html"])assert.ok(html.includes(name));
  for(const id of ["reviewRange","afterReveal","rangeValue","trimSwitch","safeSwitch","proofSheet"])assert.ok(html.includes('id="'+id+'"'));

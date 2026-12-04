@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="154mm" height="111mm" viewBox="-3 -3 154 111" role="img"><title>postcard reverse</title>
+<g id="layer-1" inkscape:groupmode="layer" inkscape:label="Artwork" aria-label="Artwork">
+<path d="M-3 -3 L151 -3 L151 108 L-3 108 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+</g>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Wordmark" aria-label="Wordmark">
+<path d="M8 8 L11.06 8 C14.12 8 14.12 12.02 11.06 12.02 L9.8 12.02 L9.8 14 L8 14 Z M9.8 9.38 L10.94 9.38 C12.08 9.38 12.08 10.67 10.94 10.67 L9.8 10.67 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M13.64 8 L16.7 8 C19.76 8 19.76 12.02 16.7 12.02 L15.44 12.02 L15.44 14 L13.64 14 Z M15.44 9.38 L16.58 9.38 C17.72 9.38 17.72 10.67 16.58 10.67 L15.44 10.67 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M16.1 11.81 L17.81 11.27 L19.7 14 L17.6 14 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M25.94 11 C25.94 12.6569 24.5969 14 22.94 14 C21.2831 14 19.94 12.6569 19.94 11 C19.94 9.3431 21.2831 8 22.94 8 C24.5969 8 25.94 9.3431 25.94 11 Z M24.236 11 C24.236 11.8947 23.6558 12.62 22.94 12.62 C22.2242 12.62 21.644 11.8947 21.644 11 C21.644 10.1053 22.2242 9.38 22.94 9.38 C23.6558 9.38 24.236 10.1053 24.236 11 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M32.15 11 C32.15 12.6569 30.8069 14 29.15 14 C27.4931 14 26.15 12.6569 26.15 11 C26.15 9.3431 27.4931 8 29.15 8 C30.8069 8 32.15 9.3431 32.15 11 Z M30.446 11 C30.446 11.8947 29.8658 12.62 29.15 12.62 C28.4342 12.62 27.854 11.8947 27.854 11 C27.854 10.1053 28.4342 9.38 29.15 9.38 C29.8658 9.38 30.446 10.1053 30.446 11 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M32.69 8 L37.49 8 L37.49 9.5 L34.49 9.5 L34.49 10.46 L37.13 10.46 L37.13 11.93 L34.49 11.93 L34.49 14 L32.69 14 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+</g>
+<g id="layer-3" inkscape:groupmode="layer" inkscape:label="Typography" aria-label="Typography">
+<text x="8" y="32" font-family="Liberation Serif,Georgia,serif" font-size="7" fill="#181917" font-weight="normal" font-style="italic">From the press table.</text>
+<text x="8" y="44" font-family="Liberation Sans,Arial,sans-serif" font-size="3.4" fill="#181917" font-weight="normal" font-style="normal">A working issue about the distance</text>
+<text x="8" y="48.59" font-family="Liberation Sans,Arial,sans-serif" font-size="3.4" fill="#181917" font-weight="normal" font-style="normal">between a sketch and its final form.</text>
+<path d="M77 8 L77 96" fill="none" fill-rule="evenodd" stroke="#696965" stroke-width="0.22"/>
+<path d="M123 8 L140 8 L140 30 L123 30 Z" fill="none" fill-rule="evenodd" stroke="#b2b0a9" stroke-width="0.25"/>
+<text x="125" y="19" font-family="Liberation Mono,monospace" font-size="2.4" fill="#181917" font-weight="normal" font-style="normal">POST</text>
+<text x="125" y="23" font-family="Liberation Mono,monospace" font-size="2.4" fill="#181917" font-weight="normal" font-style="normal">HERE</text>
+<path d="M85 59 L140 59" fill="none" fill-rule="evenodd" stroke="#696965" stroke-width="0.22"/>
+<path d="M85 69 L140 69" fill="none" fill-rule="evenodd" stroke="#696965" stroke-width="0.22"/>
+<path d="M85 79 L140 79" fill="none" fill-rule="evenodd" stroke="#696965" stroke-width="0.22"/>
+<text x="8" y="86" font-family="Liberation Sans,Arial,sans-serif" font-size="3" fill="#181917" font-weight="normal" font-style="normal">PROOF / Issue 01</text>
+<text x="8" y="90.05" font-family="Liberation Sans,Arial,sans-serif" font-size="3" fill="#181917" font-weight="normal" font-style="normal">jocelyn-martinez-ui.github.io/proof/</text>
+</g>
+</svg>

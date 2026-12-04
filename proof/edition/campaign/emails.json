@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "launch",
+    "label": "Publication launch",
+    "objective": "Introduce Issue 01 and open its reader.",
+    "audience": "Independent publication readers",
+    "subject": "PROOF Issue 01 is open",
+    "preheader": "Between intention and execution, there is a sheet you can still change.",
+    "picture": "fold-section",
+    "imageAlt": "An acid-yellow field with a stack of proof sheets lifted at one edge.",
+    "button": "Read Issue 01",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/journal/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=launch"
+  },
+  {
+    "slug": "studio",
+    "label": "Studio introduction",
+    "objective": "Introduce the studio through an inspectable design decision.",
+    "audience": "Creative teams and prospective collaborators",
+    "subject": "A studio built around the proof",
+    "preheader": "Meet the practice through the objects and files it makes.",
+    "picture": "studio-table",
+    "imageAlt": "Studio concept image of an open publication, a ruler and transparent color sheets.",
+    "button": "Visit the studio",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=studio"
+  },
+  {
+    "slug": "preview",
+    "label": "Editorial preview",
+    "objective": "Move readers from an excerpt into the Material chapter.",
+    "audience": "Readers who opened the edition announcement",
+    "subject": "Inside the Material chapter",
+    "preheader": "One transparent sheet can change the order in which a page is read.",
+    "picture": "spread-detail",
+    "imageAlt": "Cropped spread with bright transparent film laid across a monochrome photograph.",
+    "button": "Open Material",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/journal/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=preview#page-10"
+  },
+  {
+    "slug": "process",
+    "label": "Production feature",
+    "objective": "Show a revision and invite readers to inspect the working proof.",
+    "audience": "Design practitioners and production teams",
+    "subject": "What changes at revision?",
+    "preheader": "A close crop can fix one problem and introduce a second.",
+    "picture": "contact-wall",
+    "imageAlt": "A wall of editorial studies with orange marks and alternative image crops.",
+    "button": "Inspect Revision",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/journal/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=process#page-16"
+  },
+  {
+    "slug": "event",
+    "label": "Event invitation",
+    "objective": "Preview a seat reservation for the concept launch event.",
+    "audience": "Design students and studio subscribers",
+    "subject": "An invitation to Open proof",
+    "preheader": "21 January 2027 \u00b7 18:00 UTC \u00b7 Online proof table.",
+    "picture": "fold-section",
+    "imageAlt": "A section through twelve lifted sheets with a narrow orange insert.",
+    "button": "Preview a seat",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/campaign/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=event#invitation"
+  },
+  {
+    "slug": "reminder",
+    "label": "Purchase reminder",
+    "objective": "Demonstrate purchase consideration and route to the sample edition.",
+    "audience": "Readers considering the fictional print edition",
+    "subject": "Take another look at the print edition",
+    "preheader": "Inspect the pages and format before choosing a copy.",
+    "picture": "spread-detail",
+    "imageAlt": "Open publication photographed at its printed edge, with translucent colored material.",
+    "button": "Preview the edition",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/journal/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=reminder"
+  },
+  {
+    "slug": "newsletter",
+    "label": "Studio newsletter",
+    "objective": "Deliver a compact digest with a single lead story.",
+    "audience": "Returning readers and editorial peers",
+    "subject": "Desk notes / The release issue",
+    "preheader": "A proof table dispatch on the decisions that survive export.",
+    "picture": "studio-table",
+    "imageAlt": "Overhead studio table with an open issue and overlapping translucent samples.",
+    "button": "Read Release",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/journal/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=newsletter#page-20"
+  },
+  {
+    "slug": "thanks",
+    "label": "Subscriber appreciation",
+    "objective": "Thank readers and provide a useful return to the issue.",
+    "audience": "Subscribers who followed the publication sequence",
+    "subject": "A page to keep",
+    "preheader": "A short reading exercise from the proof table, with our thanks.",
+    "picture": "contact-wall",
+    "imageAlt": "A pinboard with proofs at different scales, showing which compositions hold together.",
+    "button": "Revisit Observation",
+    "href": "https://jocelyn-martinez-ui.github.io/proof/edition/journal/?utm_source=proof_journal&utm_medium=email&utm_campaign=issue_01&utm_content=thanks#page-4"
+  }
+]

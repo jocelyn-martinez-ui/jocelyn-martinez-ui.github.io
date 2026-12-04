@@ -1,0 +1,34 @@
+PROOF | fictional press revision
+Property checks performed with Poppler pdfinfo, pdfimages and pdffonts. Units for PDF boxes are points, 72 per inch.
+
+PROOF_print_reader-card_A6_r02.pdf
+Pages:           1
+MediaBox:            0.00     0.00   436.54   314.65
+BleedBox:            0.00     0.00   436.54   314.65
+TrimBox:             8.50     8.50   428.03   306.14
+page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio
+--------------------------------------------------------------------------------------------
+   1     0 image     560   560  cmyk    4   8  image  no         3  0   316   316  806K  66%
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+Helvetica                            Type 1            WinAnsi          no  no  no       2  0
+AAAAAA+LiberationMono                TrueType          WinAnsi          yes yes yes      8  0
+AAAAAA+LiberationSerif               TrueType          WinAnsi          yes yes yes     12  0
+AAAAAA+LiberationSerif-Italic        TrueType          WinAnsi          yes yes yes     16  0
+
+reader-card-final.pdf
+Pages:           1
+MediaBox:            0.00     0.00   411.02   297.64
+BleedBox:            0.00     0.00   411.02   297.64
+TrimBox:             0.00     0.00   411.02   297.64
+page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio
+--------------------------------------------------------------------------------------------
+   1     0 image     160   160  rgb     3   8  image  no         3  0    90    90 64.0K  85%
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+Helvetica                            Type 1            WinAnsi          no  no  no       2  0
+AAAAAA+LiberationMono                TrueType          WinAnsi          yes yes yes      8  0
+AAAAAA+LiberationSerif               TrueType          WinAnsi          yes yes yes     12  0
+AAAAAA+LiberationSerif-Italic        TrueType          WinAnsi          yes yes yes     16  0
+
+These checks describe digital files. Final profile, stock, trapping and physical color need supplier review.

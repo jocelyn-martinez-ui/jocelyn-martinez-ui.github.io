@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="110mm" viewBox="0 0 210 110" role="img" aria-labelledby="title desc">
+  <title id="title">PROOF production symbols</title><desc id="desc">Three geometric symbols identify trim, fold and register. The same symbol definitions appear at two scales.</desc>
+  <defs>
+    <symbol id="trim" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M4 15V4h11M25 4h11v11M36 25v11H25M15 36H4V25"/></g></symbol>
+    <symbol id="fold" viewBox="0 0 40 40"><path fill="currentColor" fill-rule="evenodd" d="M4 7h32v27H4z M7 10v21h17V10z M27 11v19l6-4V15z"/></symbol>
+    <symbol id="register" viewBox="0 0 40 40"><path fill="currentColor" fill-rule="evenodd" d="M20 3a17 17 0 1 1 0 34a17 17 0 1 1 0-34 M20 7a13 13 0 1 0 0 26a13 13 0 1 0 0-26"/><path fill="currentColor" d="M19 0h2v13h-2zM19 27h2v13h-2zM0 19h13v2H0zM27 19h13v2H27z"/></symbol>
+    <clipPath id="window"><rect x="151" y="69" width="49" height="30"/></clipPath>
+  </defs>
+  <rect width="210" height="110" fill="#f2efe8"/>
+  <g fill="#181917" font-family="Liberation Mono,monospace" font-size="3.6"><text x="10" y="12">PROOF / SHOP SYMBOLS</text></g>
+  <g color="#181917"><use xlink:href="#trim" x="8" y="24" width="36" height="36"/><use xlink:href="#fold" x="78" y="24" width="36" height="36"/><use xlink:href="#register" x="148" y="24" width="36" height="36"/></g>
+  <g font-family="Liberation Sans,Arial,sans-serif" font-size="5" fill="#181917"><text x="10" y="70">Trim</text><text x="80" y="70">Fold</text><text x="150" y="70">Register</text></g>
+  <g color="#181917"><use xlink:href="#trim" x="10" y="82" width="8" height="8"/><use xlink:href="#fold" x="80" y="82" width="8" height="8"/><use xlink:href="#register" x="150" y="82" width="8" height="8"/></g>
+  <g clip-path="url(#window)" color="#ff542d"><use xlink:href="#register" x="166" y="76" width="55" height="55"/></g>
+</svg>

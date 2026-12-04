@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216mm" height="303mm" viewBox="-3 -3 216 303" role="img" aria-labelledby="title">
+<title id="title">PROOF / editable exhibition announcement layout</title>
+<defs><clipPath id="aperture-window"><rect x="10" y="112" width="190" height="112"/></clipPath><symbol id="arrow" viewBox="0 0 26 20"><path d="M0 8h17l-5-5 3-3 10 10-10 10-3-3 5-5H0z" fill="currentColor"/></symbol></defs>
+<g id="paper"><rect x="-3" y="-3" width="216" height="303" fill="#f2efe8"/></g>
+<g id="identity" font-family="Liberation Sans,Arial,sans-serif" fill="#181917"><text x="10" y="17" font-size="6" font-weight="bold">PROOF</text><text x="200" y="17" font-size="4" text-anchor="end">Issue 01 / Exhibition</text></g>
+<g id="headline" fill="#181917" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="bold"><text x="9" y="71">Open</text><text x="9" y="94">register.</text></g>
+<g id="graphic-window" clip-path="url(#aperture-window)"><rect x="10" y="112" width="190" height="112" fill="#ff542d"/><g fill="none" stroke="#181917" stroke-width="4.5"><circle cx="144" cy="164" r="74"/><circle cx="144" cy="164" r="65"/><circle cx="144" cy="164" r="56"/><circle cx="144" cy="164" r="47"/><circle cx="144" cy="164" r="38"/><circle cx="144" cy="164" r="29"/></g></g>
+<g id="information" font-size="5" font-family="Liberation Sans,Arial,sans-serif" fill="#181917"><text x="10" y="246">A viewing of proofs from the first issue.</text><text x="10" y="254">Studio preview / Open by invitation</text><path d="M10 264h190" stroke="#181917" stroke-width=".35"/><text x="10" y="277" font-weight="bold">Enter the reading room</text><use href="#arrow" x="185" y="267" width="15" height="12"/></g></svg>
