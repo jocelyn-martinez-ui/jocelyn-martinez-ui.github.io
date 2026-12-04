@@ -2,9 +2,9 @@ Room to Learn · Hope College portfolio specimen
 
 A museum story, a field notebook and an invitation to Giving Day.
 
-A closer look at campus.
+The walk back.
 
-Two details worth coming back for, even if it’s been years since your last walk across campus.
+From the Kruizenga gallery to the Macatawa watershed, two ways to revisit Hope.
 
 Dear {{ first_name|default:'friend' }},
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="6.25in" height="4.25in" viewBox="-12 -12 600 408">
+<title>Alumni Postcard · Room to Learn</title>
+<desc>Independent Hope College campaign study. Photographs by MSwierenga, 2023, CC BY-SA 4.0. See README.md.</desc>
+<rect x="-12" y="-12" width="600" height="408" fill="#FFFEFA"/>
+<rect x="-12" y="-12" width="600" height="70" fill="#002244"/>
+<text x="23" y="30" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="19" letter-spacing="0.65" fill="#FFFFFF">HOPE COLLEGE</text>
+<text x="366" y="28" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="12" letter-spacing="0.4" fill="#FFFFFF">ALUMNI CORRESPONDENCE</text>
+<defs><clipPath id="clip-van-vleck"><rect x="234" y="78" width="309" height="237"/></clipPath></defs><image xlink:href="links/van-vleck.jpg" x="231.088" y="78.000" width="314.825" height="237.000" clip-path="url(#clip-van-vleck)"/>
+<text x="18" y="152" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="59" letter-spacing="-3" fill="#002244">DEAR</text>
+<text x="18" y="212" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="65" letter-spacing="-3.6" fill="#002244">HOPE,</text>
+<rect x="20" y="233" width="39" height="5" fill="#F46A1F"/>
+<text x="21" y="266" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="19" letter-spacing="0" fill="#002244">Do you remember</text>
+<text x="21" y="290" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="19" letter-spacing="0" fill="#002244">your first walk here?</text>
+<rect x="20" y="334" width="523" height="1" fill="#002244"/>
+<text x="20" y="359" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="13" letter-spacing="0.6" fill="#002244">ROOM TO LEARN</text>
+<text x="297" y="357" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="11" letter-spacing="0.28" fill="#002244">VAN VLECK HALL  /  HOLLAND, MICHIGAN</text>
+</svg>

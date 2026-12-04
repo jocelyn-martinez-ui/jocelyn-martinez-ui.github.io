@@ -36,6 +36,14 @@
     window.requestAnimationFrame(measure);
   }
 
+  const platform = document.getElementById('platform');
+  function setSourceLinks() {
+    const mailchimp = platform.value === 'mailchimp';
+    document.getElementById('source').href = mailchimp ? current.mailchimp_html : current.html;
+    document.getElementById('plain').href = mailchimp ? current.mailchimp_text : current.text;
+  }
+  platform.addEventListener('change', setSourceLinks);
+
   function setMessage(slug, changeUrl) {
     const next = messages.find(item => item.slug === slug) || messages[0];
     const previous = current.slug;
@@ -44,9 +52,8 @@
       document.getElementById(key).textContent = next[key];
     }
     document.getElementById('selected').textContent = next.title;
-    for (const [id, path] of [['source',next.html],['plain',next.text],['open',next.preview]]) {
-      document.getElementById(id).href = path;
-    }
+    document.getElementById('open').href = next.preview;
+    setSourceLinks();
     links.forEach(link => {
       if (link.dataset.message === next.slug) link.setAttribute('aria-current','page');
       else link.removeAttribute('aria-current');

@@ -46,6 +46,12 @@ def check_message(msg):
     for field in ["{{ first_name|default:'friend' }}","{{ organization.full_address }}","{% unsubscribe_link %}","{% manage_preferences_link %}"]:
         assert field in source and field in plain and field not in rendering
     assert "Dear Robin," in rendering and "Independent Hope College portfolio specimen" in source
+    mail_html = (ROOT/msg["mailchimp_html"]).read_text()
+    mail_text = (ROOT/msg["mailchimp_text"]).read_text()
+    for content, address in [(mail_html, "*|HTML:LIST_ADDRESS_HTML|*"), (mail_text, "*|LIST:ADDRESSLINE|*")]:
+        assert all(tag in content for tag in ["*|FNAME|*", "*|UNSUB|*", "*|UPDATE_PROFILE|*", address])
+        assert "{{" not in content and "{%" not in content
+    assert msg["url"] in [a.get("href") for a in Elements(mail_html).select("a")] and msg["url"] in mail_text
     img, img_preview = page.select("img")[0],preview.select("img")[0]
     assert img["src"] == PUB+"email-studio/"+msg["image"] and img["alt"]
     assert (ROOT/msg["preview"]).parent.joinpath(img_preview["src"]).resolve()==(ROOT/msg["image"]).resolve()
@@ -74,7 +80,7 @@ def check_message(msg):
             assert 'id="'+dest.fragment+'"' in target.read_text(), (target,dest.fragment)
     assert (ROOT/"modules/institutional-footer.html").is_file()
     return {"message":slug,"html_bytes":len(source.encode()),"header_export":image_spec,
-            "html_text_cta_parity":"pass","h1_alt_preheader":"pass","consent_and_personalization_tags":"pass",
+            "html_text_cta_parity":"pass","mailchimp_fields_and_destination":"pass","h1_alt_preheader":"pass","consent_and_personalization_tags":"pass",
             "utm_and_route":"pass","local_preview_links":"pass","fluid_layout_and_outlook_fallback":"pass",
             "responsive_markup":"480 px media query and fluid container verified",
             "native_devices":"Not tested",
@@ -85,7 +91,7 @@ def publish():
     assert len(DATA)==10 and len({x["slug"] for x in DATA})==10
     qa=[check_message(m) for m in DATA]
     csv_file(ROOT/"qa.csv",qa)
-    csv_file(ROOT/"send-sheet.csv",[{k:m[k] for k in ["slug","title","subject","preheader","audience","objective","eligibility","schedule","stream","measurement","cta","url","html","text"]} for m in DATA])
+    csv_file(ROOT/"send-sheet.csv",[{k:m[k] for k in ["slug","title","subject","preheader","audience","objective","eligibility","schedule","stream","measurement","cta","url","html","text","mailchimp_html","mailchimp_text"]} for m in DATA])
     target=ROOT/"email-kit.zip"
     entries=[]
     for path in sorted(ROOT.rglob("*")):
@@ -97,6 +103,7 @@ def publish():
             value=value.replace(b'href="../../photo/',('href="'+PUB+'photo/').encode())
             value=value.replace(b'href="../../giving/',('href="'+PUB+'giving/').encode())
         if relative in ["index.html","handoff.html","preferences.html"]:
+            value=value.replace(b'href="../operations/',('href="'+PUB+'operations/').encode())
             value=value.replace(b'href="../"',('href="'+PUB+'"').encode())
             value=value.replace(b'href="./"',b'href="index.html"')
             value=value.replace(b'href="email-kit.zip"',('href="'+PUB+'email-studio/email-kit.zip"').encode())

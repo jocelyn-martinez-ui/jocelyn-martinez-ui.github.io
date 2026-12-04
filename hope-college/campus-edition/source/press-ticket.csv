@@ -1,0 +1,12 @@
+Piece,Check,Target or finding,Proof responsibility
+Scholarship poster,Finished trim,9 x 12 in,Print buyer
+Alumni postcard,Finished trim and order,6 x 4 in front then reverse,Print buyer
+All print pages,Bleed,0.125 in all edges; explicit PDF trim and bleed boxes,Prepress
+Both photographs,Effective resolution at placed size,303 ppi Graves Hall; 381 ppi Van Vleck,Prepress
+Postcard reply code,Output,Single K vector; four-module quiet zone; test trimmed hard proof,Vendor and digital producer
+Postcard reply route,Tagged visit,alumni_postcard / qr / room_to_learn / scholarship_reverse,Digital producer
+Color,Separation decision,Process vectors and RGB photos in supplied proof; agree coated or uncoated ICC conversion with vendor,Prepress
+Spot alternative,Second quote,PMS 166 and PMS 289 are references; agree named spots and image treatment before a spot run,Print buyer
+Finishing,Physical check,Confirm stock and writing surface; check front-back orientation and postal clearances,Vendor
+Imposition,Crop marks,Supply single pages with trim boxes; add marks outside bleed at imposition if vendor requests,Vendor
+Approval,Release status,Digital portfolio proof; no printer proof or production approval recorded,Project owner

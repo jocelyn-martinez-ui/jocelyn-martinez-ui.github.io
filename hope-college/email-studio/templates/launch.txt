@@ -2,9 +2,9 @@ Room to Learn · Hope College portfolio specimen
 
 An invitation to help the next student take a seat.
 
-A seat at the table.
+Make room to learn.
 
-A scholarship invitation for the people who remember what it felt like to begin.
+Give another student the chance to pull up a chair.
 
 Dear {{ first_name|default:'friend' }},
 

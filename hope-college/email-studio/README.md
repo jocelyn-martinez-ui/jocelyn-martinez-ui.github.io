@@ -1,12 +1,12 @@
 # Room to Learn donor correspondence
 
-Ten retrospective, AI-assisted portfolio specimens for Jocelyn Martinez’s Hope College case study. Open index.html for the gallery or a file in previews for a single message. Each displayed recipient is fictional. Five photographic JPEG crops sit alongside the original PNG/SVG artwork in assets. Layout, reading order and image treatment are set in source/editorial.py.
+Ten retrospective, AI-assisted portfolio specimens for Jocelyn Martinez’s Hope College case study. Open index.html for the gallery or a file in previews for a single message. Each displayed recipient is fictional. Six photographic JPEG crops sit alongside the original PNG/SVG artwork in assets. Layout, reading order and image treatment are set in source/editorial.py.
 
 ## Edit and hand off
 
 1. Use send-sheet.csv to choose the message, audience, subject and preheader.
-2. Give the matching templates/ HTML and TXT to the email producer. Browser previews substitute a fictional profile and local consent controls. The send sources contain Klaviyo merge tags, full public asset URLs and UTM-tagged links to the demonstration microsite.
-3. Import the HTML as a coded Klaviyo template. Set the subject and preheader from the sheet and use the TXT as the plain-text alternative. Keep the recipient list restricted to controlled fictional fixtures for this portfolio campaign. A live account supplies the sender address and preference destinations.
+2. Give the matching templates/ HTML and TXT to the email producer. Browser previews substitute a fictional profile and local consent controls. The templates/ sources contain Klaviyo merge tags, full public asset URLs and UTM-tagged links to the demonstration microsite.
+3. The parallel mailchimp/ directory contains the ten Mailchimp HTML and text pairs. Set the audience FNAME default to “friend.” Choose the matching platform in the gallery or use the paths in the send sheet. For Klaviyo, import the templates/ HTML as a coded template. Set the subject and preheader from the sheet and use the TXT as the plain-text alternative. Keep the recipient list restricted to controlled fictional fixtures for this portfolio campaign. A live account supplies the sender address and preference destinations.
 4. Inspect rendered results for a named profile and an empty first name. Apply consent, current gift status, deduplication, frequency and audience exclusions before enabling any production use. See handoff.html and qa.csv for test coverage.
 
 The download opens offline with its local artwork. The cross-channel campaign links in downloaded previews point to the published demonstration and require a connection. Local browser security can limit automatic iframe sizing for files opened directly. Opening individual previews or serving the folder locally gives the full reading experience.
@@ -19,7 +19,7 @@ From the repository’s email-studio directory, use Python 3 to run source/build
 
 ## Editorial notes
 
-The scholarship story cites Hope’s exhibition record. The museum program and the scholarship fund are described independently. The Giving Day progress example and monthly arithmetic are illustrative. The archive includes the eight recovered vector artwork masters, their PNG exports and the five photographic crops. The supplied sources use standard Georgia/Times and Arial/Helvetica stacks.
+The scholarship story cites Hope’s exhibition record. The museum program and the scholarship fund are described independently. The Giving Day progress example and monthly arithmetic are illustrative. The archive includes the eight recovered vector artwork masters, their PNG exports and the six photographic crops. The launch pairs an orange-on-blue live headline with Dimnent Memorial Chapel. The alumni edition leads with an orange nameplate and a natural-color Graves Hall panorama. Both photographs are by MSwierenga (2023). Their email derivatives carry the original CC BY-SA 4.0 license. Source and license links sit in the corresponding messages. Georgia/Times carries the letter text and bold Arial/Helvetica sets the two campus headlines.
 
 Klaviyo personalization reference  
 https://help.klaviyo.com/hc/en-us/articles/4408802648731
@@ -33,4 +33,6 @@ https://calendar.hope.edu/event/telling-their-stories-student-curated-exhibition
 
 ## Presentation evidence
 
-The photographic montage in proofs/correspondence-spread.webp presents three art-directed excerpts based on the message copy and assets. Reproduce it with source/render_layout_proof.py. Open the corresponding previews for the full HTML at a selectable width. source/render_proofs.py can produce a separate Chromium rendering check for 320, 375, 600 and 768 CSS pixels on a computer with Chromium and Playwright installed. qa.csv records the structural checks actually performed. Native inbox, dark-mode, and sender-account tests remain pending.
+The three excerpts in proofs/correspondence-spread.webp and the detail in proofs/alumni-mobile.webp are screenshots of the actual HTML. WebKitGTK rendered every message at 320, 375, 600 and 768 CSS pixels. See proofs/browser-checks.csv for measured widths, decoded images and live links. qa.csv records source, consent and tracking checks. Native inbox, dark-mode and sender-account tests remain pending.
+
+To reproduce the proofs on a Linux display with system GTK 3, WebKitGTK 4.1 and PyGObject installed, run `GDK_SCALE=2 /usr/bin/python3 source/capture_webkit.py /tmp/mail-proofs`. Then run `python source/render_layout_proof.py /tmp/mail-proofs` with Pillow installed. source/render_proofs.py provides a separate Chromium workflow using Playwright.
