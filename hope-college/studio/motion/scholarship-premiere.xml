@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="5">
+  <sequence id="sequence-scholarship">
+    <name>Before the first page &#8212; section edit</name>
+    <duration>720</duration>
+    <rate>
+      <timebase>24</timebase>
+      <ntsc>FALSE</ntsc>
+    </rate>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <width>1280</width>
+            <height>720</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="scholarship-1">
+            <name>Before the first page.</name>
+            <enabled>TRUE</enabled>
+            <duration>720</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>132</end>
+            <in>0</in>
+            <out>132</out>
+            <file id="master-scholarship">
+              <name>scholarship.mp4</name>
+              <pathurl>file://localhost/RoomToLearn/motion/scholarship.mp4</pathurl>
+              <rate>
+                <timebase>24</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>720</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>24</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1280</width>
+                    <height>720</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="scholarship-2">
+            <name>A seat at the table.</name>
+            <enabled>TRUE</enabled>
+            <duration>720</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>132</start>
+            <end>264</end>
+            <in>132</in>
+            <out>264</out>
+            <file id="master-scholarship" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="scholarship-3">
+            <name>A second attempt.</name>
+            <enabled>TRUE</enabled>
+            <duration>720</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>264</start>
+            <end>396</end>
+            <in>264</in>
+            <out>396</out>
+            <file id="master-scholarship" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="scholarship-4">
+            <name>One more chapter.</name>
+            <enabled>TRUE</enabled>
+            <duration>720</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>396</start>
+            <end>528</end>
+            <in>396</in>
+            <out>528</out>
+            <file id="master-scholarship" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="scholarship-5">
+            <name>Help make that room.</name>
+            <enabled>TRUE</enabled>
+            <duration>720</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>528</start>
+            <end>720</end>
+            <in>528</in>
+            <out>720</out>
+            <file id="master-scholarship" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+        </track>
+      </video>
+    </media>
+  </sequence>
+</xmeml>

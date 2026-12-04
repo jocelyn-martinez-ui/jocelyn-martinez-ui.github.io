@@ -1,0 +1,32 @@
+Room to Learn · Hope College portfolio specimen
+
+See what a recurring scholarship gift could look like.
+
+Page by page.
+
+A monthly gift gives you a way to spread a commitment across the year.
+
+Dear {{ first_name|default:'friend' }},
+
+If you prefer smaller, regular gifts to a single larger one, you can explore monthly giving. The example below shows the arithmetic so you can decide whether that rhythm suits you.
+
+Illustrative gift schedule
+
+A year of monthly gifts
+
+$10 each month; $120 over 12 payments.
+
+The total assumes twelve equal payments. You can try a different amount in the demonstration form.
+
+Try a monthly scholarship gift
+https://jocelyn-martinez-ui.github.io/hope-college/giving/?fund=scholarships&frequency=monthly&amount=10&utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=monthly_primary#give
+
+Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
+
+{{ organization.full_address }}
+
+Email preferences
+{% manage_preferences_link %}
+
+Unsubscribe
+{% unsubscribe_link %}
