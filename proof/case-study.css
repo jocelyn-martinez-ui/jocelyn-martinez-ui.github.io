@@ -180,8 +180,8 @@
 .workbench article { min-width: 0; }
 .specimen { display: grid; place-items: center; aspect-ratio: 1.52; background: #dddcd2; overflow: hidden; }
 .specimen img { width: 100%; height: 100%; object-fit: cover; }
-.specimen.print-specimen { background: #c7cfba; }
-.print-specimen img { width: 80%; height: auto; transform: rotate(-4deg); box-shadow: 1px 5px 10px #34382b33; }
+.sleeve-specimen { background: #cdc8bf; }
+.sleeve-specimen img { object-fit: contain; }
 .workbench h3 { margin: 20px 0 10px; }
 .workbench p { color: #484940; }
 .workbench article > a:last-child, .archive-study { font-weight: 600; display: inline-block; margin-top: 12px; }

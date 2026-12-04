@@ -1,50 +1,180 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="328mm" height="220mm" viewBox="-3 -3 328 220" role="img"><title>journal slip sleeve</title>
 <g id="layer-1" inkscape:groupmode="layer" inkscape:label="Artwork" aria-label="Artwork">
 <path d="M-3 -3 L325 -3 L325 217 L-3 217 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M150 -3 L154 -3 L154 217 L150 217 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M304 -3 L308 -3 L308 217 L304 217 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
 </g>
-<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Wordmark" aria-label="Wordmark">
-<path d="M12 18 L17.61 18 C23.22 18 23.22 25.37 17.61 25.37 L15.3 25.37 L15.3 29 L12 29 Z M15.3 20.53 L17.39 20.53 C19.48 20.53 19.48 22.895 17.39 22.895 L15.3 22.895 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M22.34 18 L27.95 18 C33.56 18 33.56 25.37 27.95 25.37 L25.64 25.37 L25.64 29 L22.34 29 Z M25.64 20.53 L27.73 20.53 C29.82 20.53 29.82 22.895 27.73 22.895 L25.64 22.895 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M26.85 24.985 L29.985 23.995 L33.45 29 L29.6 29 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M44.89 23.5 C44.89 26.5376 42.4276 29 39.39 29 C36.3524 29 33.89 26.5376 33.89 23.5 C33.89 20.4624 36.3524 18 39.39 18 C42.4276 18 44.89 20.4624 44.89 23.5 Z M41.766 23.5 C41.766 25.1403 40.7022 26.47 39.39 26.47 C38.0778 26.47 37.014 25.1403 37.014 23.5 C37.014 21.8597 38.0778 20.53 39.39 20.53 C40.7022 20.53 41.766 21.8597 41.766 23.5 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M56.275 23.5 C56.275 26.5376 53.8126 29 50.775 29 C47.7374 29 45.275 26.5376 45.275 23.5 C45.275 20.4624 47.7374 18 50.775 18 C53.8126 18 56.275 20.4624 56.275 23.5 Z M53.151 23.5 C53.151 25.1403 52.0872 26.47 50.775 26.47 C49.4628 26.47 48.399 25.1403 48.399 23.5 C48.399 21.8597 49.4628 20.53 50.775 20.53 C52.0872 20.53 53.151 21.8597 53.151 23.5 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M57.265 18 L66.065 18 L66.065 20.75 L60.565 20.75 L60.565 22.51 L65.405 22.51 L65.405 25.205 L60.565 25.205 L60.565 29 L57.265 29 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<g id="layer-2" inkscape:groupmode="layer" inkscape:label="Black cover field" aria-label="Black cover field">
+<path d="M-3 -3 L154 -3 L154 217 L-3 217 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
 </g>
-<g id="layer-3" inkscape:groupmode="layer" inkscape:label="Register aperture" aria-label="Register aperture">
-<path d="M121.9511 97.0202 C125.88 115.5042 118.5981 134.5735 103.3491 145.7341 C88.1 156.8947 67.7216 158.0697 51.2908 148.7358 C34.86 139.4018 25.4347 121.2959 27.213 102.4828 C28.9914 83.6697 41.6425 67.6507 59.5312 61.5608 C77.42 55.471 97.2173 60.4437 110.105 74.2641 L107.4019 76.7847 C95.5066 64.0286 77.2337 59.4387 60.7223 65.0597 C44.211 70.6806 32.534 85.4662 30.8926 102.8306 C29.2512 120.1951 37.9508 136.9068 53.1164 145.5221 C68.282 154.1374 87.0913 153.0528 101.1662 142.7516 C115.2411 132.4503 121.9622 114.8494 118.3359 97.7887 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M114.0261 73.8902 C118.35 79.0431 121.5424 85.0473 123.3966 91.5134 L119.8437 92.5322 C118.1324 86.564 115.1857 81.0221 111.1948 76.2659 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M118.2561 102.0716 C120.1964 119.1009 111.9644 135.6841 97.227 144.4345 C82.4895 153.185 63.9893 152.4743 49.9666 142.619 C35.9439 132.7637 29.0084 115.5978 32.2494 98.7675 C35.4904 81.9372 48.3047 68.5746 64.9846 64.6317 C81.6644 60.6887 99.1056 66.8993 109.5394 80.497 L107.6735 81.9288 C97.8033 69.0657 81.3043 63.1907 65.5256 66.9206 C49.7469 70.6505 37.6249 83.2912 34.559 99.2123 C31.4931 115.1333 38.0539 131.3718 51.319 140.6947 C64.5841 150.0176 82.0849 150.6899 96.0262 142.4122 C109.9675 134.1344 117.7547 118.4472 115.9193 102.3378 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M113.1352 80.0849 C116.5909 85.113 118.9512 90.8113 120.063 96.8102 L117.7504 97.2388 C116.6986 91.564 114.4658 86.1736 111.1968 81.4171 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M114.066 106.3181 C114.3345 121.6979 105.5542 135.804 91.636 142.3534 C77.7179 148.9028 61.2521 146.6765 49.5729 136.6662 C37.8938 126.656 33.1747 110.7246 37.5177 95.9684 C41.8607 81.2121 54.4575 70.3771 69.6973 68.2895 C84.9371 66.2019 99.9837 73.2502 108.1349 86.295 L106.1403 87.5414 C98.4797 75.2819 84.3389 68.6578 70.0165 70.6197 C55.6941 72.5817 43.8556 82.7644 39.774 96.6324 C35.6924 110.5004 40.1274 125.4728 51.1036 134.8804 C62.0797 144.2881 77.5543 146.3804 90.6346 140.2252 C103.7149 134.0701 111.9667 120.8131 111.7144 106.3591 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M111.4291 85.8015 C114.0837 90.5905 115.7021 95.884 116.1793 101.3387 L113.8363 101.5436 C113.3878 96.4173 111.8668 91.4425 109.372 86.9418 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M109.5013 109.7153 C108.4323 123.298 99.4934 134.9896 86.6662 139.5824 C73.839 144.1752 59.5105 140.8145 50.0632 130.9973 C40.6158 121.18 37.8076 106.7331 42.8894 94.0916 C47.9713 81.4502 59.9974 72.9667 73.6111 72.4199 C87.2248 71.8731 99.8926 79.3648 105.9719 91.558 L103.867 92.6074 C98.2009 81.2429 86.394 74.2604 73.7055 74.77 C61.017 75.2796 49.8082 83.1866 45.0717 94.9689 C40.3352 106.7513 42.9526 120.2163 51.7579 129.3664 C60.5632 138.5165 73.9179 141.6488 85.8733 137.3681 C97.8288 133.0874 106.1602 122.1904 107.1566 109.5308 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M108.9936 90.9441 C110.9275 95.3918 111.905 100.1963 111.8627 105.046 L109.5108 105.0255 C109.5502 100.5053 108.6392 96.0274 106.8367 91.882 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M104.686 112.2345 C102.6253 123.9214 93.8992 133.3118 82.3945 136.223 C70.8899 139.1341 58.7477 135.0242 51.3763 125.7239 C44.005 116.4236 42.7764 103.6637 48.2377 93.1277 C53.699 82.5918 64.8339 76.2406 76.6827 76.903 C88.5315 77.5655 98.889 85.1183 103.1418 96.1974 L100.9461 97.0402 C97.025 86.8256 87.4757 79.8621 76.5514 79.2513 C65.6271 78.6406 55.361 84.4963 50.3258 94.2101 C45.2906 103.924 46.4234 115.6883 53.2196 124.2629 C60.0158 132.8376 71.2106 136.6268 81.8176 133.9428 C92.4246 131.2588 100.4698 122.6011 102.3698 111.826 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M105.9246 95.429 C107.23 99.4466 107.6764 103.6937 107.2349 107.8949 L104.8958 107.6491 C105.3029 103.7756 104.8913 99.8599 103.6878 96.1558 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M99.746 113.8627 C97.0443 123.6048 88.8779 130.8553 78.8844 132.3845 C68.8908 133.9137 58.93 129.4372 53.4386 120.9487 C47.9471 112.4603 47.9471 101.5397 53.4386 93.0513 C58.93 84.5628 68.8908 80.0863 78.8844 81.6155 C88.8779 83.1447 97.0443 90.3952 99.746 100.1373 L97.4796 100.7659 C95.0253 91.916 87.6068 85.3296 78.5286 83.9404 C69.4504 82.5512 60.4018 86.6178 55.4133 94.3288 C50.4249 102.0398 50.4249 111.9602 55.4133 119.6712 C60.4018 127.3822 69.4504 131.4488 78.5286 130.0596 C87.6068 128.6704 95.0253 122.084 97.4796 113.2341 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M102.3273 99.1858 C103.1062 102.6993 103.1379 106.3372 102.4205 109.8638 L100.1157 109.3949 C100.7674 106.1913 100.7386 102.8866 100.031 99.6949 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M94.8068 114.6031 C91.8136 122.4008 84.5237 127.7167 76.1843 128.1829 C67.8449 128.6492 60.0079 124.179 56.1641 116.7636 C52.3203 109.3482 53.1851 100.3675 58.3732 93.8217 C63.5613 87.276 72.1072 84.3833 80.2044 86.4322 C88.3017 88.4812 94.4433 95.0903 95.8937 103.3159 L93.5774 103.7243 C92.2878 96.4106 86.8271 90.5342 79.6275 88.7124 C72.4279 86.8906 64.8294 89.4626 60.2164 95.2827 C55.6035 101.1028 54.8346 109.0879 58.2523 115.6812 C61.6699 122.2746 68.6381 126.2491 76.053 125.8346 C83.4679 125.42 89.9496 120.6935 92.6111 113.7603 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M98.3139 102.1584 C98.6762 105.1094 98.4142 108.1037 97.545 110.947 L95.2957 110.2593 C96.0686 107.7312 96.3016 105.0689 95.9794 102.4451 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<g id="layer-3" inkscape:groupmode="layer" inkscape:label="Wordmark" aria-label="Wordmark">
+<path d="M9 12 L22.668 12 C36.336 12 36.336 29.956 22.668 29.956 L17.04 29.956 L17.04 38.8 L9 38.8 Z M17.04 18.164 L22.132 18.164 C27.224 18.164 27.224 23.926 22.132 23.926 L17.04 23.926 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M34.192 12 L47.86 12 C61.528 12 61.528 29.956 47.86 29.956 L42.232 29.956 L42.232 38.8 L34.192 38.8 Z M42.232 18.164 L47.324 18.164 C52.416 18.164 52.416 23.926 47.324 23.926 L42.232 23.926 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M45.18 29.018 L52.818 26.606 L61.26 38.8 L51.88 38.8 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M89.132 25.4 C89.132 32.8006 83.1326 38.8 75.732 38.8 C68.3314 38.8 62.332 32.8006 62.332 25.4 C62.332 17.9994 68.3314 12 75.732 12 C83.1326 12 89.132 17.9994 89.132 25.4 Z M81.5208 25.4 C81.5208 29.3963 78.9291 32.636 75.732 32.636 C72.5349 32.636 69.9432 29.3963 69.9432 25.4 C69.9432 21.4037 72.5349 18.164 75.732 18.164 C78.9291 18.164 81.5208 21.4037 81.5208 25.4 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M116.87 25.4 C116.87 32.8006 110.8706 38.8 103.47 38.8 C96.0694 38.8 90.07 32.8006 90.07 25.4 C90.07 17.9994 96.0694 12 103.47 12 C110.8706 12 116.87 17.9994 116.87 25.4 Z M109.2588 25.4 C109.2588 29.3963 106.6671 32.636 103.47 32.636 C100.2729 32.636 97.6812 29.3963 97.6812 25.4 C97.6812 21.4037 100.2729 18.164 103.47 18.164 C106.6671 18.164 109.2588 21.4037 109.2588 25.4 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M119.282 12 L140.722 12 L140.722 18.7 L127.322 18.7 L127.322 22.988 L139.114 22.988 L139.114 29.554 L127.322 29.554 L127.322 38.8 L119.282 38.8 Z" fill="#f2efe8" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
 </g>
-<g id="layer-4" inkscape:groupmode="layer" inkscape:label="Typography" aria-label="Typography">
-<text x="12" y="182" font-family="Liberation Serif,Georgia,serif" font-size="6" fill="#181917" font-weight="normal" font-style="italic">Between Intention</text>
-<text x="12" y="188.24" font-family="Liberation Serif,Georgia,serif" font-size="6" fill="#181917" font-weight="normal" font-style="italic">and Execution</text>
+<g id="layer-4" inkscape:groupmode="layer" inkscape:label="Fold / outer leaf" aria-label="Fold / outer leaf">
+<path d="M13 139 C34 107 64 65 83 55 L123 64 C89 78 57 109 29 149 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M14.4455 136.8032 L30.9153 146.2868" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M15.9175 134.5783 L32.8428 143.602" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M17.4146 132.3284 L34.7824 140.9462" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M18.9354 130.0563 L36.734 138.3201" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M20.4784 127.7651 L38.6975 135.724" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M22.0423 125.4577 L40.6726 133.1587" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M23.6256 123.1371 L42.6593 130.6247" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M25.2269 120.8062 L44.6574 128.1225" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M26.8449 118.4679 L46.6668 125.6527" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M28.478 116.1253 L48.6873 123.2158" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M30.125 113.7812 L50.7188 120.8125" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M31.7844 111.4388 L52.7611 118.4433" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M33.4547 109.1008 L54.8141 116.1087" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M35.1347 106.7703 L56.8777 113.8094" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M36.8228 104.4502 L58.9518 111.5458" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M38.5177 102.1435 L61.0361 109.3186" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M40.2179 99.8531 L63.1305 107.1282" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M41.9221 97.5821 L65.235 104.9754" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M43.6288 95.3333 L67.3493 102.8606" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M45.3366 93.1097 L69.4733 100.7844" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M47.0441 90.9143 L71.6069 98.7473" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M48.75 88.75 L73.75 96.75" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M50.4528 86.6198 L75.9024 94.793" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M52.151 84.5267 L78.0639 92.8768" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M53.8434 82.4735 L80.2344 91.002" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M55.5284 80.4634 L82.4138 89.1692" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M57.2046 78.4991 L84.6019 87.379" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M58.8708 76.5838 L86.7986 85.6319" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M60.5254 74.7203 L89.0038 83.9284" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M62.167 72.9115 L91.2173 82.2692" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M63.7942 71.1606 L93.439 80.6547" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M65.4057 69.4703 L95.6687 79.0856" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M67 67.8438 L97.9062 77.5625" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M68.5757 66.2838 L100.1516 76.0858" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M70.1314 64.7935 L102.4045 74.6562" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M71.6657 63.3757 L104.6649 73.2742" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M73.1771 62.0334 L106.9326 71.9404" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M74.6644 60.7695 L109.2076 70.6553" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M76.1259 59.5871 L111.4895 69.4196" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M77.5605 58.4891 L113.7784 68.2337" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M78.9666 57.4784 L116.074 67.0982" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M80.3428 56.558 L118.3762 66.0137" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
+<path d="M81.6877 55.7309 L120.6849 64.9808" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.19"/>
 </g>
-<g id="layer-5" inkscape:groupmode="layer" inkscape:label="Wordmark" aria-label="Wordmark">
-<path d="M166 19 L169.57 19 C173.14 19 173.14 23.69 169.57 23.69 L168.1 23.69 L168.1 26 L166 26 Z M168.1 20.61 L169.43 20.61 C170.76 20.61 170.76 22.115 169.43 22.115 L168.1 22.115 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M172.58 19 L176.15 19 C179.72 19 179.72 23.69 176.15 23.69 L174.68 23.69 L174.68 26 L172.58 26 Z M174.68 20.61 L176.01 20.61 C177.34 20.61 177.34 22.115 176.01 22.115 L174.68 22.115 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M175.45 23.445 L177.445 22.815 L179.65 26 L177.2 26 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M186.93 22.5 C186.93 24.433 185.363 26 183.43 26 C181.497 26 179.93 24.433 179.93 22.5 C179.93 20.567 181.497 19 183.43 19 C185.363 19 186.93 20.567 186.93 22.5 Z M184.942 22.5 C184.942 23.5438 184.2651 24.39 183.43 24.39 C182.5949 24.39 181.918 23.5438 181.918 22.5 C181.918 21.4562 182.5949 20.61 183.43 20.61 C184.2651 20.61 184.942 21.4562 184.942 22.5 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M194.175 22.5 C194.175 24.433 192.608 26 190.675 26 C188.742 26 187.175 24.433 187.175 22.5 C187.175 20.567 188.742 19 190.675 19 C192.608 19 194.175 20.567 194.175 22.5 Z M192.187 22.5 C192.187 23.5438 191.5101 24.39 190.675 24.39 C189.8399 24.39 189.163 23.5438 189.163 22.5 C189.163 21.4562 189.8399 20.61 190.675 20.61 C191.5101 20.61 192.187 21.4562 192.187 22.5 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
-<path d="M194.805 19 L200.405 19 L200.405 20.75 L196.905 20.75 L196.905 21.87 L199.985 21.87 L199.985 23.585 L196.905 23.585 L196.905 26 L194.805 26 Z" fill="#181917" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<g id="layer-5" inkscape:groupmode="layer" inkscape:label="Fold / inner return" aria-label="Fold / inner return">
+<path d="M83 55 C71 61 61 84 58 104 L92 132 C102 108 112 84 123 64 Z" fill="#a42e20" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M81.9465 55.573 L122.032 65.775" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M80.9041 56.2312 L121.069 67.5701" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M79.8737 56.9716 L120.1109 69.3848" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M78.8559 57.791 L119.1575 71.2184" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M77.8515 58.6864 L118.2088 73.0703" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M76.8614 59.6548 L117.2644 74.94" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M75.8862 60.6931 L116.3243 76.8267" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M74.9267 61.7983 L115.3884 78.7299" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M73.9837 62.9673 L114.4564 80.649" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M73.058 64.197 L113.5282 82.5834" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M72.1503 65.4845 L112.6037 84.5324" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M71.2613 66.8266 L111.6827 86.4954" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M70.3919 68.2203 L110.765 88.4719" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M69.5428 69.6625 L109.8506 90.4612" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M68.7148 71.1503 L108.9392 92.4628" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M67.9086 72.6804 L108.0307 94.4759" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M67.125 74.25 L107.125 96.5" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M66.3647 75.8559 L106.2219 98.5345" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M65.6286 77.4951 L105.3212 100.5788" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M64.9174 79.1645 L104.4228 102.6322" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M64.2318 80.861 L103.5265 104.6942" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M63.5726 82.5817 L102.6322 106.7641" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M62.9405 84.3235 L101.7397 108.8413" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M62.3365 86.0832 L100.849 110.9253" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M61.7611 87.858 L99.9597 113.0154" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M61.2151 89.6446 L99.0719 115.1109" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M60.6994 91.4401 L98.1852 117.2114" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M60.2147 93.2414 L97.2996 119.3161" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M59.7618 95.0454 L96.4149 121.4245" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M59.3413 96.8492 L95.531 123.5359" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M58.9542 98.6496 L94.6477 125.6498" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M58.6011 100.4435 L93.7649 127.7655" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
+<path d="M58.2827 102.228 L92.8824 129.8825" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.16"/>
 </g>
-<g id="layer-6" inkscape:groupmode="layer" inkscape:label="Typography" aria-label="Typography">
-<text x="166" y="100" font-family="Liberation Serif,Georgia,serif" font-size="6" fill="#181917" font-weight="normal" font-style="italic">Keep the working proof.</text>
-<text x="166" y="108.1" font-family="Liberation Serif,Georgia,serif" font-size="6" fill="#181917" font-weight="normal" font-style="italic">Read the final issue.</text>
-<text x="166" y="178" font-family="Liberation Sans,Arial,sans-serif" font-size="3.7" fill="#181917" font-weight="normal" font-style="normal">PROOF / Issue 01</text>
-<text x="166" y="182.995" font-family="Liberation Sans,Arial,sans-serif" font-size="3.7" fill="#181917" font-weight="normal" font-style="normal">Open-ended sleeve for the A5 journal</text>
-<text x="166" y="187.99" font-family="Liberation Sans,Arial,sans-serif" font-size="3.7" fill="#181917" font-weight="normal" font-style="normal">Slide the issue from either edge.</text>
+<g id="layer-6" inkscape:groupmode="layer" inkscape:label="Fold / spine crossing" aria-label="Fold / spine crossing">
+<path d="M58 104 C101 105 157 98 192 76 L226 87 C199 108 145 130 92 132 Z" fill="#ff542d" fill-rule="evenodd" stroke="none" stroke-width="0.25"/>
+<path d="M60.1251 104.0427 L94.6072 131.8856" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M62.2702 104.0723 L97.2154 131.7395" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M64.4345 104.0887 L99.8236 131.5623" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M66.6171 104.0915 L102.4312 131.3545" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M68.8171 104.0808 L105.0375 131.1166" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M71.0335 104.0562 L107.6417 130.8493" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M73.2655 104.0176 L110.2431 130.5531" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M75.5121 103.9649 L112.8409 130.2285" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M77.7726 103.8977 L115.4344 129.8761" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M80.0459 103.816 L118.0228 129.4964" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M82.3311 103.7195 L120.6055 129.0901" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M84.6275 103.6081 L123.1816 128.6576" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M86.934 103.4816 L125.7505 128.1995" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M89.2498 103.3397 L128.3113 127.7164" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M91.574 103.1824 L130.8634 127.2088" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M93.9057 103.0094 L133.406 126.6773" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M96.2439 102.8205 L135.9384 126.1224" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M98.5878 102.6156 L138.4598 125.5447" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M100.9366 102.3945 L140.9695 124.9447" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M103.2892 102.1569 L143.4668 124.3231" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M105.6448 101.9028 L145.9508 123.6803" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M108.0024 101.6318 L148.421 123.0169" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M110.3613 101.3439 L150.8764 122.3334" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M112.7205 101.0389 L153.3165 121.6305" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M115.079 100.7165 L155.7404 120.9087" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M117.436 100.3765 L158.1474 120.1684" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M119.7907 100.0189 L160.5367 119.4104" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M122.142 99.6434 L162.9077 118.6351" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M124.4892 99.2497 L165.2596 117.8431" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M126.8312 98.8378 L167.5917 117.035" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M129.1672 98.4075 L169.9031 116.2112" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M131.4963 97.9585 L172.1932 115.3724" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M133.8177 97.4908 L174.4613 114.5191" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M136.1303 97.004 L176.7065 113.6519" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M138.4333 96.498 L178.9282 112.7714" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M140.7259 95.9726 L181.1255 111.878" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M143.007 95.4277 L183.2979 110.9723" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M145.2759 94.863 L185.4445 110.0549" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M147.5316 94.2784 L187.5645 109.1264" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M149.7731 93.6737 L189.6573 108.1873" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M151.9997 93.0487 L191.7222 107.2381" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M154.2104 92.4031 L193.7582 106.2794" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M156.4044 91.737 L195.7648 105.3118" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M158.5806 91.0499 L197.7412 104.3358" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M160.7382 90.3419 L199.6867 103.352" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M162.8764 89.6125 L201.6004 102.361" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M164.9942 88.8618 L203.4817 101.3632" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M167.0907 88.0895 L205.3299 100.3592" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M169.165 87.2954 L207.1441 99.3497" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M171.2163 86.4794 L208.9237 98.3351" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M173.2436 85.6412 L210.6678 97.316" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M175.246 84.7806 L212.3759 96.2929" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M177.2226 83.8975 L214.047 95.2665" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M179.1726 82.9918 L215.6806 94.2373" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M181.095 82.0631 L217.2758 93.2058" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M182.9889 81.1114 L218.8319 92.1725" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M184.8534 80.1363 L220.3481 91.1381" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M186.6877 79.1379 L221.8238 90.1031" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M188.4909 78.1158 L223.2582 89.0681" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+<path d="M190.2619 77.0699 L224.6505 88.0335" fill="none" fill-rule="evenodd" stroke="#a42e20" stroke-width="0.17"/>
+</g>
+<g id="layer-7" inkscape:groupmode="layer" inkscape:label="Fold / edge lights" aria-label="Fold / edge lights">
+<path d="M83 55 L123 64" fill="none" fill-rule="evenodd" stroke="#ff9874" stroke-width="0.28"/>
+<path d="M58 104 L92 132" fill="none" fill-rule="evenodd" stroke="#ff9874" stroke-width="0.22"/>
+</g>
+<g id="layer-8" inkscape:groupmode="layer" inkscape:label="Issue lockup" aria-label="Issue lockup">
+<text x="10" y="166" font-family="Liberation Mono,monospace" font-size="3" fill="#f2efe8" font-weight="normal" font-style="normal">ISSUE 01</text>
+<text x="9.6" y="184" font-family="Liberation Serif,Georgia,serif" font-size="11.4" fill="#f2efe8" font-weight="normal" font-style="italic">Between Intention</text>
+<text x="28" y="196" font-family="Liberation Serif,Georgia,serif" font-size="11.4" fill="#f2efe8" font-weight="normal" font-style="italic">and Execution</text>
+</g>
+<g id="layer-9" inkscape:groupmode="layer" inkscape:label="Rear colophon" aria-label="Rear colophon">
+<text x="170" y="22" font-family="Liberation Mono,monospace" font-size="2.9" fill="#181917" font-weight="normal" font-style="normal">PROOF   /   ISSUE 01</text>
+<text x="170" y="44" font-family="Liberation Serif,Georgia,serif" font-size="6.8" fill="#181917" font-weight="normal" font-style="italic">A journal on creative production.</text>
+<text x="170" y="155" font-family="Liberation Sans,Arial,sans-serif" font-size="4.25" fill="#181917" font-weight="normal" font-style="normal">Follow one printed idea through observation,</text>
+<text x="170" y="160.7375" font-family="Liberation Sans,Arial,sans-serif" font-size="4.25" fill="#181917" font-weight="normal" font-style="normal">composition, material, interruption, revision,</text>
+<text x="170" y="166.475" font-family="Liberation Sans,Arial,sans-serif" font-size="4.25" fill="#181917" font-weight="normal" font-style="normal">reproduction and release.</text>
+<path d="M170 182 L287 182" fill="none" fill-rule="evenodd" stroke="#181917" stroke-width="0.23"/>
+<text x="170" y="191" font-family="Liberation Sans,Arial,sans-serif" font-size="3.3" fill="#181917" font-weight="normal" font-style="normal">Jocelyn Martinez</text>
+<text x="247.5" y="191" font-family="Liberation Mono,monospace" font-size="3.15" fill="#181917" font-weight="normal" font-style="normal">A5  /  24 pages</text>
 </g>
 </svg>

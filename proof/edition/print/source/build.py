@@ -27,6 +27,8 @@ for base in FACES.values():
     pdfmetrics.registerFont(TTFont(base, FONTS / (base + '.ttf')))
 SWATCH = {'ink': ('#181917', (0, 0, 0, 1)), 'paper': ('#f2efe8', (0, 0, 0, 0)),
           'orange': ('#ff542d', (0, .77, .86, 0)), 'acid': ('#e3f05a', (.12, 0, .78, 0)),
+          'fold-shadow': ('#a42e20', (0, .74, .74, .15)),
+          'fold-light': ('#ff9874', (0, .47, .53, 0)),
           'grey': ('#696965', (0, 0, 0, .65)), 'rule': ('#b2b0a9', (0, 0, 0, .36))}
 SPOT = {'cut': ('#e70083', (0, 1, 0, 0), 'PROOF_Cut'),
         'score': ('#167599', (1, .14, 0, .25), 'PROOF_Score'),
@@ -173,6 +175,64 @@ def pdf(slug,faces,destination):
         writer.add_page(page)
     writer.add_metadata({'/Title':'PROOF / '+slug.replace('-',' '),'/Creator':'PROOF vector edition / ReportLab + pypdf'})
     writer.write(str(destination))
+def sleeve_artwork():
+    """One folded strip crosses the front, first spine and back in net coordinates."""
+    art = face('journal-slip-sleeve', 322, 214)
+    art.group('Black cover field')
+    art.block(-3, -3, 157, 220, 'ink')
+    art.word(9, 12, 26.8, 'paper')
+
+    # Faces meet at shared cross-sections. Each edge is a cubic Bezier.
+    def section(edge, t):
+        weights = ((1 - t)**3, 3*t*(1 - t)**2, 3*t*t*(1 - t), t**3)
+        return tuple(sum(w*p[axis] for w, p in zip(weights, edge)) for axis in (0, 1))
+
+    def ruled_face(name, left, right, base, stroke, count, weight):
+        art.group(name)
+        path = [('M', *left[0]), ('C', *left[1], *left[2], *left[3]),
+                ('L', *right[3]), ('C', *right[2], *right[1], *right[0]), ('Z',)]
+        art.path(path, base)
+        for index in range(1, count):
+            t = index / count
+            art.line(*section(left, t), *section(right, t), stroke, weight)
+
+    # Lower tail turns away, a tight fold returns into shadow, then a broad
+    # ruled plane releases onto the bone rear panel. No tooling is in the ink file.
+    heel_l, heel_r = (13, 139), (29, 149)
+    crest_l, crest_r = (83, 55), (123, 64)
+    valley_l, valley_r = (58, 104), (92, 132)
+    tip_l, tip_r = (192, 76), (226, 87)
+    ruled_face('Fold / outer leaf',
+               (heel_l, (34, 107), (64, 65), crest_l),
+               (heel_r, (57, 109), (89, 78), crest_r),
+               'orange', 'fold-shadow', 44, .19)
+    ruled_face('Fold / inner return',
+               (crest_l, (71, 61), (61, 84), valley_l),
+               (crest_r, (112, 84), (102, 108), valley_r),
+               'fold-shadow', 'ink', 34, .16)
+    ruled_face('Fold / spine crossing',
+               (valley_l, (101, 105), (157, 98), tip_l),
+               (valley_r, (145, 130), (199, 108), tip_r),
+               'orange', 'fold-shadow', 61, .17)
+    art.group('Fold / edge lights')
+    art.line(*crest_l, *crest_r, 'fold-light', .28)
+    art.line(*valley_l, *valley_r, 'fold-light', .22)
+
+    art.group('Issue lockup')
+    art.type(10, 166, 3, 'ISSUE 01', 'mono', 'paper')
+    art.type(9.6, 184, 11.4, 'Between Intention', 'serif', 'paper')
+    art.type(28, 196, 11.4, 'and Execution', 'serif', 'paper')
+
+    art.group('Rear colophon')
+    art.type(170, 22, 2.9, 'PROOF   /   ISSUE 01', 'mono')
+    art.type(170, 44, 6.8, 'A journal on creative production.', 'serif')
+    copy(art, 170, 155, 4.25, ['Follow one printed idea through observation,',
+         'composition, material, interruption, revision,', 'reproduction and release.'])
+    art.line(170, 182, 287, 182, 'ink', .23)
+    art.type(170, 191, 3.3, 'Jocelyn Martinez', 'sans')
+    art.type(247.5, 191, 3.15, 'A5  /  24 pages', 'mono')
+    return art
+
 def make():
     items={}
     f=face('business-card-recto',85,55);f.word(5,6,6);f.openring(70,32,19);f.type(5,35,4.3,'Jocelyn Martinez','bold');copy(f,5,41,3.25,['Independent design studio','Editorial and production'])
@@ -202,12 +262,7 @@ def make():
     for x,n,title,body in [(9,'01','Edit',['Publication structures, long-form','typography and image sequencing.','First proof: a live spread.']),(108,'02','Translate',['One campaign recut for print,','display, email and motion.','First proof: smallest placement.']),(207,'03','Release',['Named artwork, physical tests','and channel-specific exports.','First proof: a checked handoff.'])]:
         cap(g,x,22,'SERVICE / '+n);g.type(x,75,16,title,'bold');g.line(x,86,x+78,86);copy(g,x,110,3.75,body)
     items['services-brochure']=[f,g]
-    # A5 slip sleeve: 150 + 4 + 150 + 4 mm panels, with a 14 mm glue lap.
-    f=face('journal-slip-sleeve',322,214);f.block(150,-3,4,220,'orange');f.block(304,-3,4,220,'orange')
-    f.word(12,18,11);f.openring(75,107,48);copy(f,12,182,6,['Between Intention','and Execution'],1.04,face='serif')
-    f.word(166,19,7);copy(f,166,100,6,['Keep the working proof.','Read the final issue.'],face='serif')
-    copy(f,166,178,3.7,['PROOF / Issue 01','Open-ended sleeve for the A5 journal','Slide the issue from either edge.'])
-    items['journal-slip-sleeve']=[f]
+    items['journal-slip-sleeve'] = [sleeve_artwork()]
     f=face('belly-band',319,48);f.block(-3,-3,151,54,'acid');f.word(6,9,8)
     f.type(6,37,4.8,'Between Intention and Execution','serif');f.openring(122,24,16,'ink','orange')
     f.type(161,17,4.4,'Remove the band. Keep the proof.','bold');f.type(161,29,3.2,'PROOF / Issue 01     Self-cover journal','mono')

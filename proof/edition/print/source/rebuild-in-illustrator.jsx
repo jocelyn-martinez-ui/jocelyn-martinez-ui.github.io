@@ -15,6 +15,8 @@
     globalInk("ink","PROOF / Ink",0,0,0,100,false);
     globalInk("paper","PROOF / Paper knockout",0,0,0,0,false);
     globalInk("orange","PROOF / Vermilion",0,77,86,0,false);
+    globalInk("fold-shadow","PROOF / Fold shadow",0,74,74,15,false);
+    globalInk("fold-light","PROOF / Fold edge",0,47,53,0,false);
     globalInk("acid","PROOF / Acid",12,0,78,0,false);
     globalInk("grey","PROOF / Caption",0,0,0,65,false);
     globalInk("rule","PROOF / Rule",0,0,0,36,false);
