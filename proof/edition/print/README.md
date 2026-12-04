@@ -9,7 +9,7 @@ The register mark links a folded journal to a desk, a mailing and an exhibition.
 | `flats/` | Eleven full-size process-CMYK print PDFs. Cards, invitations and brochures contain two faces. |
 | `artwork/` | RGB SVG for each face, editable text, paths, named groups and separate tooling drawings. The bone fill previews the paper. |
 | `guides/*-tooling.pdf` | Seven separate tooling plates. Named spot channels carry cut/score/kiss-cut or optional blind-finish instructions. The business-card guide traces the contour of a proposed shallow blind deboss. |
-| `guides/vector-standards.pdf` | Three pages of constructed lettering, aperture geometry, minimum sizes and process formulas. |
+| `guides/vector-standards.pdf` | Three plates covering the PROOF wordmark, the Pleat line study and the process colour formulas. |
 | `guides/finishing-matrix.csv` | Stock, grain or construction notes and material tests for each item. |
 | `guides/preflight.csv` | Box geometry, embedded font count, raster image count and colour resources for each rendered PDF page. |
 | `source/symbol-library.svg` | Reusable trim, fold and registration symbols with referenced instances and a clipped enlargement. |

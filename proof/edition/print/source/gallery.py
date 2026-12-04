@@ -25,7 +25,7 @@ intro=f'''<!doctype html>
 </head>
 <body>
 <a class="skip" href="#main">Skip to print work</a>
-<header class="print-nav"><div class="shell"><a class="brand" href="../../" aria-label="PROOF case study">PROOF<span aria-hidden="true"></span></a><nav aria-label="Print room"><a href="#sleeve-art"><span class="nav-context">Sleeve&nbsp;</span>Artwork</a><a href="#flats"><span class="nav-context">Print&nbsp;</span>Files</a><a href="../../">Case study</a></nav></div></header>
+<header class="print-nav"><div class="shell"><a class="brand" href="../../" aria-label="PROOF case study">PROOF<span aria-hidden="true"></span></a><nav aria-label="Print room"><a href="#sleeve-art">Sleeve</a><a href="#pleat-study">Pleat</a><a href="#flats"><span class="nav-context">Print&nbsp;</span>Files</a><a href="../../">Case study</a></nav></div></header>
 <main id="main">
 <section class="cover" id="sleeve" aria-labelledby="cover-title">
   <picture class="cover-image">
@@ -66,7 +66,38 @@ intro=f'''<!doctype html>
     </div>
   </fieldset>
 </section>
-<section class="section" aria-labelledby="geometry"><p class="eyebrow">Studio identity / Vector construction</p><h2 id="geometry">Inside the <em>studio mark.</em></h2><p class="deck">The logotype and aperture share a circular starting point. The visual rules stay simple enough to reproduce in one ink on a letterhead or across a room on a sign.</p><div class="twocol"><figure><a class="artboard" href="artwork/wordmark-construction.svg"><img src="artwork/wordmark-construction.svg" loading="lazy" width="216" height="154" alt="Custom PROOF wordmark showing its circular O, cap-height grid and small-size study."></a><figcaption><h3 class="gallery-title">One cap height, two counters</h3><p>The paired O shapes establish the spacing. The P and R share their bowl while the diagonal leg gives the R its own silhouette.</p></figcaption></figure><figure><a class="artboard" href="artwork/aperture-construction.svg"><img src="artwork/aperture-construction.svg" loading="lazy" width="216" height="154" alt="Seven concentric arcs with a small offset orange segment beside the construction angles."></a><figcaption><h3 class="gallery-title">A measured offset</h3><p>Each of the seven breaks rotates a further 5.5 degrees. Only the short segment shifts, leaving a stable outline for larger formats.</p></figcaption></figure></div><div class="textlinks"><a href="guides/vector-standards.pdf">Vector standards PDF</a><a href="source/symbol-library.svg">Reusable shop symbols</a><a href="proof-print-room.zip" download>Illustrator reconstruction kit</a></div></section>
+<section class="section pleat" id="pleat-study" aria-labelledby="geometry">
+  <header class="pleat-heading"><p class="eyebrow">PROOF / Print studies</p>
+    <h2 id="geometry">A sheet in <em>compression.</em></h2>
+  </header>
+  <div class="pleat-layout">
+    <fieldset class="pleat-viewer">
+      <legend class="visually-hidden">Choose a view of Pleat</legend>
+      <input class="visually-hidden" type="radio" name="pleat-view" id="select-plate" aria-controls="pleat-plate" checked>
+      <input class="visually-hidden" type="radio" name="pleat-view" id="select-paper" aria-controls="pleat-paper">
+      <input class="visually-hidden" type="radio" name="pleat-view" id="select-lines" aria-controls="pleat-lines">
+      <div class="pleat-tabs"><label for="select-plate">Printed plate</label><label for="select-paper">Paper study</label><label for="select-lines">Line detail</label></div>
+      <div class="pleat-views">
+        <figure id="pleat-plate"><a href="artwork/aperture-construction.svg"><img src="artwork/aperture-construction.svg" width="216" height="154" alt="Pleat. An ivory paper fan opens across a vermilion field. Fine black lines describe the folded faces. Open the full plate."></a>
+          <figcaption>Landscape A5 · Vermilion and black on bone stock.</figcaption></figure>
+        <figure id="pleat-paper"><img src="media/pleat-paper-study.webp" width="1440" height="1029" loading="lazy" alt="Cream concertina folds cast deep shadows on a dark surface. Orange light catches the underside of each ridge.">
+          <figcaption>Light along the creases · <a href="../../image-credits.html#pleat">AI-assisted material study</a></figcaption></figure>
+        <figure id="pleat-lines"><svg viewBox="106 38 78 55.61" role="img" aria-label="Close detail of the plate, showing black hairlines crowding the edge of each ivory plane."><image href="artwork/aperture-construction.svg" x="-3" y="-3" width="216" height="154"/></svg>
+          <figcaption>Enlarged from the plate · The black lines draw closer together at each turn.</figcaption></figure>
+      </div>
+    </fieldset>
+    <aside class="pleat-notes" aria-label="About the print">
+      <h3>Pleat</h3>
+      <p>Eleven ridges open from a narrow heel. One side of each fold catches the light. On the other, fine lines run together until the paper reads as a solid black plane.</p>
+      <div class="pleat-files"><a href="artwork/aperture-construction.svg" download="PROOF-Pleat.svg">Editable artwork <span>SVG</span></a><a href="guides/vector-standards.pdf#page=2">Print standards, p. 2 <span>PDF</span></a></div>
+      <details class="pleat-wordmark"><summary>How the wordmark is drawn</summary>
+        <a class="artboard" href="artwork/wordmark-construction.svg"><img src="artwork/wordmark-construction.svg" loading="lazy" width="216" height="154" alt="PROOF wordmark at display and small sizes, with cap-height and counter guides."></a>
+        <p>The two Os share an outline. The same rounded bowl carries into the P and R.</p>
+        <a href="source/symbol-library.svg">Reusable shop symbols</a>
+      </details>
+    </aside>
+  </div>
+</section>
 <section class="section" id="flats"><p class="eyebrow">Print archive</p><h2>Artwork at <em>trim size.</em></h2><p class="deck">Open a row to compare the flat artwork with its stock, finishing assumptions and editable source. The dimensions below describe trim or the bounding rectangle of a shaped net.</p><div class="files">'''
 rows=[]
 for slug in ['foldout-poster','services-brochure','business-card','letterhead','postcard-reverse','exhibition-invitation','presentation-folder','journal-slip-sleeve','belly-band','sticker-label-sheet','exhibition-sign']:
