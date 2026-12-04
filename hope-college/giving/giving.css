@@ -1,15 +1,3 @@
-@font-face {
-  font-family: "Newsreader";
-  src: url("../../assets/fonts/ae15848cfb7f0488.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "DM Sans";
-  src: url("../../assets/fonts/713ca32c3c8b2ada.woff2") format("woff2");
-  font-weight: 100 900;
-  font-display: swap;
-}
 :root {
   --navy: #002244;
   --ink: #162d3e;
@@ -20,8 +8,8 @@
   --stone: #e8eae5;
   --rule: #aab3ac;
   --dark-rule: #718594;
-  --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --sans: "DM Sans", Arial, sans-serif;
+  --serif: Baskerville, "Baskerville Old Face", Georgia, serif;
+  --sans: Verlag, "Verlag A", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -36,9 +24,9 @@ body {
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, figure, dl, dd { margin: 0; }
 h1, h2, h3 {
-  font-family: var(--serif);
-  font-weight: 400;
-  line-height: .99;
+  font-family: var(--sans);
+  font-weight: 750;
+  line-height: 1.02;
   text-wrap: balance;
 }
 h1 { font-size: clamp(4rem, 7.7vw, 8.5rem); letter-spacing: -.065em; }
@@ -323,28 +311,22 @@ input[aria-invalid="true"] { outline: 2px solid #a6270d; outline-offset: 1px; }
   .button, .choice span { border: 1px solid ButtonText; }
 }
 
-/* The studio edition pairs a quiet left-hand title with the image of the inked block. */
-@font-face {
-  font-family: Newsreader;
-  src: url("../../assets/fonts/209250f6d2782849.woff2") format("woff2");
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-}
+/* Campus appeal and student field notes. */
 h1 em, h2 em { font-family: var(--serif); }
-.appeal { background: var(--sheet); border-bottom: 1px solid var(--rule); }
-.appeal-spread { display: grid; grid-template-columns: minmax(0,.86fr) minmax(0,1.14fr); width: min(100%,100rem); margin-inline: auto; align-items: center; }
-.appeal-type { padding: clamp(2rem,5.2vw,5.5rem); }
-.appeal-type h1 { max-width: 8ch; font-size: clamp(4.3rem,7.7vw,8.1rem); }
-.appeal-type h1 em { display: block; color: #a9411b; }
+.appeal { background: var(--navy); color: var(--sheet); border-bottom: 1px solid var(--rule); }
+.appeal-spread { display: grid; grid-template-columns: minmax(0,.86fr) minmax(0,1.14fr); width: min(100%,100rem); margin-inline: auto; align-items: stretch; }
+.appeal-type { padding: clamp(2.4rem,5.2vw,5.5rem); align-self: center; }
+.appeal-type h1 { max-width: 11ch; font-size: clamp(3.1rem,6.15vw,6.6rem); letter-spacing: -.065em; line-height: .97; }
+.appeal-type h1 em { display: block; color: var(--orange); font: inherit; }
 .appeal-lede { max-width: 34ch; font-size: clamp(1.1rem,1.65vw,1.57rem); line-height: 1.45; margin: 1.6rem 0 1.8rem; }
-.press-photo { position: relative; height: 100%; overflow: hidden; }
-.press-photo picture, .press-photo img { display: block; width: 100%; height: 100%; }
-.press-photo img { object-fit: cover; object-position: 57% 49%; }
-.press-photo figcaption, .day-picture figcaption, .approach figcaption, .thank-postcard figcaption {
+.appeal-photo { position: relative; min-width: 0; overflow: hidden; }
+.appeal-photo picture { position: absolute; inset: 0; }
+.appeal-photo picture, .appeal-photo img { display: block; width: 100%; height: 100%; }
+.appeal-photo img { object-fit: cover; object-position: 56% 54%; }
+.appeal-photo figcaption, .day-picture figcaption, .approach figcaption, .thank-postcard figcaption {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .7rem; font-size: .83rem;
 }
-.press-photo figcaption { position: absolute; inset: auto 0 0; padding: 2rem 1rem .75rem; color: white; background: linear-gradient(0deg,rgba(0,16,25,.93),transparent); }
+.appeal-photo figcaption { position: absolute; inset: auto 0 0; padding: 2rem 1rem .75rem; color: white; background: linear-gradient(0deg,rgba(0,16,25,.93),transparent); }
 .edition-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .55rem; padding: .85rem 0; font-size: .88rem; }
 .field-edition { padding-block: clamp(3rem,7vw,7rem) 2.5rem; border-bottom: 1px solid var(--rule); }
 .field-head, .field-pages { display: grid; grid-template-columns: minmax(0,1.03fr) minmax(0,1fr); gap: clamp(1.5rem,6vw,6rem); align-items: end; }
@@ -379,12 +361,12 @@ h1 em, h2 em { font-family: var(--serif); }
 @media (max-width: 47.99rem) {
   .appeal-spread, .field-head, .field-pages, .gathering-layout { grid-template-columns: 1fr; }
   .appeal-type { padding: 2.1rem 5vw 1.6rem; }
-  .appeal-type h1 { max-width: none; font-size: clamp(3.7rem,12.7vw,6rem); }
-  .appeal-type h1 em { display: inline; }
+  .appeal-type h1 { max-width: 12ch; font-size: clamp(3.1rem,10.4vw,5.3rem); }
+  .appeal-type h1 em { display: block; }
   .appeal-lede { margin: .9rem 0 1rem; }
-  .press-photo { height: auto; }
-  .press-photo picture { aspect-ratio: 1.6; height: auto; }
-  .press-photo img { object-position: 50% 40%; }
+  .appeal-photo { height: auto; }
+  .appeal-photo picture { position: static; aspect-ratio: 1.6; height: auto; }
+  .appeal-photo img { object-position: 50% 40%; }
   .field-head { padding-bottom: 1.4rem; gap: .85rem; }
   .approach img { aspect-ratio: 1.7; }
   .thank-postcard { max-width: 32rem; margin: 0; }
@@ -396,3 +378,24 @@ h1 em, h2 em { font-family: var(--serif); }
 .image-credits > div { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 1.2rem; border-top: 1px solid var(--rule); padding-block: 1.25rem; }
 .image-credits dt { font: 1.65rem/1.1 var(--serif); }
 @media (max-width:47.99rem) { .image-credits > div { grid-template-columns: 1fr; gap: .5rem; } }
+
+/* Campus masthead, editorial reading type and scholarship call to action. */
+.mast { border-bottom: 0; }
+.wordmark span, .footer-brand { font-family: var(--sans); font-weight: 750; letter-spacing: -.055em; }
+.appeal-type .button { color: var(--navy); background: var(--orange); border-color: var(--orange); }
+.appeal-type .button:hover { background: #ff9255; }
+.appeal :focus-visible { outline-color: #ffbd75; }
+.appeal .edition-line { border-top: 1px solid #627689; }
+.appeal-lede, .lede, .field-head > p, .field-story > p:not(.subject), .field-story details p,
+.gift-intro > p:not(.kicker):not(.source), .day-list p, .guide-intro, .gathering-lede,
+.letter > p:not(.kicker):not(.form-note):not(.gift-note) { font-family: var(--serif); }
+.field-head > p, .field-story > p:not(.subject), .field-story details p,
+.day-list p, .guide-intro, .letter > p:not(.kicker):not(.form-note):not(.gift-note) {
+  font-size: clamp(1.08rem,1.4vw,1.25rem); line-height: 1.52;
+}
+.field-story details .source { font: .9rem/1.5 var(--sans); }
+.approach figcaption { border-bottom: 1px solid var(--rule); }
+.day-hero { border-top: .3rem solid var(--orange); }
+.day-hero h1 { font-size: clamp(3.1rem,6.9vw,7.4rem); }
+.day-hero h1 em { color: #ffae7b; }
+.thank-postcard { border-top: .3rem solid var(--orange); background: white; }
