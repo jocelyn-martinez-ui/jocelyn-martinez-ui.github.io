@@ -44,22 +44,6 @@ def ellipse(x,y,rx,ry):
     return [('M',x+rx,y),('C',x+rx,y+v*ry,x+v*rx,y+ry,x,y+ry),
         ('C',x-v*rx,y+ry,x-rx,y+v*ry,x-rx,y),('C',x-rx,y-v*ry,x-v*rx,y-ry,x,y-ry),
         ('C',x+v*rx,y-ry,x+rx,y-v*ry,x+rx,y),('Z',)]
-def arc(cx,cy,r,ri,a,b):
-    def pt(d,rad):
-        t = math.radians(d)
-        return (cx + rad*math.cos(t),cy + rad*math.sin(t))
-    def curve(d,e,rad):
-        k=4/3*math.tan(math.radians(e-d)/4)
-        s,t=math.radians(d),math.radians(e)
-        p,q=pt(d,rad),pt(e,rad)
-        return ('C',p[0]-k*rad*math.sin(s),p[1]+k*rad*math.cos(s),
-                q[0]+k*rad*math.sin(t),q[1]-k*rad*math.cos(t),*q)
-    n=math.ceil((b-a)/70)
-    op=[('M',*pt(a,r))]
-    for i in range(n):op.append(curve(a+(b-a)*i/n,a+(b-a)*(i+1)/n,r))
-    op.append(('L',*pt(b,ri)))
-    for i in range(n):op.append(curve(b-(b-a)*i/n,b-(b-a)*(i+1)/n,ri))
-    return op+[('Z',)]
 LETTERS={
     'P':[('M',0,0),('L',5.1,0),('C',10.2,0,10.2,6.7,5.1,6.7),('L',3,6.7),('L',3,10),('L',0,10),('Z',),
          ('M',3,2.3),('L',4.9,2.3),('C',6.8,2.3,6.8,4.45,4.9,4.45),('L',3,4.45),('Z',)],
@@ -98,17 +82,6 @@ class Face:
                 self.path(transform(LETTERS['P'],x+dx*sc,y,sc),c)
                 self.path(transform(LETTERS['R'][len(LETTERS['P']):],x+dx*sc,y,sc),c)
             else:self.path(transform(LETTERS[char],x+dx*sc,y,sc),c)
-        self.group('Typography')
-    def openring(self,cx,cy,r,color='ink',accent='orange',mode='register'):
-        self.group('Register aperture')
-        # Seven nearly complete concentric die lines, with progressively rotating breaks.
-        for i in range(7):
-            ro=r*(1-i*.093);ri=ro-r*(.049 if i!=0 else .077)
-            a=-42+i*5.5
-            self.path(arc(cx,cy,ro,ri,a+30,a+359),color)
-            if mode=='register':
-                offset=r*.047
-                self.path(arc(cx+offset,cy-offset,ro,ri,a+2,a+26),accent)
         self.group('Typography')
     def clip(self,p):self.ops.append((self.layer,'clip',p))
     def unclip(self):self.ops.append((self.layer,'unclip'))
@@ -233,27 +206,69 @@ def sleeve_artwork():
     art.type(247.5, 191, 3.15, 'A5  /  24 pages', 'mono')
     return art
 
+# Each cubic starts at the near end of the common spine and runs to a free edge.
+# The second rail gives that leaf its depth and its slight twist.
+BIND_NEAR, BIND_FAR = (23, 90), (54, 72)
+SIGNATURE_LEAVES = (
+    (((12, 80), (-5, 64), (2, 49)), ((28, 56), (11, 44), (22, 30))),
+    (((6, 67), (0, 46), (10, 34)), ((25, 48), (22, 26), (34, 18))),
+    (((9, 66), (9, 35), (16, 24)), ((28, 53), (26, 17), (42, 7))),
+    (((15, 69), (16, 39), (23, 20)), ((42, 50), (45, 12), (57, 2))),
+    (((23, 76), (36, 52), (37, 27)), ((59, 52), (63, 24), (80, 13))),
+    (((33, 79), (53, 75), (69, 39)), ((67, 64), (90, 54), (99, 32))),
+    (((44, 98), (63, 92), (80, 83)), ((73, 78), (82, 66), (99, 58))),
+)
+
+def interpolate(p, q, t):
+    return tuple(a + (b - a) * t for a, b in zip(p, q))
+
+def leaf_curve(near, far, t):
+    return [interpolate(p, q, t) for p, q in zip((BIND_NEAR, *near), (BIND_FAR, *far))]
+
+def leaf_panel(near, far, start=0, stop=1):
+    a, b = leaf_curve(near, far, start), leaf_curve(near, far, stop)
+    return [('M', *a[0]), ('C', *a[1], *a[2], *a[3]), ('L', *b[3]),
+            ('C', *b[2], *b[1], *b[0]), ('Z',)]
+
+def draw_signature(art, cx, cy, half_size, ink='ink', accent='orange', ground='paper'):
+    scale = half_size / 50
+    # Fewer, wider lines survive reduction on labels, cards and letterhead.
+    divisions = 30 if half_size >= 60 else 16 if half_size >= 30 else 8 if half_size >= 14 else 3
+    for index, (near, far) in enumerate(SIGNATURE_LEAVES):
+        art.group(f'Signature / leaf {index + 1}')
+        reverse = index == 3
+        face_path = leaf_panel(near, far)
+        art.path(transform(face_path, cx - half_size, cy - half_size, scale), accent if reverse else ink)
+        for band in range(divisions):
+            t = (band + .5) / divisions
+            light = math.sin(math.pi * t)
+            opening = .09 + (.53 * light**2 if reverse else .74 * light**1.45)
+            half_width = opening / (2 * divisions)
+            gap = leaf_panel(near, far, t - half_width, t + half_width)
+            art.path(transform(gap, cx - half_size, cy - half_size, scale), ground)
+    art.group('Typography')
+
 def make():
     items={}
-    f=face('business-card-recto',85,55);f.word(5,6,6);f.openring(70,32,19);f.type(5,35,4.3,'Jocelyn Martinez','bold');copy(f,5,41,3.25,['Independent design studio','Editorial and production'])
-    g=face('business-card-verso',85,55,'ink');g.clip(rect(-3,-3,37,40));g.openring(13,6,24,'paper','acid');g.unclip();g.type(33,28,4.3,'Look closer.','serif','paper');g.type(5,48,2.85,'jocelyn-martinez-ui.github.io/proof/','mono','paper')
+    f=face('business-card-recto',85,55);f.word(5,6,6);draw_signature(f,70,32,19);f.type(5,35,4.3,'Jocelyn Martinez','bold');copy(f,5,41,3.25,['Independent design studio','Editorial and production'])
+    g=face('business-card-verso',85,55,'ink');g.clip(rect(-3,-3,37,40));draw_signature(g,13,6,24,'paper','acid','ink');g.unclip();g.type(33,28,4.3,'Look closer.','serif','paper');g.type(5,48,2.85,'jocelyn-martinez-ui.github.io/proof/','mono','paper')
     items['business-card']=[f,g]
-    f=face('letterhead',210,297);f.word(18,19,10);f.type(140,25,3.2,'Design and production','mono');f.line(18,39,192,39);f.type(18,276,3.45,'Jocelyn Martinez / PROOF');f.type(113,276,3.45,'jocelyn-martinez-ui.github.io/proof/');f.openring(186,258,7)
+    f=face('letterhead',210,297);f.word(18,19,10);f.type(140,25,3.2,'Design and production','mono');f.line(18,39,192,39);f.type(18,276,3.45,'Jocelyn Martinez / PROOF');f.type(113,276,3.45,'jocelyn-martinez-ui.github.io/proof/');draw_signature(f,186,258,7)
     items['letterhead']=[f]
     f=face('postcard-reverse',148,105);f.word(8,8,6);f.type(8,32,7,'From the press table.','serif');copy(f,8,44,3.4,['A working issue about the distance','between a sketch and its final form.']);f.line(77,8,77,96,'grey');f.path(rect(123,8,17,22),None,'rule');f.type(125,19,2.4,'POST','mono');f.type(125,23,2.4,'HERE','mono')
     for y in (59,69,79):f.line(85,y,140,y,'grey')
     copy(f,8,86,3.0,['PROOF / Issue 01','jocelyn-martinez-ui.github.io/proof/'])
     items['postcard-reverse']=[f]
-    f=face('invitation-front',148,105,'orange');f.word(8,8,6);f.openring(116,49,42,'ink','paper');copy(f,8,49,12.4,['Open','register.'],.9,face='bold');copy(f,8,82,3.8,['A viewing of proofs','from Issue 01.'])
+    f=face('invitation-front',148,105,'orange');f.word(8,8,6);draw_signature(f,116,49,42,'ink','paper','orange');copy(f,8,49,12.4,['Open','register.'],.9,face='bold');copy(f,8,82,3.8,['A viewing of proofs','from Issue 01.'])
     g=face('invitation-back',148,105);g.type(8,18,8,'A seat at the proof table.','serif');g.line(8,24,140,24)
     copy(g,8,42,4.4,['Compare the untrimmed sheet with the folded issue.','Trace one image from its first crop to its release file.']);copy(g,8,69,3.4,['Studio preview / Open by invitation','Browse the exhibition online at','jocelyn-martinez-ui.github.io/proof/'])
     items['exhibition-invitation']=[f,g]
-    f=face('foldout-poster',594,420);f.word(26,24,15);f.openring(390,211,169);f.type(25,142,35,'The open','bold');f.type(25,178,35,'register.','bold');f.line(25,205,174,205,'ink',.7)
+    f=face('foldout-poster',594,420);f.title='PROOF — The open register';f.word(26,24,15);draw_signature(f,390,211,179);f.type(25,142,35,'The open','bold');f.type(25,178,35,'register.','bold');f.line(25,205,174,205,'ink',.7)
     copy(f,26,232,9,['A publication in seven passes.','The editing is in the interval.'],face='serif')
     copy(f,26,378,5.5,['PROOF / Issue 01','Between Intention and Execution'],face='mono')
     items['foldout-poster']=[f]
     # Accordion-fold A4. Side A panel order from left to right is rear / inside flap / front.
-    f=face('services-brochure-outer',297,210);f.block(198,-3,102,216,'orange');f.word(207,15,9);f.openring(246,94,36,'ink','paper')
+    f=face('services-brochure-outer',297,210);f.block(198,-3,102,216,'orange');f.word(207,15,9);draw_signature(f,246,94,36,'ink','paper','orange')
     copy(f,207,162,10,['Studio','services.'],.99,face='bold');cap(f,207,193,'EDITORIAL / PRODUCTION')
     f.word(9,16,7);f.type(9,108,10,'Handoff.','serif');copy(f,9,124,3.6,['Each release includes a map of','the masters, a change record,','and the agreed exports.']);copy(f,9,177,3.4,['Review the studio work','jocelyn-martinez-ui.github.io/proof/'])
     cap(f,109,21,'WORKING METHOD');copy(f,109,61,8.5,['Before','the file.'],1.05,face='bold')
@@ -264,16 +279,16 @@ def make():
     items['services-brochure']=[f,g]
     items['journal-slip-sleeve'] = [sleeve_artwork()]
     f=face('belly-band',319,48);f.block(-3,-3,151,54,'acid');f.word(6,9,8)
-    f.type(6,37,4.8,'Between Intention and Execution','serif');f.openring(122,24,16,'ink','orange')
+    f.type(6,37,4.8,'Between Intention and Execution','serif');draw_signature(f,122,24,16,'ink','orange','acid')
     f.type(161,17,4.4,'Remove the band. Keep the proof.','bold');f.type(161,29,3.2,'PROOF / Issue 01     Self-cover journal','mono')
     items['belly-band']=[f]
     # Folder contour follows pocket extension and bevelled tuck/glue tab.
-    f=face('presentation-folder',460,374);f.word(244,28,12);f.openring(338,153,76)
+    f=face('presentation-folder',460,374);f.word(244,28,12);draw_signature(f,338,153,76)
     copy(f,245,267,10,['The working','archive.'],.99,face='serif');f.type(20,38,6,'PROOF / Studio files','bold');copy(f,20,268,4.4,['Selected editorial and production work.','Handle flat. Keep proof with source.']);items['presentation-folder']=[f]
     f=face('sticker-label-sheet',148,105)
     for x in [10,80]:
         f.word(x,16,6);f.type(x,31,3.6,'FILED / ISSUE 01','mono')
-        f.openring(x+21,72,15);f.type(x+38,76,3,'01','mono')
+        draw_signature(f,x+21,72,15);f.type(x+38,76,3,'01','mono')
     items['sticker-label-sheet']=[f]
     f=face('directional-sign',600,220,'ink');f.word(24,23,15,'paper');f.type(25,155,37,'Reading room','bold','paper')
     f.path(outline([(466,96),(518,96),(499,77),(512,64),(553,105),(512,146),(499,133),(518,114),(466,114)]),'acid')
@@ -309,7 +324,11 @@ def mechanism(items):
         f.path(rect(x,48,64,48),None,'kiss',.105)
     result[slug]=f
     f=face('business-card-blind-finish',85,55,guide=True)
-    f.group('Blind finish');f.path(arc(70,32,19,17.55,-12,317),None,'finish',.11)
+    # A shallow impression follows the near edge of the frontmost leaf.
+    near, far = SIGNATURE_LEAVES[-1]
+    contour = leaf_panel(near, far, 0, .12)
+    f.group('Blind finish / fore edge')
+    f.path(transform(contour, 70 - 19, 32 - 19, 19 / 50), None, 'finish', .11)
     result['business-card']=f
     return result
 def pleat_study():

@@ -1,6 +1,6 @@
 # PROOF / The print room
 
-The register mark links a folded journal to a desk, a mailing and an exhibition. A solid circle carries at a distance. Seven rotating breaks reward inspection up close. The white gap and displaced warm segment reveal how the mark is assembled. The exhibition invitation deliberately crops the ring at the sheet edge. The services brochure gives each offering an entire fold panel. The letterhead keeps the writing area clear.
+The open register is an A2 foldout for Issue 01. Seven leaves open from one spine. Each sheet carries a set of curved ink lines, with the turning leaf picked out in a second colour. The invitation crops the outer leaves against its vermilion edge. On the letterhead, wider openings keep the same silhouette legible at 14 mm. The card’s separate blind-finish plate follows the lower edge of the front leaf.
 
 ## Contents
 
@@ -27,6 +27,8 @@ To edit an individual screen flat, open an SVG in a vector application. Install 
 For the Illustrator reconstruction, extract the entire ZIP to a local directory. Keep the JSX and JavaScript data file together. In Illustrator choose **File > Scripts > Other Script** and open `source/rebuild-in-illustrator.jsx`. It builds 24 named trim-size artboards for artwork, construction and finishing, with editable paths, compound counters, text, a clipping group and global process/spot colour definitions. Set document bleed to 3 mm, inspect small text and ensure paper uses zero ink. Inspect tool plate overprint, compare the result with the supplied PDFs and save the native AI file. The supplied script is source code. Naming and scripting compatibility need to be checked against the installed Illustrator version. If the font lookup fails, install the indicated families before reopening the script.
 
 To rebuild the supplied PDF/SVG outputs, install Python 3 with reportlab, pypdf and PyMuPDF and all four named Liberation TTFs. Set `PROOF_FONT_DIR` if needed. From this folder run `python source/build.py`. For the portfolio HTML index run `python source/gallery.py`. The website links the earlier project's A6 postcard front and A5 advertisement through their existing repository paths, so those references resolve when this folder resides under `proof/edition/print/`.
+
+The poster gallery uses the SVG master. To refresh the lossless WebP fallback, export `artwork/foldout-poster.svg` at 1440 pixels wide with Inkscape, then encode the RGB image as `media/open-register-poster.webp` using lossless WebP.
 
 ## File checks and release decision
 
