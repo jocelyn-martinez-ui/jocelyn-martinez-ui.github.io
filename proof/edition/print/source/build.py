@@ -113,7 +113,7 @@ class Face:
     def clip(self,p):self.ops.append((self.layer,'clip',p))
     def unclip(self):self.ops.append((self.layer,'unclip'))
     def svg(self,dest):
-        out=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="{self.w+6}mm" height="{self.h+6}mm" viewBox="-3 -3 {self.w+6} {self.h+6}" role="img"><title>{escape(self.slug.replace("-"," "))}</title>']
+        out=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="{self.w+6}mm" height="{self.h+6}mm" viewBox="-3 -3 {self.w+6} {self.h+6}" role="img"><title>{escape(getattr(self, "title", self.slug.replace("-", " ")))}</title>']
         prev=None; idx=0; stack=0
         def commands(p):return ' '.join(row[0]+' '.join(num(v) for v in row[1:]) for row in p)
         for layer,kind,*v in self.ops:
@@ -312,6 +312,64 @@ def mechanism(items):
     f.group('Blind finish');f.path(arc(70,32,19,17.55,-12,317),None,'finish',.11)
     result['business-card']=f
     return result
+def pleat_study():
+    # Retain the original sheet URL for clients opening an earlier proof link.
+    art = face('aperture-construction', 210, 148, 'orange')
+    art.title = 'Pleat — a sheet in compression'
+    art.board_name = 'pleat-study'
+    art.word(8, 7, 4.6)
+    art.type(37, 10.8, 2.7, 'PRINT STUDIES   /   ISSUE 01', 'mono')
+    art.group('Display title')
+    art.type(7, 49.5, 35.5, 'Pleat', 'serif')
+
+    # Project the near and far edges of an opening concertina onto the plate.
+    # Consecutive faces share vertices so the crease and its shadow meet exactly.
+    count = 11
+    rails = []
+    for i in range(2 * count + 1):
+        t = i / (2 * count)
+        # The two rails follow different arcs: the fore edge opens broadly,
+        # while the inside edge remains gathered toward the lower-left heel.
+        angle = math.radians(-161 + 139*t)
+        near = (80 + 82*t, 103 - 26*t + 9*math.sin(math.pi*t))
+        far = (131 + 74*math.cos(angle) + 3*t,
+               105 + 63*math.sin(angle) - 29*t)
+        if i % 2:
+            near = (near[0] + 1.1, near[1] - 5.5)
+            far = (far[0] + 3.2, far[1] - 6.2)
+        rails.append((near, far))
+
+    def between(p, q, amount):
+        return (p[0] + amount*(q[0]-p[0]), p[1] + amount*(q[1]-p[1]))
+
+    for i in range(len(rails) - 2, -1, -1):
+        near, far = rails[i]
+        next_near, next_far = rails[i + 1]
+        lit = i % 2 == 0
+        art.group(f"Pleat {i//2 + 1:02d} / {'light' if lit else 'shadow'}")
+        art.path(outline([near, far, next_far, next_near]), 'paper' if lit else 'ink')
+        # Hairlines gather at the edge of each lit face. Parallel knockouts
+        # open the shadow face while retaining its black outer edge.
+        if lit:
+            for position in (.72, .80, .875, .936, .98):
+                art.line(*between(near, next_near, position),
+                         *between(far, next_far, position), 'ink', .17)
+        else:
+            for position in (.10, .20, .30, .40, .50, .60, .70, .80, .90):
+                art.line(*between(near, next_near, position),
+                         *between(far, next_far, position), 'paper', .22)
+    art.group('Crease profile')
+    art.block(-3, 122, 216, 29, 'paper')
+    art.type(8, 132.5, 3.1, 'CREASE PROFILE', 'mono')
+    for i in range(count):
+        x = 8 + 4.5*i
+        art.path([('M', x, 141), ('L', x + 2.25, 136.5), ('L', x + 4.5, 141)],
+                 None, 'ink', .24)
+    art.type(75, 138.9, 7.3, 'A sheet in compression.', 'serif')
+    art.type(168, 138.1, 2.8, '11 PEAKS / 22 FACES', 'mono')
+    return art
+
+
 def guides():
     f=face('wordmark-construction',210,148)
     cap(f,10,13,'IDENTITY / DRAWING');f.word(11,29,35)
@@ -319,14 +377,7 @@ def guides():
     f.type(11,87,9,'Built from the counter outward.','serif')
     copy(f,11,103,4,['The O supplies the ten-unit cap height. Its outside is a circle. A narrower','vertical counter opens the foot and crown. Both Os share the same outline.'])
     f.word(11,126,5.1);f.type(48,130,3.1,'25 mm minimum wordmark width / 0.5 cap-height clear space','mono')
-    g=face('aperture-construction',210,148)
-    cap(g,10,13,'IDENTITY / REGISTER DETAIL')
-    g.openring(55,72,38)
-    for x,y,xx,yy in [(14,72,96,72),(55,32,55,112)]:g.line(x,y,xx,yy,'grey',.12)
-    g.type(111,44,8,'One plate.','bold');g.type(111,53,8,'One shift.','bold')
-    copy(g,111,70,3.9,['Seven concentric arcs share a centre.','Each break rotates 5.5 degrees. The','second colour moves 4.7 percent of','the outer radius along each axis.'])
-    copy(g,111,105,3.7,['At a viewing distance, the circle leads.','Up close, the offset reveals the join.'])
-    g.type(11,134,3.2,'12 mm minimum diameter for the seven-ring register. Use a single O below 12 mm.','mono')
+    g = pleat_study()
     h=face('production-palette',210,148)
     cap(h,10,13,'IDENTITY / PRESS TRANSLATION')
     for i,(c,label,formula) in enumerate([('ink','Ink','0 / 0 / 0 / 100'),('orange','Vermilion','0 / 77 / 86 / 0'),('acid','Acid','12 / 0 / 78 / 0'),('paper','Bone stock','0 / 0 / 0 / 0')]):
@@ -385,7 +436,7 @@ def run():
     # Use physical coordinates from the source so SVG import cannot alter size or ink.
     boards=[]
     for art in [a for faces in items.values() for a in faces]+manual+list(tools.values()):
-        boards.append(dict(name=art.slug,w=art.w,h=art.h,ops=art.ops))
+        boards.append(dict(name=getattr(art, 'board_name', art.slug),w=art.w,h=art.h,ops=art.ops))
     with (ROOT/'source'/'artboard-data.js').open('w') as file:
         def rounded(v):
             if isinstance(v,(list,tuple)):return [rounded(a) for a in v]
