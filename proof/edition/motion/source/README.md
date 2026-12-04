@@ -1,43 +1,64 @@
 # A margin of error
-PROOF motion edition. This is the rebuild kit for six playable films and motion studies. The full 36-second film uses eight shots to follow a sheet from image selection through registration, spacing, trimming and release. All imagery is either original graphic artwork or a disclosed AI-generated still from this portfolio. The project depicts a fictional studio.
 
-## Quick rebuild
-Unzip the full handoff. Open a terminal in the resulting motion directory. Install Python 3.10 or later, Pillow, NumPy, FFmpeg with libx264/AAC, and the URW Base 35 fonts. Install the URW typefaces under a system font directory listed at the top of source/render.py, or point PROOF_FONTS at the directory containing NimbusSans-Regular.otf, NimbusSans-Bold.otf, P052-Italic.otf, and NimbusMonoPS-Regular.otf. Liberation Sans/Serif/Mono are supported layout approximations. Fonts are not redistributed.
+A 36-second studio film and five short edits for PROOF Issue 01, *Between Intention and Execution*. A single slit in a sheet of acetate expands into the stem of an R. The two-colour impression aligns, joins the wordmark and lands on the actual journal cover. The printed leaf turns at the gutter to reveal pages 10–11.
+
+## Opening the handoff
+
+Extract the ZIP and enter its motion directory. The eight clips and stereo WAV in `edit-media/` are ready to edit. `picture-edit.xml` places the picture cuts on V1 and routes both channels from the WAV. To generate absolute file URLs after moving the package, run the following with Python 3.
+
+    python source/make-edit.py --relink --output edit-media/local-edit.xml
+
+The Python files are the original editable production sources. The MP4 clips contain composed picture. Copy, outlines, tracking, masks, plate position, hinge projection, timing and sound can each be revised in the corresponding source. The archive also supplies WebVTT and SubRip captions for every scored edit.
+
+| File | What to edit |
+| --- | --- |
+| feature.py | Eight feature compositions, wordmark paths, the selection mask, the cover turn and the end hold |
+| shorts.py | Five independent layouts, the cover band, fold rails, creases and type spacing |
+| score.py | Frame-addressed contacts, paper friction, resonances and stereo levels |
+| render.py | Shot lengths, formats, still-frame selections, encoding and master output |
+| development/ | Six direction frames on one sheet and the 36-second stepped timing study |
+| edit-notes.md | Original-film audit, the creative decision and checks on the finished edit |
+
+## Rebuilding
+
+Use Python 3.10 or later, Pillow, NumPy, FFmpeg with libx264, AAC and libwebp, and FFprobe. For the release typography install URW Base 35 Nimbus Sans Regular, Nimbus Sans Bold and P052 Italic. Set `PROOF_FONTS` to the folder containing their OTFs. The script can use Liberation Sans and Liberation Serif Italic with different metrics. The typefaces are available separately.
 
     python -m pip install Pillow numpy
     python source/render.py
+    python source/render.py --master
     python source/render.py --shots
     python source/make-edit.py
+    python source/package_handoff.py
 
-The first command after installation writes six final MP4s, a poster for each and eight storyboard plates. Render one version with, for example, `python source/render.py launch-story`. The next two commands create eight independent picture clips, a 48 kHz stereo WAV and an FCP 7 XML sequence in edit-media. The XML writer resolves absolute file URLs for the current checkout. Run it again after moving the folder. If importing the supplied portable XML example first, use the editor's media relink operation.
+The first render writes the web players, six posters and eight storyboard stills. To render one piece, pass its slug, for example `python source/render.py fold-poster`. The master is independently drawn at 1920 × 1080. The editable clips render at 1280 × 720 at a higher bitrate than the web version. Poster and storyboard selections come from the decoded final web exports. The packaged sources look for `source/plates/` first. In the portfolio checkout they reuse the original edition assets directly.
 
-## Premiere Pro editorial handoff
-Import edit-media/picture-edit.xml after building the shots. The sequence uses a 1280 × 720 progressive, square-pixel, 24 fps timebase. Eight separate video clips occupy V1. The stereo soundtrack is split into source channels one and two, routed to the corresponding outputs. Each clip contains the composed type. Revise the Python source to change copy, or rebuild separate text/plate layers for a different art direction. Re-export or regenerate captions after retiming. User-facing captions are WebVTT. The archive also includes a SubRip companion for the feature. The XML and edit timing were inspected programmatically. An actual Premiere import and relink pass remains unverified.
+| Film | Dimensions | Frames at 24 fps | Sound |
+| --- | --- | ---: | --- |
+| A margin of error | 1280 × 720 web, 1920 × 1080 master | 864 | Stereo |
+| Launch story | 720 × 1280 | 360 | Stereo |
+| Read the issue | 720 × 720 | 144 | Stereo |
+| Folded mark | 600 × 600 | 96 | Silent loop |
+| Type intervals | 960 × 540 | 216 | Silent |
+| Keep the fold | 720 × 960 | 168 | Silent |
 
-## After Effects construction study
-Run source/rebuild-registration.jsx using File > Scripts > Run Script File in After Effects. The script creates editable type impressions, a shared plate parent, eased position keys and an aperture precomp with an animated mask and alpha track matte. A third composition sequences the two five- and four-and-a-half-second construction studies. The archive includes a JPEG of the image plate for Adobe import. These are reconstruction studies for the registration and framing shots. The site videos are rendered with the Python source. Adobe execution and native project-file round trips have not been verified. A missing font will change the composition; install the fonts above before running.
+All seven screen exports use progressive H.264, square pixels, 4:2:0, BT.709 and front-loaded MP4 metadata. The scored films use 48 kHz stereo AAC. The editable mix is 16-bit stereo PCM. For a different duration, retime the shot lengths, picture cues, score, captions and edit together.
 
-## Image and sound provenance
-- source/plates/acetate.jpg is the original generated photographic source also shown in the project's image-making chapter. It supplies the opening aperture.
-- source/plates/hero-studio.webp and detail-spread.webp are retained PROOF generated art-direction studies. Contact-strip panels crop from the same still. The crop is chosen by focal position in normalized image coordinates.
-- source/plates/issue-cover.webp reproduces the final typeset journal cover. Its aspect ratio is preserved on the illustrated sheet.
-- There is no camera footage. The audio code synthesizes the dry registration clicks, paper-like friction and low tones from oscillators, filtered noise and short envelopes. The deterministic random seed is 20261202. No external sound samples or voice are used.
+## Movement vocabulary
 
-## Picture and sound decisions
-The tabletop stays in view long enough to recognize the open spread before cropping. Three apertures in Observation use a desaturated grade on two unselected panels. The selected detail retains the original orange and acid yellow. The horizontal composition places type beside the image. The vertical opening places the picture below it. The six-second square opens on plate alignment so the purchase cue arrives by frame 48.
+| Behaviour | Movement and hold | Sound |
+| --- | --- | --- |
+| Aperture | The photograph holds its screen coordinates while two windows open. One closes by frame 150. Its surviving 126-unit strip grows laterally from the same point to reveal the R. The whole letter holds before the cut. | A short drag and tap mark the choice. A quieter flex accompanies the reveal. |
+| Registration | The black impression stays fixed. Vermilion separates along a shallow diagonal, comes closer in two measured steps and reaches exact contact at frame 386. The silhouette reverses from black on bone to bone on black and holds. | A firm double contact marks alignment. The red plate makes a quieter preliminary contact at frame 339. |
+| Turning edge | The spaced word settles onto the front cover. At frame 586 the outer corner leaves the table. Its 180-degree turn keeps the spine fixed. Near edge-on the page shows a narrow paper edge, then opens onto the flat printed spread at frame 663. | Friction lifts into a sweep and a short landing. The four-second publication portrait is silent. |
 
-Most movement eases through the polynomial 3t² − 2t³; typographic holds and changes of shot stay sharp. The registration animation reunites two impressions. The positive and negative face offsets in the identity loop follow a cosine sampled without duplicating its final frame. The After Effects study enables motion blur on moving plates while retaining a sharp key impression. No simulated press motion is evidence of a real print run.
+## Plates and sound
 
-## Output profiles
-All MP4s are H.264 4:2:0, progressive, tagged BT.709 with fast-start metadata. Delivery timing is 24 fps across the family. The feature and two paid/social edits include stereo AAC audio. The other three are intentionally silent. Render output is a compact screen-delivery format. Generate higher-bitrate intermediates and commission a color-managed finishing pass for other distribution.
+The 1536 × 1024 acetate still and 1536 × 1024 vermilion publication still life are AI-generated material and art-direction studies already used in the case study. The turn uses the actual 777 × 1102 digital cover and 1554 × 1102 digital spread. The vertical edit uses the individual designed page exports. The still-life portrait fits the entire composition at its original proportions. In the 1080p master it is enlarged by about 5.5% in height. The acetate is intentionally cropped into a macro image. Letter paths, masks, type and folded geometry are drawn at the requested output size.
 
-| Output | Frame | Frames | Time | Editorial use |
-| --- | --- | ---: | ---: | --- |
-| release-film | 1280 × 720 | 864 | 36 s | Feature film and production reel |
-| launch-story | 720 × 1280 | 360 | 15 s | Vertical publication launch |
-| read-the-issue | 720 × 720 | 144 | 6 s | Direct-response placement |
-| identity-loop | 600 × 600 | 96 | 4 s | Periodic folded mark |
-| type-intervals | 960 × 540 | 216 | 9 s | Kinetic type and chapter transitions |
-| fold-poster | 720 × 960 | 168 | 7 s | Portrait motion poster |
+All three scores are original deterministic synthesis from filtered noise and oscillators. There are no external sound samples, recordings or voiceover. Silence gives the cover and ending room to read.
 
-All players require intentional playback. The site supplies eight captioned still frames, a transcript, downloadable captions for all three sound edits, and static posters for the silent studies. Actual platform safe areas, broadcast loudness and cross-client playback require target-specific review.
+## Adobe reconstruction
+
+The supplied FCP 7 XML references eight named H.264 clips and the stereo score. For an Adobe motion study, run `source/rebuild-registration.jsx` from the extracted handoff in After Effects. It builds three editable examples for the image mask, two impressions and a bound leaf. The examples use JPEG transfers of the cover and spread and an acetate plate. The feature used the Python compositions above.
+
+The XML structure, timing, media references and reads from the archive were checked. Premiere import, After Effects script execution and native Adobe round trips remain unverified. No native AEP or Premiere project is supplied.
