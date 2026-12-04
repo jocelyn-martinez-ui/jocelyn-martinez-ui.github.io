@@ -7,6 +7,9 @@ SANS, SERIF = "Arial,Helvetica,sans-serif", "Georgia,'Times New Roman',serif"
 TABLE = 'role="presentation" cellpadding="0" cellspacing="0" border="0"'
 PUBLIC = "https://jocelyn-martinez-ui.github.io/hope-college/"
 PHOTOS = {
+    "van-vleck-letter": ("jpg",1200,564,"Van Vleck Hall and its shaded porch on the Hope College campus.","van-vleck"),
+    "graves-arch": ("jpg",960,490,"A detail of the stone facade and arched windows at Graves Hall.","campus"),
+    "campus-postcard-1909": ("jpg",300,196,"Illustrated front of a campus postcard postmarked September 1909.","archive"),
     "chapel-portrait": ("jpg",610,850,"Dimnent Memorial Chapel rises above the walk on Hope’s campus.","chapel"),
     "bench-portrait": ("jpg",812,1000,"An imagined printmaker rolls ink over a block in a sunlit studio.","studio"),
     "work-in-detail": ("jpg",1200,576,"Detail of the printmaker, brayer and worktable in the illustrative studio.","studio"),
@@ -19,8 +22,8 @@ PHOTOS = {
     "monthly": ("png",1200,304,"A shelf of books with the first volume picked out in orange.","vector"),
 }
 HERO = {"launch":"chapel-portrait","scholarships":"scholarships","alumni":"campus-panorama",
-        "giving-day":"giving-day","reminder":"press-detail","returning":"campus-door",
-        "thank-you":"work-in-detail","impact":"press-detail","monthly":"monthly","year-end":"year-end"}
+        "giving-day":"giving-day","reminder":"graves-arch","returning":"campus-door",
+        "thank-you":"van-vleck-letter","impact":"campus-panorama","monthly":"monthly","year-end":"year-end"}
 
 
 def small(text, color=INK):
@@ -40,10 +43,6 @@ def label_row(text, bg=PAPER, fg=INK, top=18, bottom=12):
 def title(msg, color, emphasis, size=52, centre=False, br=True):
     sep = '<br>' if br else ' '
     alignment = 'center' if centre else 'left'
-    if msg["slug"] in {"launch", "alumni"}:
-        return (f'<h1 class="headline" style="margin:0;color:{color};font:700 {size}px/{size-2}px {SANS};'
-                f'letter-spacing:-2.4px;text-align:{alignment}">{escape(msg["head"])}{sep}'
-                f'<span style="color:{emphasis}">{escape(msg["emphasis"])}</span></h1>')
     return (f'<h1 class="headline" style="margin:0;color:{color};font:normal {size}px/{size}px {SERIF};'
             f'letter-spacing:-1.8px;text-align:{alignment}">{escape(msg["head"])}{sep}'
             f'<em style="font-weight:normal;color:{emphasis}">{escape(msg["emphasis"])}</em></h1>')
@@ -74,8 +73,10 @@ def cover(msg, preview):
     if slug=="scholarships":
         return label_row(kicker)+heading(PAPER,NAVY,"#8b361c",size=58,br=False,before=4,after=21)+picture()
     if slug=="alumni":
-        return (label_row(kicker,ORANGE,NAVY,9,9)+picture()
-                +heading(PAPER,NAVY,NAVY,size=54,br=False,before=22,after=23))
+        return (label_row(kicker,PAPER,NAVY,23,0)
+                +heading(PAPER,NAVY,NAVY,size=62,br=False,before=7,after=22)
+                +picture()
+                +label_row("Graves Hall  /  Holland, Michigan",NAVY,CREAM,8,8))
     if slug=="giving-day":
         return label_row(kicker,ORANGE,NAVY,22,8)+heading(ORANGE,NAVY,NAVY,size=65,before=2,after=28)+picture()
     if slug=="reminder":
@@ -90,6 +91,14 @@ def cover(msg, preview):
 
 
 def endplate(msg,preview):
+    if msg["slug"]=="alumni":
+        target=' target="_top"' if preview else ''
+        return (f'<tr><td class="pad" bgcolor="{PAPER}" style="padding:24px 36px;border-top:1px solid #acb8c1">'
+                +small("From the postcard collection")
+                +f'<p style="margin:9px 0 15px;font:normal 21px/28px {SERIF};color:{NAVY}">By September 1909, someone had already put this view of Hope in the mail.</p>'
+                +image("campus-postcard-1909",preview,212)
+                +f'<p style="margin:10px 0 0;font:normal 13px/19px {SANS};color:{INK}">PCK Series · '
+                +f'<a href="https://digitalcommons.calvin.edu/hh_bult_postcards/93/"{target} style="color:{NAVY}">Conrad and Dee Bult Postcard Collection</a></p></td></tr>')
     if msg["slug"]!="year-end":
         return ""
     return f'<tr><td style="font-size:0;line-height:0">{image("year-end",preview,600)}</td></tr>'
@@ -106,6 +115,8 @@ def credits(msg, preview):
         link=f'<a href="{href}" style="{style}">Image notes</a>'
     else:
         name, page, treatment = ('Dimnent Memorial Chapel', 'Dimnent_Memorial_Chapel', 'Portrait crop') if kind=='chapel' else ('Graves Hall', 'Graves_Hall_at_Hope_College', 'Color edit and crop')
+        if kind == "van-vleck":
+            name, page, treatment = "Van Vleck Hall", "Van_Vleck_Hall_at_Hope_College", "Landscape crop"
         copy=f'{name} · MSwierenga, 2023. {treatment}.'
         link=(f'<a href="https://commons.wikimedia.org/wiki/File:{page}.jpg" style="{style}">Source</a>'
               f' · <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="{style}">CC BY-SA 4.0</a>')

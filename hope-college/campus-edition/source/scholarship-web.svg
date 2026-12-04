@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="628" viewBox="0 0 1200 628">
+<title>Scholarship Web · Room to Learn</title>
+<desc>Independent Hope College campaign study. Photographs by MSwierenga, 2023, CC BY-SA 4.0. See README.md.</desc>
+<rect x="0" y="0" width="1200" height="628" fill="#002244"/>
+<defs><clipPath id="clip-graves"><rect x="556" y="0" width="644" height="628"/></clipPath></defs><image xlink:href="links/graves.jpg" x="445.499" y="0.000" width="856.503" height="628.000" clip-path="url(#clip-graves)"/>
+<text x="44" y="67" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="30" letter-spacing="1" fill="#FFFFFF">HOPE COLLEGE</text>
+<rect x="45" y="94" width="453" height="2" fill="#FFFFFF"/>
+<text x="39" y="258" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="107" letter-spacing="-4" fill="#FFFFFF">Room to</text>
+<text x="30" y="389" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="italic" font-size="148" letter-spacing="-7" fill="#FFFFFF">Learn.</text>
+<rect x="46" y="454" width="64" height="6" fill="#F46A1F"/>
+<text x="45" y="517" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="36" letter-spacing="0" fill="#FFFFFF">A scholarship appeal</text>
+<text x="46" y="580" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="19" letter-spacing="1.2" fill="#FFFFFF">HOLLAND, MICHIGAN</text>
+</svg>

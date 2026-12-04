@@ -1,16 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="9.25in" height="12.25in" viewBox="-12 -12 888 1176">
 <title>Scholarship Poster · Room to Learn</title>
 <desc>Independent Hope College campaign study. Photographs by MSwierenga, 2023, CC BY-SA 4.0. See README.md.</desc>
-<rect x="-12" y="-12" width="888" height="1176" fill="#F46A1F"/>
-<text x="42" y="58" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="28" letter-spacing="0.5" fill="#002244">HOPE COLLEGE</text>
-<text x="472" y="54" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="16" letter-spacing="0.7" fill="#002244">ROOM TO LEARN  /  ANNUAL GIVING</text>
-<rect x="42" y="77" width="780" height="2" fill="#002244"/>
-<text x="35" y="228" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="139" letter-spacing="-7" fill="#002244">MAKE ROOM</text>
-<text x="39" y="335" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="102" letter-spacing="-4.6" fill="#002244">FOR THE</text>
-<text x="36" y="465" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="131" letter-spacing="-6.6" fill="#002244">NEXT CLASS.</text>
-<defs><clipPath id="clip-graves"><rect x="-12" y="512" width="888" height="455"/></clipPath></defs><image xlink:href="links/graves.jpg" x="-12.000" y="419.836" width="888.000" height="651.094" clip-path="url(#clip-graves)"/>
-<rect x="-12" y="967" width="888" height="197" fill="#002244"/>
-<text x="43" y="1034" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="38" letter-spacing="0" fill="#FFFFFF">A familiar walk. A new beginning.</text>
-<text x="45" y="1078" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="27" letter-spacing="0" fill="#FFFFFF">Help another student find a place at Hope.</text>
-<text x="45" y="1126" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="15" letter-spacing="1" fill="#F46A1F">STUDENT SCHOLARSHIPS  /  THE HOPE FUND</text>
+<rect x="-12" y="-12" width="888" height="1176" fill="#FFFEFA"/>
+<text x="48" y="56" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="23" letter-spacing="0.9" fill="#002244">HOPE COLLEGE</text>
+<text x="534" y="54" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="15" letter-spacing="0.6" fill="#002244">SCHOLARSHIPS   /   THE HOPE FUND</text>
+<rect x="48" y="78" width="768" height="2" fill="#002244"/>
+<text x="45" y="207" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="139" letter-spacing="-5" fill="#002244">The next</text>
+<text x="39" y="346" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="italic" font-size="157" letter-spacing="-6" fill="#002244">first day.</text>
+<rect x="608" y="145" width="206" height="5" fill="#F46A1F"/>
+<defs><clipPath id="clip-campus-postcard-1909"><rect x="609" y="171" width="94" height="61"/></clipPath></defs><image xlink:href="links/campus-postcard-1909.jpg" x="609.000" y="170.793" width="94.000" height="61.413" clip-path="url(#clip-campus-postcard-1909)"/>
+<text x="608" y="266" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="19" letter-spacing="0" fill="#002244">From Holland, Mich.</text>
+<text x="609" y="292" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="13" letter-spacing="0.6" fill="#002244">POSTMARKED 1909</text>
+<defs><clipPath id="clip-graves"><rect x="-12" y="387" width="888" height="491"/></clipPath></defs><image xlink:href="links/graves.jpg" x="-12.000" y="311.756" width="888.000" height="651.094" clip-path="url(#clip-graves)"/>
+<rect x="-12" y="878" width="888" height="286" fill="#002244"/>
+<rect x="48" y="921" width="53" height="5" fill="#F46A1F"/>
+<text x="47" y="992" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="52" letter-spacing="-1" fill="#FFFFFF">Make room for the next class.</text>
+<text x="49" y="1044" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="26" letter-spacing="0" fill="#FFFFFF">A gift to scholarships can help another student</text>
+<text x="49" y="1082" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="26" letter-spacing="0" fill="#FFFFFF">take that first walk through campus.</text>
+<text x="49" y="1125" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="15" letter-spacing="1" fill="#F46A1F">ROOM TO LEARN</text>
+<text x="553" y="1125" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="15" letter-spacing="0.4" fill="#FFFFFF">GRAVES HALL   /   HOLLAND, MI</text>
 </svg>

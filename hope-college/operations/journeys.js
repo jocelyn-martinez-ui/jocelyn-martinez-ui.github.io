@@ -78,7 +78,7 @@
     render();
   });
   form.addEventListener("submit", event => event.preventDefault());
-  byId("reset").addEventListener("click", reset);
+  byId("reset-scenario").addEventListener("click", reset);
   byId("gift-example").addEventListener("click", () => {
     reset(); change.value = "gift"; render(); flow.focus();
   });

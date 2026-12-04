@@ -399,3 +399,5 @@ h1 em, h2 em { font-family: var(--serif); }
 .day-hero h1 { font-size: clamp(3.1rem,6.9vw,7.4rem); }
 .day-hero h1 em { color: #ffae7b; }
 .thank-postcard { border-top: .3rem solid var(--orange); background: white; }
+
+.page-home .appeal-type h1{font-family:var(--serif);font-weight:400;letter-spacing:-.055em;line-height:.99}.page-home .appeal-type h1 em{font:italic 1em/.99 var(--serif)}.page-home .appeal-type .kicker{letter-spacing:.08em}.page-home .appeal-lede{max-width:34ch;line-height:1.45}

@@ -105,8 +105,9 @@ def footer(preview):
 
 
 def masthead():
-    return row(f'<table {TABLE} width="100%"><tr><td style="font:700 22px/25px {SANS};color:{NAVY};letter-spacing:-1px">Room to Learn<span style="color:#c45114">.</span></td><td align="right" style="font:700 12px/16px {SANS};letter-spacing:.4px;color:{NAVY}">HOPE COLLEGE<br><span style="font-weight:400">Portfolio edition</span></td></tr></table>',
-               "#FAF8F1", "15px 30px")
+    return row(f'<table {TABLE} width="100%"><tr><td style="border-bottom:1px solid {NAVY};padding:0 0 12px;font:normal 26px/30px {SERIF};letter-spacing:-.8px;color:{NAVY}">Room to <em>Learn.</em></td>'
+               +f'<td align="right" style="border-bottom:1px solid {NAVY};padding:0 0 12px;font:700 11px/16px {SANS};letter-spacing:1px;color:{NAVY}">HOPE COLLEGE<br><span style="font-weight:400;letter-spacing:0">Portfolio edition</span></td></tr></table>',
+               "#fffefa", "17px 30px 0")
 
 
 def render(message, preview):
@@ -180,6 +181,8 @@ def plaintext(message):
         lines.append(message["closing"])
     if message["slug"] != "alumni":
         lines.append(action)
+    if message["slug"] == "alumni":
+        lines.append("From the postcard collection\nAn illustrated view of Hope, postmarked September 1909. PCK Series, Conrad and Dee Bult Postcard Collection.\nhttps://digitalcommons.calvin.edu/hh_bult_postcards/93/")
     lines.extend(["Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.", ADDRESS, "Email preferences\n" + PREFS, "Unsubscribe\n" + UNSUB])
     return "\n\n".join(lines) + "\n"
 
