@@ -11,9 +11,9 @@ PHOTOS = {
     "graves-arch": ("jpg",960,490,"A detail of the stone facade and arched windows at Graves Hall.","campus"),
     "campus-postcard-1909": ("jpg",300,196,"Illustrated front of a campus postcard postmarked September 1909.","archive"),
     "chapel-portrait": ("jpg",610,850,"Dimnent Memorial Chapel rises above the walk on Hope’s campus.","chapel"),
-    "bench-portrait": ("jpg",812,1000,"An imagined printmaker rolls ink over a block in a sunlit studio.","studio"),
-    "work-in-detail": ("jpg",1200,576,"Detail of the printmaker, brayer and worktable in the illustrative studio.","studio"),
-    "press-detail": ("jpg",1200,420,"Ink, paper and a brayer in the illustrative print studio.","studio"),
+    "bench-portrait": ("jpg",812,1000,"A fern silhouette from an 1840s cyanotype by Anna Atkins.","studio"),
+    "work-in-detail": ("jpg",1200,576,"Pale fern leaflets in a detail from Anna Atkins’s cyanotype.","studio"),
+    "press-detail": ("jpg",1200,420,"A horizontal detail of fern fronds from Anna Atkins’s cyanotype.","studio"),
     "campus-panorama": ("jpg",1200,510,"Graves Hall at Hope College, seen through trees along the front walk.","campus"),
     "campus-door": ("jpg",520,760,"The entrance and tower of Graves Hall at Hope College.","campus"),
     "scholarships": ("png",1200,304,"An illustrated framed print and museum label beside a notebook.","vector"),
@@ -21,7 +21,7 @@ PHOTOS = {
     "year-end": ("png",1200,304,"A letter, envelope and orange postage mark.","vector"),
     "monthly": ("png",1200,304,"A shelf of books with the first volume picked out in orange.","vector"),
 }
-HERO = {"launch":"chapel-portrait","scholarships":"scholarships","alumni":"campus-panorama",
+HERO = {"launch":"chapel-portrait","scholarships":"work-in-detail","alumni":"campus-panorama",
         "giving-day":"giving-day","reminder":"graves-arch","returning":"campus-door",
         "thank-you":"van-vleck-letter","impact":"campus-panorama","monthly":"monthly","year-end":"year-end"}
 
@@ -71,7 +71,8 @@ def cover(msg, preview):
                  f'style="width:{width/6:.2f}%;padding:0;line-height:0;background:{bg}">{image(key,preview,width)}</td>')
         return f'<tr><td bgcolor="{bg}"><table width="100%" {TABLE}><tr>{text+plate}</tr></table></td></tr>'
     if slug=="scholarships":
-        return label_row(kicker)+heading(PAPER,NAVY,"#8b361c",size=58,br=False,before=4,after=21)+picture()
+        return (label_row(kicker)+heading(PAPER,NAVY,"#8b361c",size=58,br=False,before=4,after=21)+picture()
+                +label_row("Portfolio art selection  /  Anna Atkins  /  National Gallery of Art",NAVY,CREAM,8,8))
     if slug=="alumni":
         return (label_row(kicker,PAPER,NAVY,23,0)
                 +heading(PAPER,NAVY,NAVY,size=62,br=False,before=7,after=22)
@@ -111,8 +112,8 @@ def credits(msg, preview):
     style = f'font:normal 12px/18px {SANS};color:{INK};text-decoration:underline'
     href = (("../../photo/#credits" if preview else PUBLIC+"photo/#credits"))
     if kind=="studio":
-        copy='Illustrative studio scene · AI-generated for the campaign.'
-        link=f'<a href="{href}" style="{style}">Image notes</a>'
+        copy='Anna Atkins, Ferns. Specimen of Cyanotype, 1840s. National Gallery of Art, 2007.15.1. Detail.'
+        link=f'<a href="https://www.nga.gov/artworks/136477-ferns-specimen-cyanotype" style="{style}">Museum record and image</a>'
     else:
         name, page, treatment = ('Dimnent Memorial Chapel', 'Dimnent_Memorial_Chapel', 'Portrait crop') if kind=='chapel' else ('Graves Hall', 'Graves_Hall_at_Hope_College', 'Color edit and crop')
         if kind == "van-vleck":

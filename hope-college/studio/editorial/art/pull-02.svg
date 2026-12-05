@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc"><title id="title">Ink meets paper</title><desc id="desc">A blue-toned close view of the roller and carved leaf. The title reads “Ink meets paper.”</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="0" y="0" width="1080" height="792"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc"><title id="title">Held to the light</title><desc id="desc">The full cyanotype by Anna Atkins on a navy mount, including the handwritten labels at its foot. Anna Atkins, Ferns. Specimen of Cyanotype, 1840s. National Gallery of Art, R. K. Mellon Family Foundation, 2007.15.1. Public domain. https://www.nga.gov/artworks/136477-ferns-specimen-cyanotype</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="256" y="155" width="568" height="727"/></clipPath></defs>
 <rect x="0" y="0" width="1080" height="1350" fill="#002244"/>
-<g clip-path="url(#clip-0)"><image x="-487.028" y="-665.280" width="2185.166" height="1457.280" preserveAspectRatio="none" xlink:href="../images/studio-ink.jpg"/></g>
-<rect x="56" y="58" width="186" height="56" fill="#F7F3E8"/>
-<text x="75" y="96" font-family="DM Sans" font-style="normal" font-weight="500" font-size="18" fill="#002244" text-anchor="start">STUDIO DETAIL</text>
-<text x="56" y="940" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="121" fill="#F7F3E8" text-anchor="start">Ink meets</text>
-<text x="56" y="1073" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="142" fill="#F7F3E8" text-anchor="start">paper.</text>
-<rect x="58" y="1124" width="962" height="3" fill="#F46A1F"/>
-<text x="60" y="1193" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="35" fill="#F7F3E8" text-anchor="start">A light pass leaves the grooves untouched.</text>
-<text x="60" y="1245" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="35" fill="#F7F3E8" text-anchor="start">A heavier hand changes the image.</text>
-<text x="60" y="1310" font-family="DM Sans" font-style="normal" font-weight="500" font-size="20" fill="#F7F3E8" text-anchor="start">SCHOLARSHIP FIELD NOTES</text>
-<text x="1018" y="1310" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="21" fill="#F7F3E8" text-anchor="end">02 / 04</text>
+<text x="60" y="74" font-family="DM Sans" font-style="normal" font-weight="500" font-size="24" fill="#F7F3E8" text-anchor="start">THE COLLECTION PLATE</text>
+<text x="1018" y="74" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="21" fill="#F7F3E8" text-anchor="end">02 / 04</text>
+<rect x="60" y="99" width="958" height="2" fill="#F7F3E8"/>
+<rect x="248" y="147" width="584" height="743" fill="#F7F3E8"/>
+<g clip-path="url(#clip-0)"><image x="256.000" y="152.692" width="568.000" height="731.616" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="58" y="997" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="101" fill="#F7F3E8" text-anchor="start">Held to the</text>
+<text x="56" y="1120" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="126" fill="#F7F3E8" text-anchor="start">light.</text>
+<rect x="60" y="1170" width="958" height="3" fill="#F46A1F"/>
+<text x="60" y="1230" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="32" fill="#F7F3E8" text-anchor="start">Anna Atkins, Ferns. Specimen of Cyanotype, 1840s.</text>
+<text x="60" y="1300" font-family="DM Sans" font-style="normal" font-weight="500" font-size="20" fill="#F7F3E8" text-anchor="start">NATIONAL GALLERY OF ART   /   2007.15.1</text>
 </svg>

@@ -64,7 +64,7 @@ def main():
         desk=paper_surface((1800,1200))
         envelope=proof_crop(doc[0]); letter=proof_crop(doc[2]); reply=proof_crop(doc[3]); card=proof_crop(doc[5])
         # The mailer, response slip, and appreciation card can be seen first at left;
-        # the taller type and student portrait on the unfolded letter remain unobstructed.
+        # the taller type and botanical plate on the unfolded letter remain unobstructed.
         mounted(desk,envelope,890,(501,284),6)
         mounted(desk,reply,742,(472,676),4)
         mounted(desk,card,462,(670,946),-7)

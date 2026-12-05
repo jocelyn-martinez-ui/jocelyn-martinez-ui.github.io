@@ -1,19 +1,19 @@
 [
   {
     "slug": "pull-01",
-    "title": "The second pull",
+    "title": "A closer look",
     "channel": "Instagram carousel · cover",
     "width": 1080,
     "height": 1350,
-    "alt": "A printmaker draws a brayer across a carved block. A paper panel reads “The second pull. One more chance to learn from the first.”"
+    "alt": "Pale fern silhouettes on blue paper above the title A closer look. Detail from Anna Atkins’s cyanotype."
   },
   {
     "slug": "pull-02",
-    "title": "Ink meets paper",
-    "channel": "Instagram carousel · detail",
+    "title": "Held to the light",
+    "channel": "Instagram carousel · collection plate",
     "width": 1080,
     "height": 1350,
-    "alt": "A blue-toned close view of the roller and carved leaf. The title reads “Ink meets paper.”"
+    "alt": "The full cyanotype by Anna Atkins on a navy mount, including the handwritten labels at its foot."
   },
   {
     "slug": "pull-03",
@@ -21,23 +21,23 @@
     "channel": "Instagram carousel · observation",
     "width": 1080,
     "height": 1350,
-    "alt": "Look again. Three tightly cropped details show the rack, the block and the hand. A line of copy describes the next impression."
+    "alt": "Three details from the cyanotype isolate a branching stem, a cluster of leaflets and the handwritten label."
   },
   {
     "slug": "pull-04",
-    "title": "Make room for practice",
+    "title": "Make room for curiosity",
     "channel": "Instagram carousel · appeal",
     "width": 1080,
     "height": 1350,
-    "alt": "Navy scholarship appeal with a strip of the workbench and the words “Make room for practice.”"
+    "alt": "Navy scholarship appeal above the entrance to Graves Hall in Holland. The title reads “Make room for curiosity.”"
   },
   {
     "slug": "feed",
-    "title": "At the workbench",
+    "title": "A second look",
     "channel": "Instagram feed",
     "width": 1080,
     "height": 1080,
-    "alt": "A square printmaking poster pairs a brayer detail with “Room for a second try.”"
+    "alt": "A square botanical detail pairs pale fern leaflets with the invitation “Room for a second look.”"
   },
   {
     "slug": "countdown-3",
@@ -45,7 +45,7 @@
     "channel": "Instagram Stories",
     "width": 1080,
     "height": 1920,
-    "alt": "Three days until Giving Day. A vertical printmaker portrait sits between two navy panels."
+    "alt": "Three days until Giving Day. A photograph of Hope College sits between two navy panels."
   },
   {
     "slug": "countdown-1",
@@ -53,7 +53,7 @@
     "channel": "Instagram Stories",
     "width": 1080,
     "height": 1920,
-    "alt": "One day until Giving Day. A vertical printmaker portrait sits between two navy panels."
+    "alt": "One day until Giving Day. A photograph of Hope College sits between two navy panels."
   },
   {
     "slug": "story-thanks",
@@ -61,7 +61,7 @@
     "channel": "Instagram Stories · stewardship",
     "width": 1080,
     "height": 1920,
-    "alt": "A dark photographic detail frames the words “For the next impression, thank you.”"
+    "alt": "A delicate fern silhouette introduces the donor thank-you."
   },
   {
     "slug": "alumni",
@@ -73,19 +73,19 @@
   },
   {
     "slug": "field-notes",
-    "title": "Field Notes from the studio",
+    "title": "Field Notes from campus",
     "channel": "Facebook · event registration",
     "width": 1200,
     "height": 628,
-    "alt": "A cropped impression at left meets a paper letterpress-style invitation to Field Notes, a proposed community event."
+    "alt": "A fern specimen at left introduces Field Notes, a proposed campus gathering."
   },
   {
     "slug": "web-hero",
-    "title": "Room for a second try",
+    "title": "Room for a closer look",
     "channel": "Website hero",
     "width": 1600,
     "height": 690,
-    "alt": "An ink-blue title panel joins an uninterrupted studio photograph at the face and brayer."
+    "alt": "An ink-blue scholarship panel faces a tall crop of fern silhouettes."
   },
   {
     "slug": "sign",
@@ -93,23 +93,23 @@
     "channel": "Digital signage",
     "width": 1920,
     "height": 1080,
-    "alt": "A Giving Day sign pairs oversized blue lettering on cream with a close crop of the printmaker."
+    "alt": "A Giving Day sign pairs oversized blue lettering on cream with Dimnent Memorial Chapel."
   },
   {
     "slug": "display-300x250",
-    "title": "Make room for a second try",
+    "title": "Make room for a closer look",
     "channel": "Display ad",
     "width": 300,
     "height": 250,
-    "alt": "A brayer detail sits above a short scholarship headline, with a single “Explore giving” action."
+    "alt": "A cyanotype detail sits above a scholarship headline and an Explore giving action."
   },
   {
     "slug": "leaderboard-728x90",
-    "title": "Make room for practice",
+    "title": "Make room for curiosity",
     "channel": "Leaderboard",
     "width": 728,
     "height": 90,
-    "alt": "Worktable detail, “Room for practice.” and an “Explore giving” call to action form a horizontal ad."
+    "alt": "Fern detail, “Room for curiosity.” and an “Explore giving” call to action form a horizontal ad."
   },
   {
     "slug": "mobile-320x50",
