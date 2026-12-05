@@ -239,7 +239,7 @@ main:focus {
   height:100%;
   object-fit:cover;
   object-position:50% 50%;
-  z-index:-1;
+  z-index:0;
 }
 
 .hero-copy {
@@ -582,7 +582,7 @@ footer {
   padding-top:clamp(2px,2vw,44px);
 }
 
-.product-info h1,.ritual-text h1 {
+.product-heading h1,.ritual-text h1 {
   font-size:clamp(54px,5.6vw,110px);
   margin:24px 0 23px;
   line-height:.98;
@@ -929,11 +929,9 @@ body:has(dialog[open]) {
 @keyframes slide-in {
   from {
     transform:translateX(40px);
-    opacity:.7;
   }
   to {
     transform:translateX(0);
-    opacity:1;
   }
 }
 
@@ -1124,7 +1122,7 @@ body:has(dialog[open]) {
   .product-layout {
     gap:4vw;
   }
-  .product-info h1 {
+  .product-heading h1 {
     font-size:clamp(46px,6vw,70px);
   }
   .ritual-layout {
@@ -1377,7 +1375,7 @@ body:has(dialog[open]) {
     font-size:.75rem;
     line-height:1.2;
   }
-  .product-info h1 {
+  .product-heading h1 {
     font-size:clamp(49px,12vw,78px);
     margin:16px 0 20px;
   }
@@ -1475,7 +1473,7 @@ body:has(dialog[open]) {
     scroll-behavior:auto;
   }
   *,*:before,*:after {
-    animation-duration:.01ms!important;
+    animation:none!important;
     transition-duration:.01ms!important;
   }
 }
@@ -1567,12 +1565,12 @@ body:has(dialog[open]) {
 }
 .crumb {align-items:center;}
 .bag-controls {flex-wrap:wrap;}
-.thumbs {grid-template-columns:repeat(3,minmax(0,1fr));}
+.thumbs {grid-template-columns:repeat(4,minmax(0,1fr));}
 .thumb {min-width:0;min-height:44px;}
 .study#fold .study-photo img {object-position:59% 50%;}
 .study#veil .study-photo img {object-position:67% 50%;}
 @media (min-width:851px) {
-  .thumbs {grid-template-columns:repeat(6,minmax(0,1fr));}
+  .thumbs {grid-template-columns:repeat(4,minmax(0,1fr));}
 }
 @media (min-width:651px) and (max-width:1000px) {
   .essay-grid {--essay-cols:8;--essay-gutter:18px;}
@@ -1606,4 +1604,27 @@ body:has(dialog[open]) {
   .fold-caption h2 {font-size:clamp(39px,9vw,61px);}
   .buy-row {gap:8px;}
   .thumbs {gap:10px 7px;}
+}
+
+
+/* Keep the product name before the gallery in reading order on narrow screens. */
+.product-layout {row-gap:0;}
+.product-heading {min-width:0;}
+.product-info {padding-top:0;}
+@media (min-width:651px) {
+  .product-layout {grid-template-rows:auto 1fr;}
+  .product-heading,.product-info {grid-column:2;}
+  .product-heading {grid-row:1; padding-top:clamp(12px,2vw,32px);}
+  .gallery {grid-column:1;grid-row:1/3;}
+}
+@media (max-width:650px) {
+  .product-heading h1 {font-size:clamp(43px,10vw,62px);margin:8px 0 12px;}
+  .product-heading h1 br {display:none;}
+  .product-heading h1 em::before {content:" ";}
+  .price-row {padding:8px 0;}
+  .gallery {margin-top:14px;}
+  .product-main {height:clamp(190px,53vw,310px);}
+  .thumb img {height:42px;}
+  .thumbs {margin-top:8px;}
+  .pdp-lede {margin:18px 0 14px;}
 }

@@ -29,8 +29,8 @@
       <rect x="-3" y="-56" width="184" height="223" fill="#F4F1F0"/>
       <rect x="135" y="-60" width="45" height="230" fill="#314E65"/>
       <rect x="0" y="0" width="12" height="111" fill="#FCFBF8"/>
-      <rect x="12" y="111" width="41" height="58" fill="#DCE3E9"/>
-      <rect x="94" y="-55" width="41" height="55" fill="#AFC5D6"/>
+      <rect x="9" y="111" width="47" height="58" fill="#DCE3E9"/>
+      <rect x="91" y="-55" width="47" height="55" fill="#AFC5D6"/>
       <g id="Front-panel" inkscape:groupmode="layer" inkscape:label="Front panel" aria-label="Front panel">
         <g aria-label="DERMÉA" fill="#20384B" transform="translate(97.8 8.2) scale(0.070338983) scale(.978 1)">
           <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>

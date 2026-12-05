@@ -38,7 +38,7 @@ function showBagItems() {
     bagBody.innerHTML = '<div class="bag-empty"><p class="eyebrow">Shopping bag</p><h3>Your bag is empty.</h3><p>Explore the Barrier Restore Concentrate.</p><a class="button" href="product.html">Discover the concentrate</a></div>';
     return;
   }
-  bagBody.innerHTML = `<div class="bag-line"><img src="assets/responsive/packshot-160.webp" srcset="assets/responsive/packshot-160.webp 160w, assets/responsive/packshot-320.webp 320w" sizes="(max-width:650px) 72px, 95px" alt="Barrier Restore Concentrate bottle"><div><p class="eyebrow">Hydration serum</p><h3>Barrier Restore Concentrate</h3><p>30 mL · ${currency(price)} each</p><div class="bag-controls"><div class="quantity"><button type="button" data-action="decrease" aria-label="Decrease bag quantity" ${quantity === 1 ? 'disabled' : ''}>−</button><span data-number aria-label="Quantity">${quantity}</span><button type="button" data-action="increase" aria-label="Increase bag quantity" ${quantity === maximum ? 'disabled' : ''}>+</button></div><button class="remove-item" data-action="remove">Remove</button></div></div></div>
+  bagBody.innerHTML = `<div class="bag-line"><img src="assets/responsive/packshot-160.webp" srcset="assets/responsive/packshot-160.webp 160w, assets/responsive/packshot-320.webp 320w" sizes="(max-width:650px) 72px, 95px" alt="Barrier Restore Concentrate bottle"><div><p class="eyebrow">Hydration serum</p><h3>Barrier Restore Concentrate</h3><p>30 mL · ${currency(price)} each</p><div class="bag-controls"><div class="quantity" role="group" aria-label="Bag quantity"><button type="button" data-action="decrease" aria-label="Decrease bag quantity" ${quantity === 1 ? 'disabled' : ''}>−</button><span data-number aria-label="Quantity">${quantity}</span><button type="button" data-action="increase" aria-label="Increase bag quantity" ${quantity === maximum ? 'disabled' : ''}>+</button></div><button class="remove-item" data-action="remove">Remove</button></div></div></div>
     <div class="bag-summary"><span>Subtotal</span><strong>${currency(quantity * price)} USD</strong></div><div class="bag-actions"><button class="button" data-action="review">Review demo order</button><p>Portfolio checkout uses illustrative prices. No payment or delivery details are collected.</p><button class="subtle-link" data-close>Continue exploring</button></div>`;
 }
 
@@ -186,5 +186,14 @@ window.addEventListener('storage', event => {
   if (event.key !== bagKey && event.key !== null) return;
   storedQuantity = readBag();
   updateCounts();
-  if (bag.open && bagView !== 'complete') drawBag();
+  if (bag.open && bagView !== 'complete') {
+    const focused = document.activeElement;
+    const action = focused?.dataset.action;
+    const restoreFocus = bagBody.contains(focused);
+    drawBag();
+    if (restoreFocus) {
+      const matching = action && bagBody.querySelector('[data-action="' + action + '"]:not(:disabled)');
+      (matching || bagBody.querySelector('a, button:not(:disabled)'))?.focus();
+    }
+  }
 });
