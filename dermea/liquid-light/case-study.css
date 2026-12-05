@@ -42,7 +42,7 @@ img {display:block;width:100%;height:auto}
 .mast nav a:first-child {text-decoration:none}
 .arrow {width:.82em;height:.82em;display:inline-block;vertical-align:baseline}
 .eyebrow {font:600 12px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em}
-.cover h1,.section-head h2,.store-link {font:400 clamp(62px,6vw,104px)/.96 var(--serif);letter-spacing:-.065em}
+.section-head h2,.store-link {font:400 clamp(62px,6vw,104px)/.96 var(--serif);letter-spacing:-.065em}
 .brief {display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:clamp(28px,5vw,92px);padding-block:clamp(26px,3vw,48px)}
 .brief .eyebrow {margin-bottom:8px}
 .brief p {max-width:49ch}
@@ -156,31 +156,6 @@ figcaption span {color:var(--mineral)}
   .optical-pair {grid-template-columns:1.45fr 1fr}
   .optical-pair img {min-height:120px}
 }
-/* Case cover uses the proportions of a facing-page beauty editorial. */
-.cover {
-  --cover-ink:#392e3a;
-  background:#f1eae6;
-  color:var(--cover-ink);
-  display:grid;
-  grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
-  gap:clamp(24px,4.5vw,88px);
-  padding:clamp(24px,2.7vw,50px) var(--pad);
-  border-block:1px solid #cec2c0;
-}
-.cover-copy {display:flex;flex-direction:column;min-width:0;justify-content:space-between;gap:28px}
-.cover-imprint {display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid #b7a6a8;padding-bottom:18px}
-.signature {width:clamp(110px,11.2vw,198px)}
-.cover-imprint .eyebrow {font-size:11px;line-height:1.5;letter-spacing:.10em}
-.cover h1 {font:400 clamp(92px,11.25vw,210px)/.80 var(--serif);letter-spacing:-.073em}
-.cover h1 em {display:inline-block;font-size:.44em;vertical-align:.40em;letter-spacing:-.045em;margin-left:-.2em}
-.cover h1 span {display:block;font-style:italic;margin:.05em 0 0 .36em;letter-spacing:-.079em}
-.cover-detail {display:flex;gap:clamp(18px,2.1vw,40px);align-items:center}
-.contact-print {width:32%;max-width:200px;aspect-ratio:1.22;object-fit:cover;object-position:65% 55%}
-.cover-product {font:400 clamp(22px,2.2vw,40px)/1.03 var(--serif);letter-spacing:-.035em}
-.cover-size {font-size:13px;margin-top:7px}
-.cover-link {display:inline-flex;align-items:center;gap:.75em;min-height:44px;font-size:13px}
-.cover-plate {align-self:center;aspect-ratio:.91;overflow:hidden;background:#e5d9dc}
-.cover-image {width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .brief {padding-block:clamp(32px,3.5vw,64px)}
 .package {background:#eee8e3}
 .pack-pair {grid-template-columns:1.1fr 1fr;align-items:center}
@@ -202,30 +177,10 @@ figcaption span {color:var(--mineral)}
   .optical-pair svg {max-height:clamp(220px,22vw,360px)}
 }
 @media(min-width:651px) and (max-width:900px){
-  .cover {gap:24px}
-  .cover-imprint {align-items:start;gap:12px}
-  .cover-imprint .eyebrow {font-size:10px}
   .study-option a span {display:block}
   .study-option small {display:block;margin-top:5px}
 }
 @media(max-width:650px){
-  .cover {grid-template-columns:1fr;gap:0;padding:16px var(--pad) 12px}
-  .cover-copy {display:contents}
-  .cover-imprint {grid-row:1;border:0;padding:0}
-  .signature {width:94px}
-  .cover-imprint .eyebrow {font-size:10px;text-align:right}
-  .cover h1 {grid-row:2;margin:19px 0 16px;white-space:nowrap;font-size:clamp(46px,13.2vw,85px);line-height:.93}
-  .cover h1 span {display:inline;margin:0 0 0 .08em}
-  .cover h1 em {font-size:.53em;vertical-align:.23em;margin:0 .12em 0 .02em}
-  .cover-plate {grid-row:3;aspect-ratio:.92}
-  .cover-detail {grid-row:4;display:block}
-  .contact-print {display:none}
-  .cover-detail>div {display:grid;align-items:center;grid-template-columns:1fr auto;column-gap:12px;padding-top:10px}
-  .cover-product {grid-row:1;font-size:clamp(17px,4.4vw,26px)}
-  .cover-product br {display:none}
-  .cover-product br::after {content:" "}
-  .cover-size {grid-row:2;margin:2px 0 0;font-size:12px}
-  .cover-link {grid-row:1/3;grid-column:2;font-size:12px}
   .brief {padding-block:24px}
   .pack-pair {grid-template-columns:1fr}
   .pack-photo {height:auto}
@@ -288,4 +243,82 @@ figcaption span {color:var(--mineral)}
   .ad-proof {padding:16px;align-items:center}
   .ad-proof .channel-copy {width:min(300px,100%)}
   .ad-proof .channel-copy h3 br {display:none}
+}
+
+/* The campaign cover pairs a human gesture with its optical counterpart. */
+.touch-cover {
+  display:grid;
+  grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);
+  grid-template-rows:auto minmax(0,1fr) auto;
+  min-height:clamp(500px,44vw,770px);
+  background:#2b202c;
+  color:#faf1e9;
+  position:relative;
+  isolation:isolate;
+}
+.touch-cover::before {
+  content:"";
+  position:absolute;z-index:-1;inset:0 54.5% 0 0;
+  background:linear-gradient(90deg,rgba(31,21,32,.57),rgba(31,21,32,.40) 70%,transparent);
+}
+.touch-surface {position:absolute;inset:0 auto 0 0;z-index:-2;width:45.5%;height:100%;object-fit:cover}
+.touch-imprint,.touch-title,.touch-object {grid-column:1;padding-inline:var(--pad)}
+.touch-imprint {grid-row:1;display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:clamp(28px,3vw,56px)}
+.touch-imprint img {width:clamp(108px,10vw,170px);height:auto}
+.touch-imprint p {font:12px/1.45 Arial,sans-serif;text-align:right;letter-spacing:.035em}
+.touch-title {grid-row:2;align-self:center;padding-block:24px 30px}
+.touch-title h1 {font:400 clamp(82px,8.3vw,159px)/.87 var(--serif);letter-spacing:-.065em;margin-left:-.055em}
+.touch-title h1 span {display:block;margin-left:.23em;white-space:nowrap}
+.touch-title h1 i {font-weight:400}
+.touch-object {grid-row:3;display:flex;align-items:center;gap:15px;padding-block:0 clamp(24px,2.65vw,52px)}
+.touch-object>img {width:clamp(53px,4.9vw,87px);aspect-ratio:4/5;object-fit:cover}
+.touch-object>div {padding:8px 13px;background:#302330}
+.touch-object p {font:400 clamp(18px,1.45vw,29px)/1.15 var(--serif);letter-spacing:-.025em}
+.touch-object small {display:block;font-size:12px;margin-top:3px}
+.touch-object .cover-link {display:inline-flex;align-items:center;gap:.75em;font-size:13px;min-height:44px}
+.touch-portrait {grid-column:2;grid-row:1/4;position:relative;min-height:0}
+.touch-portrait img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 48%}
+.touch-film {background:#ede8e2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(32px,7vw,130px);padding-block:clamp(38px,5.2vw,92px)}
+.film-player {background:#c4bec4;display:grid;place-items:center;padding:clamp(15px,2.4vw,43px);background:linear-gradient(120deg,#c6c1cb,#e5dcd9)}
+.film-player video {display:block;width:min(100%,340px);height:auto;aspect-ratio:9/16;background:#2b202c}
+.film-copy {max-width:32rem}
+.film-copy h2 {font:400 clamp(54px,5.5vw,100px)/.91 var(--serif);letter-spacing:-.06em;margin:20px 0}
+.film-copy>p:not(.eyebrow) {max-width:42ch;line-height:1.55}
+.film-cues {list-style:none;padding:0;margin:24px 0 0}
+.film-cues li {border-top:1px solid #bfb5bc}
+.film-cues li:last-child {border-bottom:1px solid #bfb5bc}
+.film-cues button,.film-cues li:not(:has(button)) {width:100%;display:flex;gap:1.25rem;align-items:center;padding:9px 4px;min-height:44px;text-align:left}
+.film-cues button {font:inherit;color:inherit;background:transparent;border:0;cursor:pointer}
+.film-cues button[aria-current="true"] {color:#422b40;background:#e0d5d9}
+.film-cues button:focus-visible {outline:3px solid #364e64;outline-offset:2px}
+.film-cues time {font:13px/1 Arial,sans-serif;font-variant-numeric:tabular-nums;width:4rem}
+.film-cues span {font-size:15px}
+.letter-proof .channel-copy>a {display:flex;width:fit-content}
+@media(max-width:850px) and (min-width:651px){
+ .touch-imprint,.touch-title,.touch-object {padding-inline:28px}
+ .touch-title h1 {font-size:clamp(66px,9.5vw,82px)}
+}
+@media(max-width:650px){
+ .touch-cover {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;min-height:0}
+ .touch-cover::before {inset:0}
+ .touch-surface {width:100%}
+ .touch-imprint {grid-column:1;grid-row:1;padding:12px var(--pad);background:#2b202c}
+ .touch-imprint img {width:100px}
+ .touch-imprint p {font-size:11px}
+ .touch-portrait {grid-column:1;grid-row:2;aspect-ratio:1.73}
+ .touch-portrait img {object-position:65% 46%}
+ .touch-title {grid-row:3;padding:23px var(--pad) 14px}
+ .touch-title h1 {font-size:clamp(44px,13.5vw,78px);line-height:.94}
+ .touch-title h1 span {display:inline;margin-left:.1em}
+ .touch-object {grid-row:4;padding:0 var(--pad) 18px;gap:10px}
+ .touch-object>img {width:42px}
+ .touch-object>div {padding:4px 8px}
+ .touch-object p {font:14px/1.25 Arial,sans-serif}
+ .touch-object small {font-size:11px}
+ .touch-object .cover-link {min-height:44px}
+ .touch-film {grid-template-columns:1fr;gap:25px}
+ .film-player {padding:14px}
+ .film-player video {width:min(82%,280px)}
+ .film-copy h2 {font-size:clamp(51px,11.5vw,72px)}
+ .film-copy h2 br {display:none}
 }

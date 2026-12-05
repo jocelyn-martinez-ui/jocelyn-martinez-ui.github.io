@@ -46,7 +46,7 @@ function drawBag() {
   if (bagView === 'review' && storedQuantity > 0) {
     bagBody.innerHTML = `<div class="confirm-copy"><p class="eyebrow">Concept checkout</p><h3>Review your order.</h3><p>Barrier Restore Concentrate, 30 mL</p><div class="order-row"><span>${storedQuantity} × ${currency(price)}</span><strong>${currency(price * storedQuantity)} USD</strong></div></div><div class="bag-actions"><p>This demonstration creates a local confirmation. No charge or shipment will follow.</p><button class="button" data-action="confirm">Complete demo order</button><button class="subtle-link" data-action="back">Return to bag</button></div>`;
   } else if (bagView === 'complete') {
-    bagBody.innerHTML = `<div class="confirm-copy"><p class="eyebrow">Concept checkout</p><h3>Demo order complete.</h3><p>${completedQuantity} × Barrier Restore Concentrate, 30 mL<br>Total ${currency(completedQuantity * price)} USD</p><p>Your demonstration is complete. No payment was taken.</p><button class="button" data-close>Continue exploring</button></div>`;
+    bagBody.innerHTML = `<div class="confirm-copy"><p class="eyebrow">Concept checkout</p><h3>Demo order complete.</h3><p>${completedQuantity} × Barrier Restore Concentrate, 30 mL<br>Total ${currency(completedQuantity * price)} USD</p><p>Your demonstration is complete. No payment was taken.</p><p><a class="text-link" href="assets/case/email/first-use.html">Preview your first-use email</a></p><button class="button" data-close>Continue exploring</button></div>`;
   } else {
     bagView = 'items';
     showBagItems();
@@ -209,3 +209,26 @@ window.addEventListener('storage', event => {
     }
   }
 });
+
+if (document.body.dataset.page === 'ritual') {
+  const cards = [...document.querySelectorAll('.gesture-card')];
+  const links = [...document.querySelectorAll('[data-gesture-link]')];
+  function selectGesture() {
+    const active = cards.find(card => '#' + card.id === location.hash) || cards[0];
+    for (const card of cards) card.hidden = card !== active;
+    for (const link of links) {
+      if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'step');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  for (const link of links) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+      selectGesture();
+    });
+  }
+  window.addEventListener('hashchange', selectGesture);
+  selectGesture();
+}
