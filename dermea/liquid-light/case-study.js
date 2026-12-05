@@ -11,7 +11,7 @@ function displayStudy(id) {
   });
 }
 
-displayStudy(plates.some(plate => '#' + plate.id === location.hash) ? location.hash.slice(1) : 'study-fold');
+displayStudy(plates.some(plate => '#' + plate.id === location.hash) ? location.hash.slice(1) : 'study-loop');
 studyLinks.forEach(link => link.addEventListener('click', event => {
   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();

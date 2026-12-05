@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="183mm" height="223mm" viewBox="0 0 183 223" role="img" aria-label="Carton flat art • conceptual panel study">
   <title>Carton flat art • conceptual panel study</title>
   <g transform="translate(3 56)">
@@ -22,22 +22,17 @@
       <g id="Front-panel" inkscape:groupmode="layer" inkscape:label="Front panel" aria-label="Front panel">
         <g aria-label="DERMÉA" fill="#20384B" transform="translate(97.8 8.2) scale(0.070338983) scale(.978 1)">
           <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
-          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(80 0)" fill-rule="evenodd"/>
-          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(151 0)" fill-rule="evenodd"/>
-          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(231 0)" fill-rule="evenodd"/>
-          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(335 0)" fill-rule="evenodd"/>
-          <path aria-label="acute accent" d="M360 21C366 16 378 3 384 3C387 3 387 6 384 8C377 13 368 18 360 22Z"/>
-          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(396 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(78 0)" fill-rule="evenodd"/>
+          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(150 0)" fill-rule="evenodd"/>
+          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(228 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(332 0)" fill-rule="evenodd"/>
+          <path aria-label="acute accent" d="M354 23 C364 18 370 7 382 2 C386 0 389 2 387 5 C382 11 366 15 354 23 Z"/>
+          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(391 0)" fill-rule="evenodd"/>
         </g>
         <text x="97.8" y="24" font-family="Arial, Liberation Sans, sans-serif" font-size="1.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.22">LIQUID LIGHT</text>
         <g id="Blind-emboss-separation" inkscape:groupmode="layer" inkscape:label="Blind emboss / front Loop" clip-path="url(#front)">
-          <g transform="translate(99.3 33.5) scale(0.13125000)">
-            <path d="M25.00,144.00C7.00,111.00 40.00,64.00 90.00,68.00C128.00,72.00 137.00,62.00 163.00,40.00C203.00,6.00 264.00,7.00 284.00,47.00C315.00,106.00 253.00,136.00 215.00,166.00C170.00,200.00 151.00,229.00 98.00,214.00C62.00,203.00 42.00,174.00 25.00,144.00Z" fill="none" stroke="#314E65" stroke-width="2.5032499999999995" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M40.50,144.75C23.50,115.75 51.25,76.25 94.00,78.75C130.00,81.25 140.25,74.50 165.50,57.75C204.25,32.00 255.75,24.75 275.00,58.00C302.50,106.25 245.75,134.25 210.75,160.75C169.25,191.00 147.50,216.50 103.00,204.00C71.50,194.50 55.00,169.00 40.50,144.75Z" fill="none" stroke="#314E65" stroke-width="1.615" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M56.00,145.50C40.00,120.50 62.50,88.50 98.00,89.50C132.00,90.50 143.50,87.00 168.00,75.50C205.50,58.00 247.50,42.50 266.00,69.00C290.00,106.50 238.50,132.50 206.50,155.50C168.50,182.00 144.00,204.00 108.00,194.00C81.00,186.00 68.00,164.00 56.00,145.50Z" fill="none" stroke="#314E65" stroke-width="1.615" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M71.50,146.25C56.50,125.25 73.75,100.75 102.00,100.25C134.00,99.75 146.75,99.50 170.50,93.25C206.75,84.00 239.25,60.25 257.00,80.00C277.50,106.75 231.25,130.75 202.25,150.25C167.75,173.00 140.50,191.50 113.00,184.00C90.50,177.50 81.00,159.00 71.50,146.25Z" fill="none" stroke="#314E65" stroke-width="1.615" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M87.00,147.00C73.00,130.00 85.00,113.00 106.00,111.00C136.00,109.00 150.00,112.00 173.00,111.00C208.00,110.00 231.00,78.00 248.00,91.00C265.00,107.00 224.00,129.00 198.00,145.00C167.00,164.00 137.00,179.00 118.00,174.00C100.00,169.00 94.00,154.00 87.00,147.00Z" fill="none" stroke="#314E65" stroke-width="2.5032499999999995" stroke-linecap="round" stroke-linejoin="round"/>
-          </g>
+          <g transform="translate(95.8 29) scale(.126)">
+            <path d="M18 168 C83 162 120 116 162 75 C191 46 220 41 253 51 C290 63 300 91 281 118 C255 156 208 177 160 170 C107 163 79 157 18 168 Z" fill="none" stroke="#536B79" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 168 C91 160 126 128 166 88 C195 59 228 46 253 51" fill="none" stroke="#536B79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M89 161 C126 158 151 183 201 168 C233 159 261 141 281 118" fill="none" stroke="#536B79" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
         </g>
         <text x="97.8" y="78" font-family="Times New Roman, Liberation Serif, serif" font-size="5.55" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.13875">Barrier Restore</text>
         <text x="97.8" y="84.1" font-family="Times New Roman, Liberation Serif, serif" font-size="5.55" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.13875">Concentrate</text>
@@ -70,16 +65,8 @@
       <g id="Mineral-panel" inkscape:groupmode="layer" inkscape:label="Mineral panel" aria-label="Mineral panel">
         <text x="138.7" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#F4F1F0" text-anchor="start" letter-spacing="0.17">LIQUID LIGHT</text>
         <g clip-path="url(#over)">
-          <g transform="translate(137.4 37) scale(0.14062500)">
-            <path d="M22.00,172.00C76.00,175.00 93.00,139.00 125.00,83.00C159.00,24.00 212.00,7.00 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.8135000000000001" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C77.00,184.25 103.50,152.75 137.50,92.75C170.25,35.25 217.25,14.75 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C78.00,193.50 114.00,166.50 150.00,102.50C181.50,46.50 222.50,22.50 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C79.00,202.75 124.50,180.25 162.50,112.25C192.75,57.75 227.75,30.25 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C80.00,212.00 135.00,194.00 175.00,122.00C204.00,69.00 233.00,38.00 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.8135000000000001" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C74.00,208.33 123.00,207.33 165.00,147.33C203.00,98.00 223.33,47.33 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C68.00,204.67 111.00,220.67 155.00,172.67C202.00,127.00 213.67,56.67 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22.00,172.00C62.00,201.00 99.00,234.00 145.00,198.00C201.00,156.00 204.00,66.00 284.00,25.00" fill="none" stroke="#AFC5D6" stroke-width="1.8600000000000003" stroke-linecap="round" stroke-linejoin="round"/>
-          </g>
+          <g transform="translate(136.4 34) scale(.135)">
+            <path d="M18 168 C87 158 128 119 178 83 C218 54 256 46 300 49 C263 67 237 98 222 138 C186 156 149 164 106 161" fill="none" stroke="#C6BEDC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 168 C96 159 151 141 201 106 C236 81 267 59 300 49" fill="none" stroke="#C6BEDC" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/><path d="M220 139 C244 104 267 76 300 49" fill="none" stroke="#C6BEDC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
         </g>
         <text x="138.6" y="85" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">A quieter kind</text>
         <text x="138.6" y="91" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">of radiance.</text>
@@ -87,12 +74,12 @@
       <g id="Closures" inkscape:groupmode="layer" inkscape:label="Closures" aria-label="Closures">
         <g aria-label="DERMÉA" fill="#20384B" transform="translate(99.1 -27) scale(0.065042373) scale(.978 1)">
           <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
-          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(80 0)" fill-rule="evenodd"/>
-          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(151 0)" fill-rule="evenodd"/>
-          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(231 0)" fill-rule="evenodd"/>
-          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(335 0)" fill-rule="evenodd"/>
-          <path aria-label="acute accent" d="M360 21C366 16 378 3 384 3C387 3 387 6 384 8C377 13 368 18 360 22Z"/>
-          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(396 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(78 0)" fill-rule="evenodd"/>
+          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(150 0)" fill-rule="evenodd"/>
+          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(228 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(332 0)" fill-rule="evenodd"/>
+          <path aria-label="acute accent" d="M354 23 C364 18 370 7 382 2 C386 0 389 2 387 5 C382 11 366 15 354 23 Z"/>
+          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(391 0)" fill-rule="evenodd"/>
         </g>
         <text x="32.5" y="137" font-family="Arial, Liberation Sans, sans-serif" font-size="2.2" font-style="normal" fill="#20384B" text-anchor="middle" letter-spacing="0.35">DERMÉA</text>
       </g>
