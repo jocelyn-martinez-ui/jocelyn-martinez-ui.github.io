@@ -18,3 +18,41 @@ studyLinks.forEach(link => link.addEventListener('click', event => {
   displayStudy(link.hash.slice(1));
 }));
 window.addEventListener('hashchange', () => displayStudy(location.hash.slice(1)));
+
+const socialRail = document.getElementById('social-frames');
+const frameNav = document.querySelector('.frame-nav');
+const slides = Array.from(socialRail.children);
+const frameStatus = document.getElementById('frame-status');
+const frameButtons = Array.from(frameNav.querySelectorAll('button'));
+
+function slideStops() {
+  const first = slides[0].getBoundingClientRect().left;
+  const end = socialRail.scrollWidth - socialRail.clientWidth;
+  return slides.map(slide => Math.min(end, slide.getBoundingClientRect().left - first));
+}
+
+function currentSlide(stops) {
+  return stops.reduce((closest, position, index) =>
+    Math.abs(position - socialRail.scrollLeft) < Math.abs(stops[closest] - socialRail.scrollLeft) ? index : closest, 0);
+}
+
+function updateFrameNav() {
+  const scrollable = socialRail.scrollWidth > socialRail.clientWidth + 2;
+  frameNav.hidden = !scrollable;
+  socialRail.tabIndex = scrollable ? 0 : -1;
+  if (!scrollable) return;
+  const selected = currentSlide(slideStops());
+  frameStatus.textContent = (selected + 1) + ' / ' + slides.length;
+  frameButtons[0].setAttribute('aria-disabled', String(selected === 0));
+  frameButtons[1].setAttribute('aria-disabled', String(selected === slides.length - 1));
+}
+
+frameButtons.forEach(button => button.addEventListener('click', () => {
+  if (button.getAttribute('aria-disabled') === 'true') return;
+  const stops = slideStops();
+  const next = currentSlide(stops) + Number(button.dataset.slide);
+  socialRail.scrollTo({left: stops[next], behavior: 'instant'});
+}));
+socialRail.addEventListener('scroll', updateFrameNav, {passive: true});
+window.addEventListener('resize', updateFrameNav);
+updateFrameNav();

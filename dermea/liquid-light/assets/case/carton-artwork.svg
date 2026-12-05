@@ -15,11 +15,13 @@
     </defs>
     <g clip-path="url(#net)">
       <rect x="-3" y="-56" width="184" height="223" fill="#F4F1F0"/>
-      <rect x="135" y="-60" width="45" height="230" fill="#314E65"/>
+      <rect x="135" y="-60" width="45" height="60" fill="#314E65"/>
+      <rect x="135" y="111" width="45" height="59" fill="#314E65"/>
+      <rect x="53" y="0" width="41" height="111" fill="#314E65"/>
       <rect x="0" y="0" width="12" height="111" fill="#FCFBF8"/>
       <rect x="9" y="111" width="47" height="58" fill="#DCE3E9"/>
       <rect x="91" y="-55" width="47" height="55" fill="#AFC5D6"/>
-      <g id="Front-panel" inkscape:groupmode="layer" inkscape:label="Front panel" aria-label="Front panel">
+      <g id="Front-panel" inkscape:groupmode="layer" inkscape:label="Front panel" aria-label="Front panel" transform="translate(-82 0)">
         <g aria-label="DERMÉA" fill="#20384B" transform="translate(97.8 8.2) scale(0.070338983) scale(.978 1)">
           <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
           <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(78 0)" fill-rule="evenodd"/>
@@ -40,7 +42,7 @@
         <path d="M97.8 98.7L131.2 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
         <text x="97.8" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2.36" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">30 mL  /  1.0 fl oz</text>
       </g>
-      <g id="Side-ritual" inkscape:groupmode="layer" inkscape:label="Side ritual" aria-label="Side ritual">
+      <g id="Side-ritual" inkscape:groupmode="layer" inkscape:label="Side ritual" aria-label="Side ritual" transform="translate(82 0)">
         <text x="56.1" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.17">APPLICATION</text>
         <text x="56.1" y="33" font-family="Times New Roman, Liberation Serif, serif" font-size="6.3" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.1575">The ritual</text>
         <text x="56.1" y="44" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">After cleansing, press</text>
@@ -51,7 +53,7 @@
         <path d="M56.1 98.7L90.6 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
         <text x="56.1" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.12">BARRIER RESTORE</text>
       </g>
-      <g id="Back-panel" inkscape:groupmode="layer" inkscape:label="Back panel" aria-label="Back panel">
+      <g id="Back-panel" inkscape:groupmode="layer" inkscape:label="Back panel" aria-label="Back panel" transform="translate(82 0)">
         <text x="15.6" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.17">FORMULATION</text>
         <text x="15.6" y="33" font-family="Times New Roman, Liberation Serif, serif" font-size="5.7" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.14250000000000002">Concentrate</text>
         <text x="15.6" y="44" font-family="Arial, Liberation Sans, sans-serif" font-size="2.6" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">A fluid serum for the</text>
@@ -62,7 +64,7 @@
         <path d="M15.6 98.7L49.8 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
         <text x="15.6" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">30 mL  /  1.0 fl oz</text>
       </g>
-      <g id="Mineral-panel" inkscape:groupmode="layer" inkscape:label="Mineral panel" aria-label="Mineral panel">
+      <g id="Mineral-panel" inkscape:groupmode="layer" inkscape:label="Mineral panel" aria-label="Mineral panel" transform="translate(-82 0)">
         <text x="138.7" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#F4F1F0" text-anchor="start" letter-spacing="0.17">LIQUID LIGHT</text>
         <g clip-path="url(#over)">
           <g transform="translate(136.4 34) scale(.135)">
@@ -72,7 +74,7 @@
         <text x="138.6" y="91" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">of radiance.</text>
       </g>
       <g id="Closures" inkscape:groupmode="layer" inkscape:label="Closures" aria-label="Closures">
-        <g aria-label="DERMÉA" fill="#20384B" transform="translate(99.1 -27) scale(0.065042373) scale(.978 1)">
+        <g aria-label="DERMÉA" fill="#20384B" transform="rotate(180 114.5 -20.5) translate(99.1 -27) scale(0.065042373) scale(.978 1)">
           <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
           <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(78 0)" fill-rule="evenodd"/>
           <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(150 0)" fill-rule="evenodd"/>
@@ -83,6 +85,6 @@
         </g>
         <text x="32.5" y="137" font-family="Arial, Liberation Sans, sans-serif" font-size="2.2" font-style="normal" fill="#20384B" text-anchor="middle" letter-spacing="0.35">DERMÉA</text>
       </g>
-    </g>
+    <g id="Ritual-on-opening" inkscape:groupmode="layer" inkscape:label="Dose and routine / upper dust flaps"><g id="Dose-flap" transform="translate(155.5 -9.5) rotate(-90)"><text x="0" y="-0.4" font-family="Times New Roman, Liberation Serif, serif" font-size="6.8" text-anchor="middle" font-style="normal" fill="#F4F1F0" letter-spacing="0">2–3</text><text x="0" y="4.3" font-family="Arial, Liberation Sans, sans-serif" font-size="2.4" text-anchor="middle" font-style="normal" fill="#F4F1F0" letter-spacing=".18">DROPS</text></g><g id="Order-flap" transform="translate(73.5 -9.5) rotate(90)"><text x="0" y="-0.7" font-family="Times New Roman, Liberation Serif, serif" font-size="4.4" text-anchor="middle" font-style="normal" fill="#20384B" letter-spacing="0">Before</text><text x="0" y="4.0" font-family="Times New Roman, Liberation Serif, serif" font-size="4.4" text-anchor="middle" font-style="italic" fill="#20384B" letter-spacing="0">cream.</text></g></g></g>
   </g>
 </svg>

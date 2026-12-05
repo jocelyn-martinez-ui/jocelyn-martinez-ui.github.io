@@ -155,6 +155,18 @@ if (document.body.dataset.page === 'product') {
       document.querySelectorAll('[data-gallery]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     });
   });
+
+  function showCartonFromLink() {
+    if (location.hash !== '#inside-the-carton' && location.hash !== '#carton-view') return;
+    document.getElementById('carton-view').click();
+    if (location.hash === '#inside-the-carton') document.getElementById('inside-the-carton').open = true;
+  }
+  const cartonLink = document.querySelector('#inside-the-carton a');
+  cartonLink.addEventListener('click', () => {
+    if (location.hash === cartonLink.hash) showCartonFromLink();
+  });
+  window.addEventListener('hashchange', showCartonFromLink);
+  showCartonFromLink();
 }
 
 if (document.body.dataset.page === 'atlas') {
