@@ -1,41 +1,41 @@
-message,viewport_px,browser,all_images_decoded,content_width_px,live_heading,visible_links
-launch,320,WebKitGTK 4.1,True,320,True,5
-launch,375,WebKitGTK 4.1,True,375,True,5
-launch,600,WebKitGTK 4.1,True,600,True,5
-launch,768,WebKitGTK 4.1,True,768,True,5
-scholarships,320,WebKitGTK 4.1,True,320,True,4
-scholarships,375,WebKitGTK 4.1,True,375,True,4
-scholarships,600,WebKitGTK 4.1,True,600,True,4
-scholarships,768,WebKitGTK 4.1,True,768,True,4
-alumni,320,WebKitGTK 4.1,True,320,True,6
-alumni,375,WebKitGTK 4.1,True,375,True,6
-alumni,600,WebKitGTK 4.1,True,600,True,6
-alumni,768,WebKitGTK 4.1,True,768,True,6
-giving-day,320,WebKitGTK 4.1,True,320,True,3
-giving-day,375,WebKitGTK 4.1,True,375,True,3
-giving-day,600,WebKitGTK 4.1,True,600,True,3
-giving-day,768,WebKitGTK 4.1,True,768,True,3
-reminder,320,WebKitGTK 4.1,True,320,True,4
-reminder,375,WebKitGTK 4.1,True,375,True,4
-reminder,600,WebKitGTK 4.1,True,600,True,4
-reminder,768,WebKitGTK 4.1,True,768,True,4
-returning,320,WebKitGTK 4.1,True,320,True,5
-returning,375,WebKitGTK 4.1,True,375,True,5
-returning,600,WebKitGTK 4.1,True,600,True,5
-returning,768,WebKitGTK 4.1,True,768,True,5
-thank-you,320,WebKitGTK 4.1,True,320,True,4
-thank-you,375,WebKitGTK 4.1,True,375,True,4
-thank-you,600,WebKitGTK 4.1,True,600,True,4
-thank-you,768,WebKitGTK 4.1,True,768,True,4
-impact,320,WebKitGTK 4.1,True,320,True,4
-impact,375,WebKitGTK 4.1,True,375,True,4
-impact,600,WebKitGTK 4.1,True,600,True,4
-impact,768,WebKitGTK 4.1,True,768,True,4
-monthly,320,WebKitGTK 4.1,True,320,True,3
-monthly,375,WebKitGTK 4.1,True,375,True,3
-monthly,600,WebKitGTK 4.1,True,600,True,3
-monthly,768,WebKitGTK 4.1,True,768,True,3
-year-end,320,WebKitGTK 4.1,True,320,True,3
-year-end,375,WebKitGTK 4.1,True,375,True,3
-year-end,600,WebKitGTK 4.1,True,600,True,3
-year-end,768,WebKitGTK 4.1,True,768,True,3
+message,viewport_px,all_images_decoded,width_fit,live_title_and_links
+launch,320,pass,pass,pass
+launch,375,pass,pass,pass
+launch,600,pass,pass,pass
+launch,768,pass,pass,pass
+scholarships,320,pass,pass,pass
+scholarships,375,pass,pass,pass
+scholarships,600,pass,pass,pass
+scholarships,768,pass,pass,pass
+alumni,320,pass,pass,pass
+alumni,375,pass,pass,pass
+alumni,600,pass,pass,pass
+alumni,768,pass,pass,pass
+giving-day,320,pass,pass,pass
+giving-day,375,pass,pass,pass
+giving-day,600,pass,pass,pass
+giving-day,768,pass,pass,pass
+reminder,320,pass,pass,pass
+reminder,375,pass,pass,pass
+reminder,600,pass,pass,pass
+reminder,768,pass,pass,pass
+returning,320,pass,pass,pass
+returning,375,pass,pass,pass
+returning,600,pass,pass,pass
+returning,768,pass,pass,pass
+thank-you,320,pass,pass,pass
+thank-you,375,pass,pass,pass
+thank-you,600,pass,pass,pass
+thank-you,768,pass,pass,pass
+impact,320,pass,pass,pass
+impact,375,pass,pass,pass
+impact,600,pass,pass,pass
+impact,768,pass,pass,pass
+monthly,320,pass,pass,pass
+monthly,375,pass,pass,pass
+monthly,600,pass,pass,pass
+monthly,768,pass,pass,pass
+year-end,320,pass,pass,pass
+year-end,375,pass,pass,pass
+year-end,600,pass,pass,pass
+year-end,768,pass,pass,pass

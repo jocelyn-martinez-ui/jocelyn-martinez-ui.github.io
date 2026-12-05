@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350">
+<title>Alumni Social · Room to Learn</title>
+<desc>Independent Hope College campaign study. Photographs by MSwierenga, 2023, CC BY-SA 4.0. See README.md.</desc>
+<rect x="0" y="0" width="1080" height="1350" fill="#002244"/>
+<text x="65" y="80" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-style="normal" font-size="31" letter-spacing="1.3" fill="#FFFFFF">ROOM TO LEARN</text>
+<text x="633" y="79" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="24" letter-spacing="0.8" fill="#FFFFFF">HOPE COLLEGE   /   ALUMNI</text>
+<rect x="66" y="112" width="948" height="2" fill="#FFFFFF"/>
+<text x="51" y="323" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="italic" font-size="197" letter-spacing="-7" fill="#FFFFFF">Dear Hope,</text>
+<defs><clipPath id="clip-van-vleck"><rect x="66" y="389" width="949" height="616"/></clipPath></defs><image xlink:href="links/van-vleck.jpg" x="66.000" y="340.754" width="949.000" height="714.461" clip-path="url(#clip-van-vleck)"/>
+<text x="67" y="1059" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="24" letter-spacing="0.7" fill="#FFFFFF">VAN VLECK HALL   /   HOLLAND, MICHIGAN</text>
+<rect x="68" y="1110" width="64" height="7" fill="#F46A1F"/>
+<text x="65" y="1190" font-family="Liberation Serif, Georgia, serif" font-weight="400" font-style="normal" font-size="64" letter-spacing="-1.7" fill="#FFFFFF">Remember your first walk here?</text>
+<text x="68" y="1265" font-family="Liberation Sans, Arial, sans-serif" font-weight="400" font-style="normal" font-size="44" letter-spacing="-0.7" fill="#FFFFFF">Help make room for the next class.</text>
+</svg>

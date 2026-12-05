@@ -1,6 +1,6 @@
 # Room to Learn donor correspondence
 
-Ten retrospective, AI-assisted portfolio specimens for Jocelyn Martinez’s Hope College case study. Open index.html for the gallery or a file in previews for a single message. Each displayed recipient is fictional. Six photographic JPEG crops sit alongside the original PNG/SVG artwork in assets. Layout, reading order and image treatment are set in source/editorial.py.
+Ten retrospective, AI-assisted portfolio specimens for Jocelyn Martinez’s Hope College case study. Open index.html for the gallery or a file in previews for a single message. Each displayed recipient is fictional. Credited photographic JPEG crops sit alongside the original PNG/SVG artwork in assets. Layout, reading order and image treatment are set in source/editorial.py.
 
 ## Edit and hand off
 
@@ -19,7 +19,7 @@ From the repository’s email-studio directory, use Python 3 to run source/build
 
 ## Editorial notes
 
-The scholarship story cites Hope’s exhibition record. The museum program and the scholarship fund are described independently. The Giving Day progress example and monthly arithmetic are illustrative. The archive includes the eight recovered vector artwork masters, their PNG exports and the six photographic crops. The launch pairs an orange-on-blue live headline with Dimnent Memorial Chapel. The alumni edition leads with an orange nameplate and a natural-color Graves Hall panorama. Both photographs are by MSwierenga (2023). Their email derivatives carry the original CC BY-SA 4.0 license. Source and license links sit in the corresponding messages. Georgia/Times carries the letter text and bold Arial/Helvetica sets the two campus headlines.
+The scholarship story cites Hope’s exhibition record. The museum program and the scholarship fund are described independently. The Giving Day progress example and monthly arithmetic are illustrative. The archive includes the eight recovered vector artwork masters, their PNG exports and the photographic crops and archival postcard detail. The launch pairs a live serif headline with a portrait crop of Dimnent Memorial Chapel. The alumni digest pairs Graves Hall with a 1909 PCK Series postcard from Calvin University’s Conrad and Dee Bult Postcard Collection. The thank-you uses Van Vleck Hall, and the reminder isolates the stonework at Graves. The modern campus photographs by MSwierenga retain their CC BY-SA 4.0 license. The gallery links the individual sources.
 
 Klaviyo personalization reference  
 https://help.klaviyo.com/hc/en-us/articles/4408802648731
@@ -33,6 +33,6 @@ https://calendar.hope.edu/event/telling-their-stories-student-curated-exhibition
 
 ## Presentation evidence
 
-The three excerpts in proofs/correspondence-spread.webp and the detail in proofs/alumni-mobile.webp are screenshots of the actual HTML. WebKitGTK rendered every message at 320, 375, 600 and 768 CSS pixels. See proofs/browser-checks.csv for measured widths, decoded images and live links. qa.csv records source, consent and tracking checks. Native inbox, dark-mode and sender-account tests remain pending.
+The three excerpts in proofs/correspondence-spread.webp and the detail in proofs/alumni-mobile.webp are screenshots of the actual HTML. Chromium rendered every revised message at 320, 375, 600 and 768 CSS pixels. See proofs/browser-checks.csv for measured widths, decoded images and live links. qa.csv records source, consent and tracking checks. Native inbox, dark-mode and sender-account tests remain pending.
 
 To reproduce the proofs on a Linux display with system GTK 3, WebKitGTK 4.1 and PyGObject installed, run `GDK_SCALE=2 /usr/bin/python3 source/capture_webkit.py /tmp/mail-proofs`. Then run `python source/render_layout_proof.py /tmp/mail-proofs` with Pillow installed. source/render_proofs.py provides a separate Chromium workflow using Playwright.

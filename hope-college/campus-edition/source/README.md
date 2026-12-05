@@ -4,7 +4,7 @@ Independent retrospective design study by Jocelyn Martinez. Graves Hall appears 
 
 ## Editable layout and output
 
-Open the four SVG files in a vector editor with support for editable text and image clipping. Keep the links folder beside the SVGs. The files retain separate type, rules, background fills, image links and clipping paths. The package uses standard SVG, Python and JPEG formats.
+Open the six SVG files in a vector editor with support for editable text and image clipping. Keep the links folder beside the SVGs. The files retain separate type, rules, background fills, image links and clipping paths. The package uses standard SVG, Python and JPEG formats.
 
 | Layout | Trim or screen size | Output |
 | --- | --- | --- |
@@ -12,6 +12,8 @@ Open the four SVG files in a vector editor with support for editable text and im
 | alumni-postcard.svg | 6 × 4 in | PDF page 2 |
 | alumni-postcard-reverse.svg | 6 × 4 in | PDF page 3 |
 | field-notes-screen.svg | 1920 × 1080 px | RGB JPEG |
+| alumni-social.svg | 1080 × 1350 px | RGB JPEG |
+| scholarship-web.svg | 1200 × 628 px | RGB JPEG |
 
 The print SVG canvases include 0.125 in bleed on all four edges. The PDF embeds subset fonts, preserves live text and defines separate trim and bleed boxes. The color fills use process CMYK, and the linked photographs are RGB. Arrange a destination ICC profile, physical proof and postal clearance with the printer before a production mailing. The specimen uses no personal or address information.
 
@@ -30,4 +32,12 @@ Campus photographs by MSwierenga, May 18, 2023. Cropped, resized and recompresse
 - [Dimnent Memorial Chapel](https://commons.wikimedia.org/wiki/File:Dimnent_Memorial_Chapel.jpg)
 - [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
+The placement sheet includes feed copy, alternative text, proposed timing and tagged links for both digital placements. The linked Van Vleck photograph is a 2,800-pixel derivative of the photographer’s full-resolution original.
+
 The reverse carries a vector single-K reply code with a four-module quiet zone and a readable fallback URL. The printed route opens the tagged local giving demonstration. The vendor proof ticket records placed-image resolution, separation decisions and the outstanding physical proof.
+
+## Alumni correspondence reference
+
+The illustrated picture side of a PCK Series campus postcard, postmarked September 1909, is reproduced as a small archival detail. The original published card is in the U.S. public domain. Scan from the Conrad and Dee Bult Postcard Collection, Calvin University, BultPC_Holl1-4_108. The modern landmark photographs retain their CC BY-SA 4.0 credits.
+
+[Archive record](https://digitalcommons.calvin.edu/hh_bult_postcards/93/)
