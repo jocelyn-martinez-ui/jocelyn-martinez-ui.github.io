@@ -1629,17 +1629,6 @@ body:has(dialog[open]) {
   .pdp-lede {margin:18px 0 14px;}
 }
 
-/* Retail composition pairs the pearl information column with the dark installation. */
-.hero {background:var(--pearl)}
-@media(min-width:651px){
-  .hero-image {left:42%;width:58%;height:100%}
-  .hero-image img {object-position:74% 52%}
-  .hero-copy {width:36%}
-  .hero h1 {font-size:clamp(78px,8.2vw,164px)}
-}
-@media(max-width:650px){
-  .hero-image img {object-position:75% 54%}
-}
 .product-heading h1 {line-height:.99;letter-spacing:-.055em}
 #gallery-caption {position:absolute;left:12px;bottom:12px;background:var(--paper);border:1px solid var(--line,#bdc7ca);padding:5px 9px;font-size:.78rem}
 .thumbs {grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -1647,3 +1636,26 @@ body:has(dialog[open]) {
 .routine-facts dt {font-size:.75rem;color:var(--ocean);margin-bottom:2px}
 .routine-facts dd {margin:0;font-size:.9375rem}
 @media(max-width:650px){.routine-facts {margin:12px 0 16px;padding:8px 0}.thumb span {font-size:.71rem;overflow-wrap:anywhere}}
+
+.home-ritual {display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);grid-template-rows:1fr auto;column-gap:clamp(24px,6vw,100px);align-items:end;background:#efe7e2;color:#392e3a}
+.touch-photo {grid-column:1;grid-row:1/3}
+.touch-photo img {width:100%;aspect-ratio:1.7;object-fit:cover}
+.home-ritual>div {grid-column:2;align-self:end}
+.home-ritual .text-link {grid-column:2;justify-self:start;margin:16px 0 0;color:inherit}
+@media(min-width:651px){
+  .hero {height:clamp(470px,52vw,900px);min-height:0;background:#e7e9ec;display:grid;grid-template-columns:min(46vw,790px) minmax(0,1fr);align-items:center}
+  .hero-image {position:relative;inset:auto;width:100%;height:100%}
+  .hero-image img {object-position:50% 45%}
+  .hero-copy {margin:0 auto;width:76%;max-width:600px}
+  .hero h1 {font-size:clamp(88px,9.5vw,172px)}
+  .hero .expand-photo {left:clamp(12px,2vw,36px);right:auto;bottom:clamp(12px,2vw,36px)}
+}
+@media(max-width:650px){
+  .hero {background:#e7e9ec}
+  .hero-image {height:clamp(330px,108vw,700px)}
+  .hero-image img {object-position:50% 43%}
+  .hero .expand-photo {top:calc(clamp(330px,108vw,700px) - 54px)}
+  .home-ritual {grid-template-columns:1fr;grid-template-rows:auto auto auto;gap:0}
+  .touch-photo {grid-area:auto;margin-bottom:20px}
+  .home-ritual>div,.home-ritual .text-link {grid-column:1}
+}

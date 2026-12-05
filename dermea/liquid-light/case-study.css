@@ -133,19 +133,6 @@ figcaption span {color:var(--mineral)}
 }
 @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
 
-/* The left edge of the photograph is the title field on wide screens. */
-.cover {position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(500px,48vw,750px);background:#142337;color:var(--pearl)}
-.cover-plate {position:absolute;inset:0;z-index:-1}
-.cover-image {height:100%;object-fit:cover;object-position:50% 54%}
-.cover-copy {padding:clamp(40px,4.4vw,78px) var(--pad);width:55%}
-.signature {width:clamp(108px,10vw,155px);margin-bottom:28px}
-.cover .eyebrow {color:#dce3e9}
-.cover h1 {font-size:clamp(75px,7.8vw,141px);margin:clamp(20px,2vw,34px) 0 22px;line-height:.93;letter-spacing:-.058em}
-.cover h1 span,.cover h1 i {display:block;white-space:nowrap}
-.cover h1 i {margin:.03em 0 0 .20em}
-.cover-intro {max-width:30ch;font-size:clamp(16px,1.16vw,19px);line-height:1.5}
-.cover-link {display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:7px;font-size:14px}
-.cover-copy::before {content:"";position:absolute;z-index:-1;inset:0 45% 0 0;background:linear-gradient(90deg,#111e2fba 12%,#111e2f55 73%,transparent)}
 .studies {grid-template-columns:minmax(152px,.25fr) minmax(0,1fr)}
 .study-option a {padding:clamp(14px,1.5vw,24px)}
 .study-option strong {font-style:normal}
@@ -162,30 +149,85 @@ figcaption span {color:var(--mineral)}
 .spread {padding:0;background:transparent}
 .spread img {box-shadow:none}
 .letter {padding:clamp(12px,2.5vw,40px);background:#d8d5db}
-@media(min-width:651px) and (max-width:900px){
-  .cover-copy {width:58%}
-  .cover-copy::before {inset:0 40% 0 0;background:linear-gradient(90deg,#111e2fe0 35%,#111e2f99 74%,transparent)}
-  .cover h1 {font-size:clamp(67px,8.9vw,83px)}
-}
 @media(max-width:650px){
-  .cover {grid-template-columns:minmax(0,1fr) auto;grid-template-rows:56px auto clamp(124px,37vw,220px) auto;min-height:0;align-items:start}
-  .cover-plate {position:relative;grid-area:1/1/4/-1;align-self:stretch;overflow:hidden}
-  .cover-image {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:74% 62%}
-  .cover-plate::after {content:"";position:absolute;inset:0;background:linear-gradient(180deg,#101c2d80 0%,#101c2d73 13%,transparent 24%),linear-gradient(90deg,#101c2db0 8%,#101c2d9f 52%,#101c2d99 59%,transparent 68%)}
-  .cover-copy {display:contents}
-  .cover-copy::before {display:none}
-  .signature {grid-area:1/1/2/2;align-self:center;width:84px;margin:0 0 0 var(--pad)}
-  .cover .eyebrow {grid-area:1/2/2/3;align-self:center;margin-right:var(--pad);font-size:10px;letter-spacing:.075em}
-  .cover h1 {grid-area:2/1/3/-1;font-size:clamp(39px,11.6vw,74px);margin:4px var(--pad) 0;line-height:.96}
-  .cover h1 i {margin:.02em 0 0 .15em}
-  .cover-notes {grid-area:4/1/5/-1;align-self:stretch;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--pad);background:#162638}
-  .cover-intro {max-width:37ch;font-size:14px;line-height:1.45}
-  .cover-link {flex-shrink:0;margin:0;font-size:12px}
   .pack-photo {aspect-ratio:4/5}
   .studies,.campaign-pair {grid-template-columns:1fr}
   .study-option a {padding:10px 6px}
   .optical-pair {grid-template-columns:1.45fr 1fr}
   .optical-pair img {min-height:120px}
 }
-
-@media(max-width:360px){.identity-label {display:none}}
+/* Case cover uses the proportions of a facing-page beauty editorial. */
+.cover {
+  --cover-ink:#392e3a;
+  background:#f1eae6;
+  color:var(--cover-ink);
+  display:grid;
+  grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+  gap:clamp(24px,4.5vw,88px);
+  padding:clamp(24px,2.7vw,50px) var(--pad);
+  border-block:1px solid #cec2c0;
+}
+.cover-copy {display:flex;flex-direction:column;min-width:0;justify-content:space-between;gap:28px}
+.cover-imprint {display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid #b7a6a8;padding-bottom:18px}
+.signature {width:clamp(110px,11.2vw,198px)}
+.cover-imprint .eyebrow {font-size:11px;line-height:1.5;letter-spacing:.10em}
+.cover h1 {font:400 clamp(92px,11.25vw,210px)/.80 var(--serif);letter-spacing:-.073em}
+.cover h1 em {display:inline-block;font-size:.44em;vertical-align:.40em;letter-spacing:-.045em;margin-left:-.2em}
+.cover h1 span {display:block;font-style:italic;margin:.05em 0 0 .36em;letter-spacing:-.079em}
+.cover-detail {display:flex;gap:clamp(18px,2.1vw,40px);align-items:center}
+.contact-print {width:32%;max-width:200px;aspect-ratio:1.22;object-fit:cover;object-position:65% 55%}
+.cover-product {font:400 clamp(22px,2.2vw,40px)/1.03 var(--serif);letter-spacing:-.035em}
+.cover-size {font-size:13px;margin-top:7px}
+.cover-link {display:inline-flex;align-items:center;gap:.75em;min-height:44px;font-size:13px}
+.cover-plate {align-self:center;aspect-ratio:.91;overflow:hidden;background:#e5d9dc}
+.cover-image {width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.brief {padding-block:clamp(32px,3.5vw,64px)}
+.package {background:#eee8e3}
+.pack-pair {grid-template-columns:1.1fr 1fr;align-items:center}
+.pack-photo {height:clamp(400px,44vw,720px);object-position:50% 55%}
+.flat {height:clamp(320px,31vw,540px);background:#f7f4f0}
+.campaign {background:#efe7e7}
+.letter {background:#e0d1d1}
+@media(min-width:651px) {
+  .studies {display:block}
+  .study-controls {display:flex;gap:clamp(20px,4.5vw,82px);border-bottom:1px solid var(--line);margin-bottom:20px}
+  .study-option,.study-option:last-child {border:0}
+  .study-option a {padding:8px 0 10px;border:0;border-bottom:2px solid transparent}
+  .study-option a[aria-current] {border-color:var(--ink);background:transparent}
+  .study-option a:hover {background:transparent;color:#674550}
+  .study-option a span {display:flex;align-items:baseline;gap:12px}
+  .study-option strong {font-size:clamp(26px,2.5vw,40px)}
+  .optical-pair img {height:clamp(230px,24vw,400px);aspect-ratio:auto}
+  .optical-pair {grid-template-columns:1.7fr 1fr}
+  .optical-pair svg {max-height:clamp(220px,22vw,360px)}
+}
+@media(min-width:651px) and (max-width:900px){
+  .cover {gap:24px}
+  .cover-imprint {align-items:start;gap:12px}
+  .cover-imprint .eyebrow {font-size:10px}
+  .study-option a span {display:block}
+  .study-option small {display:block;margin-top:5px}
+}
+@media(max-width:650px){
+  .cover {grid-template-columns:1fr;gap:0;padding:16px var(--pad) 12px}
+  .cover-copy {display:contents}
+  .cover-imprint {grid-row:1;border:0;padding:0}
+  .signature {width:94px}
+  .cover-imprint .eyebrow {font-size:10px;text-align:right}
+  .cover h1 {grid-row:2;margin:19px 0 16px;white-space:nowrap;font-size:clamp(46px,13.2vw,85px);line-height:.93}
+  .cover h1 span {display:inline;margin:0 0 0 .08em}
+  .cover h1 em {font-size:.53em;vertical-align:.23em;margin:0 .12em 0 .02em}
+  .cover-plate {grid-row:3;aspect-ratio:.92}
+  .cover-detail {grid-row:4;display:block}
+  .contact-print {display:none}
+  .cover-detail>div {display:grid;align-items:center;grid-template-columns:1fr auto;column-gap:12px;padding-top:10px}
+  .cover-product {grid-row:1;font-size:clamp(17px,4.4vw,26px)}
+  .cover-product br {display:none}
+  .cover-product br::after {content:" "}
+  .cover-size {grid-row:2;margin:2px 0 0;font-size:12px}
+  .cover-link {grid-row:1/3;grid-column:2;font-size:12px}
+  .brief {padding-block:24px}
+  .pack-pair {grid-template-columns:1fr}
+  .pack-photo {height:auto}
+  .flat {height:300px}
+}
