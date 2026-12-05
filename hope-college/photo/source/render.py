@@ -11,7 +11,7 @@ ASSETS = HERE.parent / 'assets'
 SRGB = ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB'))
 PROFILE = SRGB.tobytes()
 CAMPUS_CREDIT = 'Graves Hall at Hope College, MSwierenga, 2023. CC BY-SA 4.0. Color correction and crops for Room to Learn. https://creativecommons.org/licenses/by-sa/4.0/'
-STUDIO_CREDIT = 'Room to Learn. AI-generated illustrative scene of a printmaking session. Fictional person and studio.'
+STUDIO_CREDIT = 'Anna Atkins. Ferns. Specimen of Cyanotype, 1840s. National Gallery of Art, R. K. Mellon Family Foundation, 2007.15.1. Public domain. Cropped for Room to Learn.'
 # Channel anchors are input/output pairs on the 8-bit scale.
 GRADES = {
     'graves': {
@@ -21,11 +21,11 @@ GRADES = {
         'local': [(0,0),(55,66),(123,143),(200,208),(255,255)],
         'center': (.53,.50), 'radii': (.38,.29)},
     'studio': {
-        'tone': [(0,4),(40,43),(92,101),(155,162),(212,215),(255,249)],
-        'red': [(0,1),(120,124),(205,208),(255,254)],
-        'blue': [(0,2),(120,118),(205,202),(255,251)],
-        'local': [(0,0),(45,55),(105,129),(194,209),(255,255)],
-        'center': (.63,.46),'radii': (.33,.53)}
+        'tone': [(0,0),(40,39),(92,94),(155,160),(212,216),(255,255)],
+        'red': [(0,0),(120,120),(205,206),(255,255)],
+        'blue': [(0,0),(120,120),(205,205),(255,255)],
+        'local': [(0,0),(45,47),(105,109),(194,198),(255,255)],
+        'center': (.34,.48),'radii': (.23,.36)}
 }
 
 def source(name):
@@ -84,9 +84,9 @@ def run():
     studio = source('studio-source.jpg')
     _,_,_,graded = treatment(studio,'studio')
     for name,im in [('before',studio),('after',graded)]:
-        export(plate(im,(0,0,1536,1024),(900,600)),f'studio-{name}.webp',84,STUDIO_CREDIT)
-    export(plate(graded,(460,0,1279,1024),(720,900)),'studio-tall.webp',83,STUDIO_CREDIT)
-    export(graded.resize((1200,800),Image.Resampling.LANCZOS),'studio-wide.jpg',86,STUDIO_CREDIT)
+        export(plate(im,(0,680,2795,2544),(900,600)),f'studio-{name}.webp',84,STUDIO_CREDIT)
+    export(plate(graded,(0,50,2795,3544),(720,900)),'studio-tall.webp',83,STUDIO_CREDIT)
+    export(plate(graded,(0,510,2795,2373),(1200,800)),'studio-wide.jpg',86,STUDIO_CREDIT)
     export(graded,'studio-print.jpg',93,STUDIO_CREDIT,300)
 
 def write_specifications():
@@ -104,7 +104,7 @@ def write_specifications():
                 if file.name.startswith('campus'):
                     credit='Graves Hall / MSwierenga CC BY-SA 4.0'
                 elif file.name.startswith('studio'):
-                    credit='Fictional illustration / AI-generated'
+                    credit='Anna Atkins / National Gallery of Art / public-domain detail'
                 writer.writerow([file.name,credit,im.width,im.height,name,placement,sha256(file.read_bytes()).hexdigest()])
 
 if __name__ == '__main__':

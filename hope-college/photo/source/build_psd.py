@@ -74,11 +74,11 @@ def add_curve(doc, name, channels, mask=None):
 def study(key, filename, credit):
     original = source(filename);original.thumbnail((900,900),Image.Resampling.LANCZOS)
     doc = PSDImage.new('RGB',original.size,color=(255,255,255));metadata(doc,credit)
-    embed(doc,original,'Source | '+('Graves Hall | MSwierenga' if key=='graves' else 'Studio | fictional AI illustration'),key+'-ungraded')
+    embed(doc,original,'Source | '+('Graves Hall | MSwierenga' if key=='graves' else 'Ferns | Anna Atkins, NGA'),key+'-ungraded')
     grade = GRADES[key]
     add_curve(doc,'Color | red and blue channels',{1:grade['red'],3:grade['blue']})
     add_curve(doc,'Tone | global midtones',{0:grade['tone']})
-    add_curve(doc,'Local lift | entrance' if key=='graves' else 'Local lift | hands and face',{0:grade['local']},mask_image(original.size,grade['center'],grade['radii']))
+    add_curve(doc,'Local lift | entrance' if key=='graves' else 'Local lift | fine leaflets',{0:grade['local']},mask_image(original.size,grade['center'],grade['radii']))
     doc.save(HERE/(key+'-study.psd'))
 
 
@@ -86,9 +86,9 @@ def diptych():
     doc=PSDImage.new('RGB',(1080,600),color=(251,250,246));metadata(doc,CAMPUS_CREDIT+' | '+STUDIO_CREDIT)
     PixelLayer.frompil(Image.new('RGB',doc.size,'#fbfaf6'),doc,name='Paper | warm white',compression=Compression.ZIP)
     campus=ImageOps.fit(Image.open(ASSETS/'campus-wide.jpg'),(645,540),Image.Resampling.LANCZOS,centering=(.53,.5))
-    studio=ImageOps.fit(Image.open(ASSETS/'studio-wide.jpg'),(367,500),Image.Resampling.LANCZOS,centering=(.68,.50))
+    studio=ImageOps.fit(Image.open(ASSETS/'studio-tall.webp'),(367,500),Image.Resampling.LANCZOS)
     embed(doc,campus,'Graves Hall | MSwierenga, CC BY-SA 4.0','diptych-campus',top=20,left=15)
-    embed(doc,studio,'Studio | fictional AI illustration','diptych-studio',top=64,left=692)
+    embed(doc,studio,'Ferns | Anna Atkins, NGA','diptych-studio',top=64,left=692)
     PixelLayer.frompil(Image.new('RGB',(4,544),'#f46a1f'),doc,name='Spine | Hope Orange',top=32,left=673,compression=Compression.ZIP)
     doc.save(HERE/'editorial-diptych.psd')
     merged = PSDImage.open(HERE/'editorial-diptych.psd').topil().convert('RGB')

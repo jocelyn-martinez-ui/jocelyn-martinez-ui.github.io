@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc"><title id="title">Look again</title><desc id="desc">Look again. Three tightly cropped details show the rack, the block and the hand. A line of copy describes the next impression.</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="63" y="845" width="306" height="295"/></clipPath><clipPath id="clip-1"><rect x="388" y="845" width="306" height="295"/></clipPath><clipPath id="clip-2"><rect x="713" y="845" width="306" height="295"/></clipPath></defs>
-<rect x="0" y="0" width="1080" height="1350" fill="#F46A1F"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc"><title id="title">Look again</title><desc id="desc">Three details from the cyanotype isolate a branching stem, a cluster of leaflets and the handwritten label. Anna Atkins, Ferns. Specimen of Cyanotype, 1840s. National Gallery of Art, R. K. Mellon Family Foundation, 2007.15.1. Public domain. https://www.nga.gov/artworks/136477-ferns-specimen-cyanotype</desc><defs><style>@font-face{font-family:"Bodoni Moda";src:url("../fonts/BodoniModa-Regular.ttf")}@font-face{font-family:"Bodoni Moda";font-style:italic;src:url("../fonts/BodoniModa-Italic.ttf")}@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-Regular.ttf")}@font-face{font-family:"DM Sans";font-weight:500;src:url("../fonts/DMSans-Medium.ttf")}</style><clipPath id="clip-0"><rect x="63" y="832" width="306" height="300"/></clipPath><clipPath id="clip-1"><rect x="388" y="832" width="306" height="300"/></clipPath><clipPath id="clip-2"><rect x="713" y="832" width="306" height="300"/></clipPath></defs>
+<rect x="0" y="0" width="1080" height="1350" fill="#F7F3E8"/>
 <text x="61" y="76" font-family="DM Sans" font-style="normal" font-weight="500" font-size="27" fill="#002244" text-anchor="start">ROOM TO LEARN</text>
-<text x="1018" y="76" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="22" fill="#002244" text-anchor="end">THE WORKBENCH</text>
+<text x="1018" y="76" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="22" fill="#002244" text-anchor="end">A FIELD GUIDE</text>
 <rect x="61" y="103" width="958" height="2" fill="#002244"/>
-<text x="54" y="373" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="185" fill="#002244" text-anchor="start">Look</text>
-<text x="50" y="565" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="200" fill="#002244" text-anchor="start">again.</text>
-<text x="64" y="670" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="42" fill="#002244" text-anchor="start">An uneven edge can teach you where</text>
-<text x="64" y="727" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="42" fill="#002244" text-anchor="start">to press on the next impression.</text>
-<g clip-path="url(#clip-0)"><image x="-226.701" y="721.867" width="1229.726" height="820.100" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
-<text x="63" y="1186" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="28" fill="#002244" text-anchor="start">The rack</text>
-<g clip-path="url(#clip-1)"><image x="208.974" y="377.425" width="1229.726" height="820.100" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
-<text x="388" y="1186" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="28" fill="#002244" text-anchor="start">The cut</text>
-<g clip-path="url(#clip-2)"><image x="165.056" y="328.219" width="1229.726" height="820.100" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
-<text x="713" y="1186" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="28" fill="#002244" text-anchor="start">The hand</text>
+<text x="54" y="348" font-family="Bodoni Moda" font-style="normal" font-weight="normal" font-size="185" fill="#002244" text-anchor="start">Look</text>
+<text x="50" y="540" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="200" fill="#002244" text-anchor="start">again.</text>
+<text x="64" y="652" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="41" fill="#002244" text-anchor="start">Follow a stem. Count the leaflets.</text>
+<text x="64" y="713" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="41" fill="#002244" text-anchor="start">Find the name written in the margin.</text>
+<g clip-path="url(#clip-0)"><image x="-229.842" y="77.831" width="948.600" height="1221.850" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="63" y="1180" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="29" fill="#002244" text-anchor="start">The stem</text>
+<g clip-path="url(#clip-1)"><image x="-75.896" y="606.774" width="856.800" height="1103.607" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="388" y="1180" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="29" fill="#002244" text-anchor="start">The leaflets</text>
+<g clip-path="url(#clip-2)"><image x="-21.400" y="-208.094" width="1040.400" height="1340.094" preserveAspectRatio="none" xlink:href="../images/studio.jpg"/></g>
+<text x="713" y="1180" font-family="Bodoni Moda" font-style="italic" font-weight="normal" font-size="29" fill="#002244" text-anchor="start">The label</text>
 <rect x="63" y="1253" width="956" height="2" fill="#002244"/>
-<text x="63" y="1311" font-family="DM Sans" font-style="normal" font-weight="500" font-size="20" fill="#002244" text-anchor="start">ROOM TO LEARN</text>
+<text x="63" y="1311" font-family="DM Sans" font-style="normal" font-weight="500" font-size="20" fill="#002244" text-anchor="start">ANNA ATKINS   /   FERN STUDIES</text>
 <text x="1018" y="1311" font-family="DM Sans" font-style="normal" font-weight="normal" font-size="21" fill="#002244" text-anchor="end">03 / 04</text>
 </svg>

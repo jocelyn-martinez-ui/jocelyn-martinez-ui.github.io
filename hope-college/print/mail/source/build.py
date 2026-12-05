@@ -85,15 +85,15 @@ def artwork():
     out=[]
     n=Page('envelope-front','Outer envelope · face',684,297)
     n.rect(-9,-9,242,270,'navy')
-    n.lab(22,29,'THE STUDIO LETTER',7.2,'paper')
+    n.lab(22,29,'THE COLLECTION LETTER',7.2,'paper')
     n.line(22,43,190,'paper',.5)
     n.text(20,108,'A letter',45,'roman','paper')
     n.text(20,153,'from the',45,'roman','paper')
-    n.text(19,203,'studio.',52,'italic','orange')
+    n.text(19,203,'gallery.',49,'italic','orange')
     n.lab(22,239,'ROOM TO LEARN',6.7,'paper')
     n.lab(267,33,'Scholarship correspondence',7.2)
     n.lab(267,47,'Holland, Michigan',7,'gray')
-    n.text(339,148,'A friend of the studio',15,'roman','ink')
+    n.text(339,148,'A friend of Hope',15,'roman','ink')
     n.text(339,166,'Sample address panel',10,'sans','gray')
     n.text(339,181,'Holland, Michigan',10,'sans','gray')
     n.text(267,237,'Independent portfolio specimen',8,'sans','gray')
@@ -103,7 +103,7 @@ def artwork():
     n.text(342,132,'Room to Learn.',55,'italic','paper',align='center')
     n.lab(342,161,'SCHOLARSHIP CORRESPONDENCE',8.4,'orange',align='center')
     n.line(59,231,566,'paper',.5)
-    n.text(59,252,'The Studio Letter',11,'roman','paper')
+    n.text(59,252,'The Collection Letter',11,'roman','paper')
     n.text(625,252,'Holland, Michigan',11,'roman','paper',align='right')
     out.append(n)
     n=Page('studio-letter','Scholarship appeal letter',612,792)
@@ -111,19 +111,21 @@ def artwork():
     n.lab(570,29,'ANNUAL SCHOLARSHIP APPEAL',7.5,align='right')
     n.text(570,44,'Holland, Michigan',9.5,'roman','gray',align='right')
     n.line(40,57,532)
-    n.lab(40,90,'A LETTER FROM THE PRINT STUDIO')
+    n.lab(40,90,'A LETTER FROM THE COLLECTION')
     n.text(37,150,'Room for a',49)
-    n.text(37,201,'second try.',52,'italic','rust')
+    n.text(37,201,'closer look.',52,'italic','rust')
     n.photo('press-letter',327,72,245,166)
     n.line(40,259,532)
     n.lab(40,287,'IN THE MARGIN',7.1)
     n.photo('press-tool',40,303,108,89)
-    n.paragraph(40,408,'Ink on a brayer. A new sheet on the worktable.',9.3,12.5,111,'italic','gray')
-    n.text(40,457,'Studio illustration',7.5,'sans','gray')
+    n.paragraph(40,408,'A fern recorded in light on a blue sheet of paper.',9.3,12.5,111,'italic','gray')
+    n.text(40,457,'Anna Atkins, 1840s',7.5,'sans','gray')
+    n.text(40,469,'National Gallery of Art',7.5,'sans','gray')
+    n.text(40,481,'2007.15.1  /  detail',7.5,'sans','gray')
     n.text(177,295,'Dear friend,',15,'roman')
     by=326
     for paragraph in [
-        'Imagine lifting a sheet from a printing block. One edge has taken the ink beautifully. The other is almost bare. The work gets interesting just when it asks you to begin again.',
+        'Look at the fern at the top of this letter. One frond branches into dozens of leaflets. In the 1840s, Anna Atkins used light to record those shapes on paper. What did you notice the second time you looked?',
         'A college education is full of moments like that. A student stays to ask a question, tries a different approach, or returns to a class that has opened up something new.',
         'A scholarship helps a family meet the cost of that education. Would you consider a gift to the Hope Fund so another student can find a place at the table?',
         'If this letter brings one of your own classrooms to mind, keep that memory close. It is a good place to begin.'
@@ -134,8 +136,8 @@ def artwork():
     n.line(40,716,532)
     n.lab(40,738,'ENCLOSED',7.1)
     n.text(177,738,'A response slip with the scholarship giving preview.',11.2)
-    n.text(40,767,'Independent portfolio edition  /  Illustrative studio scene',7.5,'sans','gray')
-    n.text(572,767,'The Studio Letter',8,'italic','gray',align='right')
+    n.text(40,767,'Independent portfolio edition  /  Anna Atkins, National Gallery of Art',7.5,'sans','gray')
+    n.text(572,767,'The Collection Letter',8,'italic','gray',align='right')
     assert by+24<705,by
     out.append(n)
     n=Page('reply-front','Response slip · front',594,252)
@@ -153,7 +155,7 @@ def artwork():
     n.text(570,223,'Turn over for the giving preview',10.1,'sans',align='right')
     out.append(n)
     n=Page('reply-back','Response slip · reverse',594,252)
-    n.lab(22,28,'THE STUDIO LETTER',7.3)
+    n.lab(22,28,'THE COLLECTION LETTER',7.3)
     n.lab(570,28,'A GIVING GUIDE',7.3,align='right')
     n.line(22,41,548)
     n.text(21,85,'Choose your next step.',28)
@@ -185,11 +187,11 @@ def artwork():
     n.line(23,42,350)
     n.text(22,85,'Dear friend,',24,'italic')
     y=n.paragraph(23,119,'Thank you for making a scholarship part of your giving. A gift like yours helps a student meet the cost of a semester and return to the work they have begun.',13.4,18.2,347)
-    y=n.paragraph(23,y+12,'We hope you think of this studio, and of the rooms that shaped your own curiosity.',13.4,18.2,347)
+    y=n.paragraph(23,y+12,'We hope the fern on this card brings to mind a class that changed the way you look at the world.',13.4,18.2,347)
     n.text(23,y+17,'Room to Learn',16,'italic')
     n.line(23,261,350)
     n.text(23,282,'Portfolio stewardship specimen',7.4,'sans','gray')
-    n.text(372,282,'Front  /  Studio illustration',7.4,'sans','gray',align='right')
+    n.text(372,282,'Front  /  Anna Atkins, NGA 2007.15.1',7.4,'sans','gray',align='right')
     out.append(n)
     n=Page('studio-poster','Scholarship poster',792,1224)
     n.rect(-9,-9,810,1242,'navy')
@@ -203,7 +205,7 @@ def artwork():
     n.lab(40,630,'ANNUAL SCHOLARSHIP APPEAL',9,'orange')
     n.text(33,766,'Leave',155,'roman','paper')
     n.text(31,912,'room.',172,'italic','orange')
-    n.paragraph(445,758,'For the question after class. For a second impression at the press. For someone still finding their way.',22.5,27.8,284,'roman','paper')
+    n.paragraph(445,758,'For the question after class. For a closer look at a specimen. For someone still finding their way.',22.5,27.8,284,'roman','paper')
     n.line(40,957,712,'paper')
     n.text(40,1010,'Make a place for a student.',33,'roman','paper')
     n.paragraph(42,1048,'Explore a scholarship gift through the Room to Learn giving prototype.',16,21,462,'sans','paper')
@@ -218,7 +220,7 @@ def artwork():
 
 CROPS = {
     'press-letter': ('studio-print.jpg', (0.42,0.47), (245,166), False),
-    'press-tool': ('studio-print.jpg', (0.46,0.86), (108,89), True),
+    'press-tool': ('studio-print.jpg', (.45,.50), (108,89), False),
     'press-card': ('studio-print.jpg', (0.62,0.43), (236,324), False),
     'graves-poster': ('campus-print.jpg', (0.53,0.58), (810,487), True),
 }
@@ -231,7 +233,7 @@ def make_links():
         # Preserve native pixels when the intended 300-ppi crop would require enlargement.
         ar=pt[0]/pt[1]; iw,ih=im.size
         if title=='press-tool':
-            im=im.crop((460,642,1000,1008));center=(.55,.54);iw,ih=im.size
+            im=im.crop((iw*.49,ih*.22,iw*.83,ih*.46));iw,ih=im.size
         max_w=min(iw,ih*ar)
         pw=round(min(pt[0]*300/72,max_w));ph=round(pw/ar)
         view=ImageOps.fit(im,(pw,ph),method=Image.Resampling.LANCZOS,centering=center)
@@ -268,11 +270,11 @@ def cmyk_images(tmp):
         cmyk=ImageCms.profileToProfile(rgb_im,rgb,target,renderingIntent=1,outputMode='CMYK',flags=0x2000)
         # The review PDF places these converted samples as DeviceCMYK. One general proof profile
         # is documented in the handoff, so no repeated ICC chunks travel in the four JPEGs.
-        cmyk.save(tmp/(name+'.jpg'),quality=95,subsampling=0,optimize=True)
+        cmyk.save(tmp/(name+'.jpg'),quality=88,subsampling=0,optimize=True)
 
 def pdf_proof(pages,tmp):
     c=canvas.Canvas(str(OUT/'studio-edition.pdf'),pageCompression=1,invariant=1,initialFontName='sans')
-    c.setTitle('Room to Learn | The Studio Letter')
+    c.setTitle('Room to Learn | The Collection Letter')
     c.setAuthor('Jocelyn Martinez | independent portfolio edition')
     def ink(k):
         c.setFillColor(CMYKColor(*(v/100 for v in COLORS[k][0])))
