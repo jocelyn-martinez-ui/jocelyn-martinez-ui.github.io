@@ -73,9 +73,8 @@ document.addEventListener('click', event => {
   const photo = event.target.closest('[data-photo]');
   if (photo) {
     const full = document.getElementById('photo-full');
-    const mobilePortrait = photo.closest('.hero') && window.matchMedia('(max-width:650px)').matches;
-    full.src = 'assets/' + (mobilePortrait ? 'portrait' : photo.dataset.photo) + '.webp';
-    const caption = mobilePortrait ? 'Liquid Light. The concentrate beneath a curling sheet of glass.' : photo.dataset.caption;
+    full.src = 'assets/' + photo.dataset.photo + '.webp';
+    const caption = photo.dataset.caption;
     full.alt = caption;
     document.getElementById('photo-caption').textContent = caption;
     openDialog('photo-dialog');
@@ -149,6 +148,7 @@ if (document.body.dataset.page === 'product') {
       image.srcset = button.dataset.srcset;
       image.src = 'assets/' + button.dataset.gallery + '.webp';
       image.alt = button.dataset.alt;
+      document.getElementById('gallery-caption').textContent = button.textContent.trim();
       const zoom = image.parentElement.querySelector('[data-photo]');
       zoom.dataset.photo = button.dataset.gallery;
       zoom.dataset.caption = button.dataset.alt;

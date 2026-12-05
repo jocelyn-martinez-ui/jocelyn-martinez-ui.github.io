@@ -40,19 +40,9 @@ img {display:block;width:100%;height:auto}
 .mast nav a,.contents a,footer>a:last-child {font-size:14px}
 .mast nav a {gap:5px}
 .mast nav a:first-child {text-decoration:none}
-.cover {position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(500px,47vw,710px);background:#e3e9ee}
-.cover-plate {position:absolute;inset:0 0 0 45%;display:block}
-.cover-image {height:100%;object-fit:cover;object-position:50% 72%}
 .arrow {width:.82em;height:.82em;display:inline-block;vertical-align:baseline}
-.cover-copy {padding:clamp(38px,4.2vw,70px) var(--pad);width:max-content;max-width:45%}
-.signature {width:clamp(104px,10vw,162px);margin-bottom:clamp(22px,2.4vw,42px)}
 .eyebrow {font:600 12px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em}
 .cover h1,.section-head h2,.store-link {font:400 clamp(62px,6vw,104px)/.96 var(--serif);letter-spacing:-.065em}
-.cover h1 {font-size:clamp(88px,9.1vw,164px);margin:clamp(14px,1.5vw,26px) 0}
-.cover h1 span,.cover h1 i {display:block}
-.cover h1 i {margin-left:.32em}
-.cover-intro {max-width:34ch;font-size:clamp(16px,1.22vw,20px);line-height:1.45}
-.cover-link {display:inline-flex;align-items:center;gap:12px;margin-top:12px;min-height:44px;font-size:14px}
 .brief {display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:clamp(28px,5vw,92px);padding-block:clamp(26px,3vw,48px)}
 .brief .eyebrow {margin-bottom:8px}
 .brief p {max-width:49ch}
@@ -70,11 +60,9 @@ img {display:block;width:100%;height:auto}
 .study-option a {padding:clamp(10px,1.3vw,24px) 10px;display:flex;align-items:center;gap:1.2vw;text-decoration:none;border-left:3px solid transparent}
 .study-option a[aria-current] {background:#e4eaf0;border-left-color:var(--ink)}
 .study-option a:hover {background:#e8edf0}
-.study-option img {width:clamp(52px,5.8vw,100px)}
 .study-option strong {display:block;font:italic clamp(28px,2.5vw,44px)/1 var(--serif);letter-spacing:-.055em}
 .study-option small {font-size:13px}
 .plates figure {background:#172a3a;color:var(--pearl)}
-.plates figure>img {aspect-ratio:2.4;object-fit:cover}
 .plates figcaption {padding:12px 20px;display:flex;align-items:baseline;gap:16px;font-size:14px}
 .plates figcaption i {font:italic 28px/1.1 var(--serif);letter-spacing:-.05em}
 .afterlinks {margin-top:18px;font-size:14px}
@@ -107,8 +95,6 @@ figcaption span {color:var(--mineral)}
 .proof-note h3 {font-size:16px;font-weight:600}
 .store-link {display:inline-flex;gap:.3em;align-items:baseline;font-size:clamp(34px,4vw,68px);margin-top:clamp(28px,3vw,52px)}
 @media(max-width:850px) {
-  .cover-copy {max-width:47%}
-  .cover-plate {left:47%}
   .brief {gap:24px}
   .studies {grid-template-columns:minmax(162px,.35fr) minmax(0,1fr);gap:18px}
   .study-option a {padding:16px 6px}
@@ -117,18 +103,6 @@ figcaption span {color:var(--mineral)}
 @media(max-width:650px) {
   .mast,footer {min-height:55px}
   .mast nav a:first-child {display:none}
-  .cover {display:flex;min-height:0;flex-direction:column;align-items:stretch}
-  .cover-plate {position:static}
-  .cover-image {position:static;height:auto;aspect-ratio:1.93;object-position:72% 48%;z-index:auto}
-  .cover-copy {padding:22px var(--pad) 16px;max-width:none;width:auto;background:#e4eaf0;display:grid;grid-template-columns:1fr auto;align-items:center}
-  .signature {width:94px;margin:0}
-  .cover .eyebrow {font-size:10px;letter-spacing:.07em;text-align:right}
-  .cover h1,.cover-intro,.cover-link {grid-column:1/-1}
-  .cover h1 {font-size:clamp(42px,12.3vw,76px);line-height:1.04;margin:14px 0 7px}
-  .cover h1 span,.cover h1 i {display:inline-block}
-  .cover h1 i {margin-left:.1em}
-  .cover-intro {font-size:16px;max-width:38ch}
-  .cover-link {justify-self:start;margin:3px 0 0}
   .brief {grid-template-columns:1fr;gap:16px;padding-block:22px}
   .brief>div {display:grid;grid-template-columns:minmax(78px,.36fr) 1fr;gap:12px}
   .brief .eyebrow {font-size:10.5px;line-height:1.4;margin-top:3px}
@@ -144,10 +118,8 @@ figcaption span {color:var(--mineral)}
   .study-option:last-child {border-bottom:0}
   .study-option a {height:100%;flex-direction:column;gap:4px;align-items:start;padding:8px;border-left:0;border-bottom:3px solid transparent}
   .study-option a[aria-current] {border-bottom-color:var(--ink)}
-  .study-option img {width:50px;height:32px;object-fit:contain}
   .study-option small {font-size:12px;display:block;line-height:1.25;margin-top:4px}
   .studies {gap:10px}
-  .plates figure>img {aspect-ratio:1.8}
   .plates figcaption {align-items:start;padding:12px;gap:12px}
   .afterlinks {gap:0 20px}
   .pack-pair,.campaign-pair {gap:22px}
@@ -160,3 +132,60 @@ figcaption span {color:var(--mineral)}
   .proof-note p,.files dd {font-size:15px}
 }
 @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+
+/* The left edge of the photograph is the title field on wide screens. */
+.cover {position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(500px,48vw,750px);background:#142337;color:var(--pearl)}
+.cover-plate {position:absolute;inset:0;z-index:-1}
+.cover-image {height:100%;object-fit:cover;object-position:50% 54%}
+.cover-copy {padding:clamp(40px,4.4vw,78px) var(--pad);width:55%}
+.signature {width:clamp(108px,10vw,155px);margin-bottom:28px}
+.cover .eyebrow {color:#dce3e9}
+.cover h1 {font-size:clamp(75px,7.8vw,141px);margin:clamp(20px,2vw,34px) 0 22px;line-height:.93;letter-spacing:-.058em}
+.cover h1 span,.cover h1 i {display:block;white-space:nowrap}
+.cover h1 i {margin:.03em 0 0 .20em}
+.cover-intro {max-width:30ch;font-size:clamp(16px,1.16vw,19px);line-height:1.5}
+.cover-link {display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:7px;font-size:14px}
+.cover-copy::before {content:"";position:absolute;z-index:-1;inset:0 45% 0 0;background:linear-gradient(90deg,#111e2fba 12%,#111e2f55 73%,transparent)}
+.studies {grid-template-columns:minmax(152px,.25fr) minmax(0,1fr)}
+.study-option a {padding:clamp(14px,1.5vw,24px)}
+.study-option strong {font-style:normal}
+.optical-pair {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:stretch;background:#e2e8eb}
+.optical-pair img {height:100%;min-height:0;aspect-ratio:1.66;object-fit:cover}
+.optical-pair svg {width:100%;align-self:center}
+.rim-trace {opacity:0}
+@media(prefers-reduced-motion:no-preference) {
+  .plates figure:not([hidden]) .rim-trace {animation:rim-pass 1.6s ease-in-out 1 both}
+  @keyframes rim-pass {0% {stroke-dasharray:.21 1.2;stroke-dashoffset:.22;opacity:0} 23% {opacity:.95} 75% {opacity:.95} 100% {stroke-dasharray:.21 1.2;stroke-dashoffset:-1;opacity:0}}
+}
+.pack-photo {background:#dbe1e5;object-fit:cover;object-position:50% 52%}
+.campaign-pair {grid-template-columns:minmax(0,1.12fr) minmax(0,.80fr);gap:clamp(30px,6vw,110px);align-items:center}
+.spread {padding:0;background:transparent}
+.spread img {box-shadow:none}
+.letter {padding:clamp(12px,2.5vw,40px);background:#d8d5db}
+@media(min-width:651px) and (max-width:900px){
+  .cover-copy {width:58%}
+  .cover-copy::before {inset:0 40% 0 0;background:linear-gradient(90deg,#111e2fe0 35%,#111e2f99 74%,transparent)}
+  .cover h1 {font-size:clamp(67px,8.9vw,83px)}
+}
+@media(max-width:650px){
+  .cover {grid-template-columns:minmax(0,1fr) auto;grid-template-rows:56px auto clamp(124px,37vw,220px) auto;min-height:0;align-items:start}
+  .cover-plate {position:relative;grid-area:1/1/4/-1;align-self:stretch;overflow:hidden}
+  .cover-image {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:74% 62%}
+  .cover-plate::after {content:"";position:absolute;inset:0;background:linear-gradient(180deg,#101c2d80 0%,#101c2d73 13%,transparent 24%),linear-gradient(90deg,#101c2db0 8%,#101c2d9f 52%,#101c2d99 59%,transparent 68%)}
+  .cover-copy {display:contents}
+  .cover-copy::before {display:none}
+  .signature {grid-area:1/1/2/2;align-self:center;width:84px;margin:0 0 0 var(--pad)}
+  .cover .eyebrow {grid-area:1/2/2/3;align-self:center;margin-right:var(--pad);font-size:10px;letter-spacing:.075em}
+  .cover h1 {grid-area:2/1/3/-1;font-size:clamp(39px,11.6vw,74px);margin:4px var(--pad) 0;line-height:.96}
+  .cover h1 i {margin:.02em 0 0 .15em}
+  .cover-notes {grid-area:4/1/5/-1;align-self:stretch;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--pad);background:#162638}
+  .cover-intro {max-width:37ch;font-size:14px;line-height:1.45}
+  .cover-link {flex-shrink:0;margin:0;font-size:12px}
+  .pack-photo {aspect-ratio:4/5}
+  .studies,.campaign-pair {grid-template-columns:1fr}
+  .study-option a {padding:10px 6px}
+  .optical-pair {grid-template-columns:1.45fr 1fr}
+  .optical-pair img {min-height:120px}
+}
+
+@media(max-width:360px){.identity-label {display:none}}

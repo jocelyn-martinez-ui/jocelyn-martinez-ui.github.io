@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="600" height="600" viewBox="0 0 600 600" role="img"><title>Folding carton — front and mineral side, assembly study</title><defs><clipPath id="front">
+        <rect x="94" y="0" width="41" height="111"/>
+      </clipPath>
+      <clipPath id="over">
+        <rect x="135" y="0" width="41" height="111"/>
+      </clipPath>
+    </defs><rect width="600" height="600" fill="#DBE1E5"/><path d="M130 501 326 515 506 454 353 439Z" fill="#BEC9CF"/><g transform="matrix(4.8 .35 0 3.57 -321.2 73.1)" inkscape:groupmode="layer" inkscape:label="Front face"><rect x="94" y="0" width="41" height="111" fill="#F6F3EF"/><g id="Front-panel" inkscape:groupmode="layer" inkscape:label="Front panel" aria-label="Front panel">
+        <g aria-label="DERMÉA" fill="#20384B" transform="translate(97.8 8.2) scale(0.070338983) scale(.978 1)">
+          <path aria-label="D" d="M1 29H34C58 29 74 42 74 67C74 90 61 108 35 108H1V106C8 106 11 105 11 101V36C11 32 8 31 1 31ZM23 31V106H33C53 106 61 89 61 68C61 44 53 31 34 31Z" transform="translate(1 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(78 0)" fill-rule="evenodd"/>
+          <path aria-label="R" d="M1 29H34C55 29 68 35 68 49C68 61 58 67 44 68C56 70 60 79 64 89C68 99 71 105 79 106L79 108H73C60 108 55 103 50 89L45 77C42 70 39 69 33 69H22V101C22 105 26 106 33 106V108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31ZM22 31V67H32C47 67 56 62 56 49C56 37 49 31 34 31Z" transform="translate(150 0)" fill-rule="evenodd"/>
+          <path aria-label="M" d="M1 29H22L53 91L79 29H99V31C93 31 90 32 90 37V101C90 105 94 106 100 106V108H69V106C76 106 79 105 79 101V36L49 108H47L12 37V91C12 103 14 105 23 106V108H0V106C7 105 10 103 10 91V38C10 33 7 31 1 31Z" transform="translate(228 0)" fill-rule="evenodd"/>
+          <path aria-label="E" d="M1 29H60L62 48H60C57 36 51 31 41 31H22V65H34C42 65 46 62 47 53H49V80H47C46 70 42 67 34 67H22V106H40C54 106 59 99 64 85H66L62 108H1V106C8 106 11 105 11 100V37C11 33 8 31 1 31Z" transform="translate(332 0)" fill-rule="evenodd"/>
+          <path aria-label="acute accent" d="M354 23 C364 18 370 7 382 2 C386 0 389 2 387 5 C382 11 366 15 354 23 Z"/>
+          <path aria-label="A" d="M39 27H42L73 99C75 104 78 106 84 106V108H50V106C58 106 62 104 59 98L51 78H21L15 94C11 104 13 105 22 106V108H0V106C6 105 9 102 13 93ZM22 76H50L36 41Z" transform="translate(391 0)" fill-rule="evenodd"/>
+        </g>
+        <text x="97.8" y="24" font-family="Arial, Liberation Sans, sans-serif" font-size="1.95" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0.22">LIQUID LIGHT</text>
+        <g id="Blind-emboss-separation" inkscape:groupmode="layer" inkscape:label="Blind emboss / front Loop" clip-path="url(#front)">
+          <g transform="translate(95.8 29) scale(.126)">
+            <path d="M18 168 C83 162 120 116 162 75 C191 46 220 41 253 51 C290 63 300 91 281 118 C255 156 208 177 160 170 C107 163 79 157 18 168 Z" fill="none" stroke="#536B79" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 168 C91 160 126 128 166 88 C195 59 228 46 253 51" fill="none" stroke="#536B79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M89 161 C126 158 151 183 201 168 C233 159 261 141 281 118" fill="none" stroke="#536B79" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </g>
+        <text x="97.8" y="78" font-family="Times New Roman, Liberation Serif, serif" font-size="5.55" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.13875">Barrier Restore</text>
+        <text x="97.8" y="84.1" font-family="Times New Roman, Liberation Serif, serif" font-size="5.55" font-style="italic" fill="#20384B" text-anchor="start" letter-spacing="-0.13875">Concentrate</text>
+        <text x="97.8" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="2.15" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">Daily Hydration Serum</text>
+        <path d="M97.8 98.7L131.2 98.7" fill="none" stroke="#314E65" stroke-width="0.16"/>
+        <text x="97.8" y="104.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2.36" font-style="normal" fill="#20384B" text-anchor="start" letter-spacing="0">30 mL  /  1.0 fl oz</text>
+      </g>
+      </g><g transform="matrix(2.3 -.84 0 3.57 16.3 233.75)" inkscape:groupmode="layer" inkscape:label="Mineral side"><rect x="135" y="0" width="41" height="111" fill="#314E65"/><g id="Mineral-panel" inkscape:groupmode="layer" inkscape:label="Mineral panel" aria-label="Mineral panel">
+        <text x="138.7" y="14.2" font-family="Arial, Liberation Sans, sans-serif" font-size="2" font-style="normal" fill="#F4F1F0" text-anchor="start" letter-spacing="0.17">LIQUID LIGHT</text>
+        <g clip-path="url(#over)">
+          <g transform="translate(136.4 34) scale(.135)">
+            <path d="M18 168 C87 158 128 119 178 83 C218 54 256 46 300 49 C263 67 237 98 222 138 C186 156 149 164 106 161" fill="none" stroke="#C6BEDC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 168 C96 159 151 141 201 106 C236 81 267 59 300 49" fill="none" stroke="#C6BEDC" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/><path d="M220 139 C244 104 267 76 300 49" fill="none" stroke="#C6BEDC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </g>
+        <text x="138.6" y="85" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">A quieter kind</text>
+        <text x="138.6" y="91" font-family="Times New Roman, Liberation Serif, serif" font-size="5.1" font-style="italic" fill="#F4F1F0" text-anchor="start" letter-spacing="-0.1275">of radiance.</text>
+      </g>
+      </g><path d="M130 106 224.3 71.56 421.1 85.91 326.8 120.35Z" fill="#C2D0DB" stroke="#B1BEC5" stroke-width=".7"/><path d="M147 100 338 114" fill="none" stroke="#A7B8C4" stroke-width=".8"/></svg>

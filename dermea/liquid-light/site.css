@@ -1628,3 +1628,22 @@ body:has(dialog[open]) {
   .thumbs {margin-top:8px;}
   .pdp-lede {margin:18px 0 14px;}
 }
+
+/* Retail composition pairs the pearl information column with the dark installation. */
+.hero {background:var(--pearl)}
+@media(min-width:651px){
+  .hero-image {left:42%;width:58%;height:100%}
+  .hero-image img {object-position:74% 52%}
+  .hero-copy {width:36%}
+  .hero h1 {font-size:clamp(78px,8.2vw,164px)}
+}
+@media(max-width:650px){
+  .hero-image img {object-position:75% 54%}
+}
+.product-heading h1 {line-height:.99;letter-spacing:-.055em}
+#gallery-caption {position:absolute;left:12px;bottom:12px;background:var(--paper);border:1px solid var(--line,#bdc7ca);padding:5px 9px;font-size:.78rem}
+.thumbs {grid-template-columns:repeat(5,minmax(0,1fr))}
+.routine-facts {display:flex;flex-wrap:wrap;gap:18px 38px;margin:14px 0 22px;padding:12px 0;border-block:1px solid var(--rule)}
+.routine-facts dt {font-size:.75rem;color:var(--ocean);margin-bottom:2px}
+.routine-facts dd {margin:0;font-size:.9375rem}
+@media(max-width:650px){.routine-facts {margin:12px 0 16px;padding:8px 0}.thumb span {font-size:.71rem;overflow-wrap:anywhere}}
