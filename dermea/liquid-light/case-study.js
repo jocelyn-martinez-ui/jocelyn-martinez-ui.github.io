@@ -56,3 +56,31 @@ frameButtons.forEach(button => button.addEventListener('click', () => {
 socialRail.addEventListener('scroll', updateFrameNav, {passive: true});
 window.addEventListener('resize', updateFrameNav);
 updateFrameNav();
+
+const film = document.getElementById('touch-film');
+const cues = [...document.querySelectorAll('.film-cues li')];
+function markChapter() {
+  const current = cues.findLast(cue => film.currentTime + .015 >= Number(cue.dataset.start));
+  for (const cue of cues) {
+    const button = cue.querySelector('button');
+    if (cue === current) button.setAttribute('aria-current', 'true');
+    else button.removeAttribute('aria-current');
+  }
+}
+for (const cue of cues) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.setAttribute('aria-controls', film.id);
+  button.append(...cue.childNodes);
+  cue.append(button);
+  button.addEventListener('click', () => {
+    const seek = () => { film.currentTime = Number(cue.dataset.start); };
+    if (film.readyState >= 1) seek();
+    else {
+      film.addEventListener('loadedmetadata', seek, {once: true});
+      film.load();
+    }
+  });
+}
+film.addEventListener('timeupdate', markChapter);
+markChapter();
