@@ -1,5 +1,7 @@
 # PLAIN SIGHT — Art-Direction Decisions
 
+Earlier studio brief. The [Observation Archive edition review](observation-archive/verification.md) documents the current identity, publication and implementation.
+
 ## Where the photographic language begins
 
 Rather than positioning a fictional physical product as the hero, PLAIN SIGHT makes **looking itself** the subject. A single photographic grammar links three otherwise unrelated subjects: human presence, tactile objects and architectural silence.

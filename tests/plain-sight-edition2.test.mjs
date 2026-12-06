@@ -89,3 +89,25 @@ test('original publication and editable campaign masters are preserved',()=>{
  for(const file of ['downloads/PLAIN_SIGHT_Studies_01-03.pdf','downloads/archive/PLAIN_SIGHT_Studies_Edition02.pdf','downloads/PLAIN_SIGHT_Identity_and_Production_Guide.pdf'])assert.equal(fs.readFileSync(path.join(root,file)).subarray(0,4).toString(),'%PDF');
  for(let i=1;i<=6;i++){const svg=read('assets/posters/poster-'+String(i).padStart(2,'0')+'.svg');assert.match(svg,/<svg/);assert.match(svg,/<text/);}
 });
+
+test('each measured detail fits its source and preserves the derivative aspect ratio', () => {
+  for (const source of sources) {
+    for (const crop of source.crops) {
+      const [x, y, width, height] = crop.bounds;
+      assert.ok(crop.bounds.every(Number.isInteger), crop.id);
+      assert.ok(x >= 0 && y >= 0 && width > 0 && height > 0, crop.id);
+      assert.ok(x + width <= source.width && y + height <= source.height, crop.id);
+      assert.ok(Math.abs(width / height - crop.width / crop.height) < 0.003, crop.id);
+    }
+  }
+});
+
+test('the portfolio spread remains a build input and links to both pairs of actual pages', () => {
+  const sequence = read('src/sequence.html');
+  const published = read('case-study.html');
+  assert.ok(published.includes(sequence.trim()));
+  for (const page of [6, 7, 8, 9]) {
+    assert.ok(sequence.includes('assets/publication/page-' + String(page).padStart(2, '0') + '.webp'));
+    assert.ok(sequence.includes('publication.html?page=' + page + '#reader'));
+  }
+});
