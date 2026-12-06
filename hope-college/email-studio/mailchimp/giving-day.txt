@@ -1,25 +1,26 @@
 Room to Learn · Hope College portfolio specimen
 
-Choose a fund before the sample Giving Day begins.
+Remember a favorite place on campus and explore a scholarship gift through The Hope Fund.
 
 One day. Your choice.
 
-Think of the corner of campus you would return to first.
-
 Dear *|FNAME|*,
 
-Would you head straight for the studio, the stacks or a familiar classroom? Chances are, there’s a reason that place came to mind.
+If you had an afternoon back at Hope, where would you go first? Through the Pine Grove, or back to a classroom for one more conversation?
 
-In this Giving Day preview, you can choose the area that means something to you. Start with student scholarships, then explore the other example designations.
-
-Sample Giving Day
-
-What happens on the day
-
-The campaign page opens with three fund choices. Take a moment to read them and decide where you would direct a sample gift.
+On Giving Day, you can choose the part of Hope you’d like to support. A gift to The Hope Fund helps students meet the cost of a Hope education through scholarships.
 
 Preview Giving Day
 https://jocelyn-martinez-ui.github.io/hope-college/giving/giving-day.html?utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=giving_day_primary
+
+From the college archives
+
+Hope College, Holland, Michigan
+
+Van Vleck Hall stands near the center of this campus view, drawn around 1875.
+
+Hope College Library, Archives and Special Collections
+https://digitalcommons.hope.edu/envisioning_hope_college/5/
 
 Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
 
