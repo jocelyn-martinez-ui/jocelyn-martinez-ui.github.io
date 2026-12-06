@@ -245,27 +245,9 @@ figcaption span {color:var(--mineral)}
   .ad-proof .channel-copy h3 br {display:none}
 }
 
-/* The wide plate reserves the left side of the photograph for live type. */
-.water-cover {
-  position:relative;isolation:isolate;display:grid;align-content:space-between;
-  width:100%;min-height:480px;aspect-ratio:2.06;padding:clamp(32px,3.6vw,76px) var(--pad);
-  background:#eae9e6;color:#173747;
-}
-.water-picture,.water-picture img {position:absolute;inset:0;width:100%;height:100%}
-.water-picture {z-index:-1}
-.water-picture img {object-fit:cover;object-position:50% 52%}
-.water-imprint {display:flex;align-items:center;gap:16px;width:max-content}
-.water-imprint img {width:clamp(110px,9.8vw,172px);height:auto}
-.water-imprint span {padding-left:16px;border-left:1px solid #77909a;font-size:13px;line-height:1.4}
-.water-title {font:400 clamp(92px,10.4vw,190px)/.82 var(--serif);letter-spacing:-.078em;margin:0 0 .12em -.055em;width:max-content}
-.water-title i {font-size:.55em;vertical-align:.26em;letter-spacing:-.07em}
-.water-title span {display:block;font-style:italic;margin-left:.16em;letter-spacing:-.082em}
-.water-colophon {display:flex;align-items:center;gap:clamp(16px,2.9vw,52px)}
-.water-colophon p {font:400 clamp(17px,1.5vw,29px)/1.18 var(--serif);letter-spacing:-.025em}
-.water-colophon small {font:12px/1.5 Arial,sans-serif}
 .cover-link {display:inline-flex;align-items:center;gap:9px;min-height:44px;font-size:13px;text-decoration:none}
 .cover-link:hover {text-decoration:underline}
-.contents {background:#f4f5f0;border-color:#b8c5c8}
+.contents {background:#fafaf8;border-color:#ccd0cf}
 .touch-film {
   background:#172936;color:#f7eff0;
   padding-block:clamp(42px,5.1vw,94px);
@@ -290,25 +272,10 @@ figcaption span {color:var(--mineral)}
 .film-downloads {grid-column:1;grid-row:4;align-self:start;gap:18px;margin-top:16px}
 .letter-proof .channel-copy>a {display:flex;width:fit-content}
 @media(min-width:651px) and (max-width:900px){
- .water-cover {min-height:440px}
- .water-colophon {align-items:flex-start;flex-direction:column;gap:3px}
  .touch-film {grid-template-columns:minmax(0,1.05fr) minmax(0,.75fr);column-gap:30px}
  .film-copy h2 {font-size:60px}
 }
 @media(max-width:650px){
- .water-cover {display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;min-height:0;aspect-ratio:auto;padding:0;background:#eeedeb}
- .water-imprint {grid-row:1;margin:19px var(--pad) 0;gap:11px}
- .water-imprint img {width:95px}
- .water-imprint span {font-size:12px;padding-left:11px}
- .water-title {grid-row:2;margin:13px var(--pad) 12px;font-size:clamp(48px,13.6vw,87px);line-height:.98}
- .water-title span {display:inline;margin-left:.1em}
- .water-title i {font-size:.61em;vertical-align:.15em}
- .water-picture,.water-picture img {position:static;width:100%;height:auto}
- .water-picture {grid-row:3;display:block;z-index:auto}
- .water-picture img {aspect-ratio:1.55;object-fit:cover;object-position:56% 49%}
- .water-colophon {grid-row:4;justify-content:space-between;gap:8px;padding:10px var(--pad) 12px;background:#f4f3ef}
- .water-colophon p {font-size:clamp(16px,4.6vw,23px)}
- .water-colophon small {font-size:11px}
  .cover-link {font-size:12px;gap:6px;white-space:nowrap}
  .cover-link svg {width:23px;height:23px}
  .touch-film {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:0;padding-block:35px}
@@ -322,18 +289,51 @@ figcaption span {color:var(--mineral)}
  .film-downloads {grid-row:4}
 }
 
-.botanical-plate {display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);background:#e4ece1;color:#183d35;margin:0 0 clamp(22px,3.5vw,60px)}
-.botanical-plate figure {position:relative;min-width:0}
-.botanical-plate figure img {position:absolute;inset:0;height:100%;object-fit:cover}
-.botanical-text {padding:clamp(26px,3.5vw,64px)}
-.botanical-text h3 {font:400 clamp(39px,4.6vw,78px)/.96 var(--serif);letter-spacing:-.06em;margin:16px 0}
-.botanical-text>p:not(.eyebrow) {max-width:40ch}
-.botanical-text .plant-name {border-top:1px solid #adbdaf;display:flex;align-items:center;gap:14px;margin:18px 0 0;padding-top:13px}
-.plant-name i {font:italic 24px/1.3 var(--serif)}
-.plant-name [lang="ko"] {font:15px/1.5 system-ui,sans-serif}
-.botanical-text>a {display:inline-flex;min-height:44px;align-items:center;font-size:14px}
-@media(max-width:650px){
- .botanical-plate {grid-template-columns:1fr}
- .botanical-plate figure {aspect-ratio:1.65}
- .botanical-text {padding:22px 20px}
+/* Opening spread. The type and the photograph have independent margins. */
+.basin-cover {
+  display:grid;
+  grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);
+  grid-template-rows:1fr auto;
+  background:#f7f7f4;
+  color:#23323b;
+}
+.basin-heading {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:clamp(34px,5.3vw,90px);
+  padding:clamp(32px,3.6vw,70px) var(--pad) 0;
+}
+.basin-signature {width:clamp(108px,10.8vw,186px);height:auto}
+.basin-title p {font-size:clamp(14px,1.12vw,19px);margin-bottom:16px}
+.basin-title h1 {font:400 clamp(86px,9.7vw,180px)/.79 var(--serif);letter-spacing:-.075em;margin-left:-.055em}
+.basin-picture {grid-column:2;grid-row:1/3;position:relative;min-height:clamp(460px,43vw,800px);overflow:hidden}
+.basin-picture img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 48%}
+.basin-foot {padding:clamp(40px,5vw,96px) var(--pad) clamp(25px,2.9vw,50px);display:flex;align-items:end;justify-content:space-between;gap:15px}
+.basin-foot>span {font:400 clamp(15px,1.2vw,22px)/1.45 Arial,sans-serif}
+.basin-foot small {font-size:12px;color:#52616a}
+.basin-foot .cover-link {white-space:nowrap;min-height:44px}
+.basin-foot .cover-link svg {width:24px;height:24px}
+.contact-study {margin:0 0 clamp(32px,5vw,80px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,.65fr);align-items:end;gap:clamp(20px,4vw,60px)}
+.contact-study img {aspect-ratio:1.98;object-fit:cover}
+.contact-study figcaption {padding-block:14px;border-top:1px solid var(--line);font:14px/1.5 Arial,sans-serif;max-width:26ch}
+.contact-study strong {display:block;color:var(--ink);margin-bottom:6px;font-weight:600}
+@media(min-width:651px) and (max-width:1020px) {
+  .basin-foot {align-items:flex-start;flex-direction:column;gap:6px}
+}
+@media(max-width:650px) {
+  .basin-cover {display:flex;flex-direction:column}
+  .basin-heading {padding:23px var(--pad) 17px;flex-direction:row;align-items:start;gap:18px}
+  .basin-signature {width:clamp(78px,21vw,120px);margin-top:4px}
+  .basin-title {text-align:right}
+  .basin-title p {font-size:12px;margin-bottom:5px}
+  .basin-title h1 {font-size:clamp(41px,10.8vw,69px);line-height:1;letter-spacing:-.07em}
+  .basin-title br {display:none}
+  .basin-picture {min-height:0;aspect-ratio:1.22}
+  .basin-picture img {object-position:55% 50%}
+  .basin-foot {padding:13px var(--pad);align-items:center}
+  .contact-study {display:block}
+  .contact-study figcaption {max-width:none;display:flex;align-items:baseline;gap:16px}
+  .contact-study strong {flex-shrink:0}
 }
