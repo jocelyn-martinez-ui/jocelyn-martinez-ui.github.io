@@ -19,11 +19,11 @@ PHOTOS = {
     "scholarships": ("png",1200,304,"An illustrated framed print and museum label beside a notebook.","vector"),
     "campus-1875": ("jpg",1200,480,"Bird’s-eye drawing of early Hope College, with Van Vleck Hall among groves of trees and campus walks.","campus-archive"),
     "year-end": ("png",1200,304,"A letter, envelope and orange postage mark.","vector"),
-    "monthly": ("png",1200,304,"A shelf of books with the first volume picked out in orange.","vector"),
+    "milestone-1926": ("jpg",456,684,"A narrow campus walk curves past tall shade trees in Hope’s 1926 yearbook.","yearbook"),
 }
 HERO = {"launch":"chapel-portrait","scholarships":"work-in-detail","alumni":"campus-panorama",
         "giving-day":"campus-1875","reminder":"graves-arch","returning":"campus-door",
-        "thank-you":"van-vleck-letter","impact":"campus-panorama","monthly":"monthly","year-end":"year-end"}
+        "thank-you":"van-vleck-letter","impact":"campus-panorama","monthly":"milestone-1926","year-end":"year-end"}
 
 
 def small(text, color=INK):
@@ -91,7 +91,16 @@ def cover(msg, preview):
     if slug=="impact":
         return label_row(kicker,NAVY,"#f7ae7d",24,6)+heading(NAVY,CREAM,"#ffad7c",size=57,br=False,before=4)+picture()
     if slug=="monthly":
-        return picture()+heading(PAPER,NAVY,"#8b361c",size=54,br=False,before=22,after=21)
+        # A photo from the front matter faces the headline, like a yearbook frontispiece.
+        return (f'<tr><td class="pad" bgcolor="{PAPER}" style="padding:20px 36px;background:{PAPER}">'
+                + f'<table {TABLE} width="100%"><tr><td width="64%" valign="middle" style="width:64%;padding-right:12px">'
+                + small(kicker, "#88401f")
+                + f'<h1 class="headline" style="margin:15px 0 0;color:{NAVY};font:normal 60px/58px {SERIF};letter-spacing:-2px">'
+                + f'{escape(msg["head"])}<br><em>{escape(msg["emphasis"])}</em></h1>'
+                + f'<table {TABLE} width="32"><tr><td height="18" style="font-size:1px;line-height:18px;border-bottom:2px solid {ORANGE}">&nbsp;</td></tr></table>'
+                + f'<p style="margin:12px 0 0;max-width:200px;font:italic 15px/21px {SERIF};color:{INK}">{deck}</p></td>'
+                + f'<td width="36%" valign="middle" align="right" style="width:36%;line-height:0">{image(key,preview,190)}</td>'
+                + '</tr></table></td></tr>')
     return label_row(kicker,PAPER,INK,26,10)+heading(PAPER,NAVY,"#8b361c",size=53,before=0,after=24)
 
 
@@ -115,7 +124,10 @@ def credits(msg, preview):
         return ""
     style = f'font:normal 12px/18px {SANS};color:{INK};text-decoration:underline'
     href = (("../../photo/#credits" if preview else PUBLIC+"photo/#credits"))
-    if kind=="studio":
+    if kind=="yearbook":
+        copy='Photograph from <em>The Milestone</em> (1926), published by Hope College’s junior class.'
+        link=f'<a href="https://archive.org/details/milestone1926hope/page/n5/mode/1up" style="{style}">View the yearbook</a>'
+    elif kind=="studio":
         copy='Anna Atkins, Ferns. Specimen of Cyanotype, 1840s. National Gallery of Art, 2007.15.1. Detail.'
         link=f'<a href="https://www.nga.gov/artworks/136477-ferns-specimen-cyanotype" style="{style}">Museum record and image</a>'
     else:

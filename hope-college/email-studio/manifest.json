@@ -172,12 +172,12 @@
     "title": "Recurring giving invitation",
     "stage": "Recurring giving",
     "subject": "A smaller gift, month by month",
-    "preheader": "See what a recurring scholarship gift could look like.",
+    "preheader": "See how $10 a month adds up to a year of scholarship support.",
     "audience": "Consented returning one-time supporters eligible for a recurring giving invitation.",
     "objective": "Show what a monthly commitment adds up to and open the form with monthly giving selected.",
     "eligibility": "Invite one-time supporters with at least two gifts in the prior year, whose latest gift was 30–364 days ago. Exclude active monthly supporters and updates-only readers. A follow-up requires a click.",
     "measurement": "New monthly selections among eligible one-time supporters who visit the form.",
-    "cta": "Try a monthly scholarship gift",
+    "cta": "Preview a monthly gift",
     "schedule": "Eligible one-time supporter review, 10 a.m. ET",
     "stream": "Optional recurring invitation",
     "mailchimp_html": "mailchimp/monthly.html",
@@ -185,7 +185,7 @@
     "html": "templates/monthly.html",
     "text": "templates/monthly.txt",
     "preview": "previews/monthly.html",
-    "image": "assets/monthly.png",
+    "image": "assets/milestone-1926.jpg",
     "url": "https://jocelyn-martinez-ui.github.io/hope-college/giving/?fund=scholarships&frequency=monthly&amount=10&utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=monthly_primary#give"
   },
   {

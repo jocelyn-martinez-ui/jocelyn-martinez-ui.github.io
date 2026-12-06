@@ -1,25 +1,28 @@
 Room to Learn · Hope College portfolio specimen
 
-See what a recurring scholarship gift could look like.
+See how $10 a month adds up to a year of scholarship support.
 
 Page by page.
 
-A monthly gift gives you a way to spread a commitment across the year.
+A campus walk from the 1926 Hope College yearbook.
 
 Dear *|FNAME|*,
 
-If you prefer smaller, regular gifts to a single larger one, you can explore monthly giving. The example below shows the arithmetic so you can decide whether that rhythm suits you.
+Thank you for giving to Hope. If you’d like to help another student with the cost of tuition, consider a monthly scholarship gift to The Hope Fund. You choose the amount.
 
-Illustrative gift schedule
+Example
 
-A year of monthly gifts
+One year of giving
 
-$10 each month; $120 over 12 payments.
+$10 each month; $120 after 12 gifts.
 
-The total assumes twelve equal payments. You can try a different amount in the demonstration form.
+You can change the amount in the gift preview.
 
-Try a monthly scholarship gift
+Preview a monthly gift
 https://jocelyn-martinez-ui.github.io/hope-college/giving/?fund=scholarships&frequency=monthly&amount=10&utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=monthly_primary#give
+
+Photograph from The Milestone (1926), published by Hope College’s junior class.
+https://archive.org/details/milestone1926hope/page/n5/mode/1up
 
 Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.
 
