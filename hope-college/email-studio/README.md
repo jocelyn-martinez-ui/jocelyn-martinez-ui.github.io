@@ -41,3 +41,8 @@ The Giving Day invitation uses a cropped, ink-toned detail of *Hope College Camp
 
 https://digitalcommons.hope.edu/envisioning_hope_college/5/
 https://magazine.hope.edu/wp-content/uploads/2016/11/2011-NfHC-Aug.pdf#page=23
+
+The monthly invitation pairs a live headline with the full-height campus walk from the photographic plate facing the title page of *The Milestone* (1926). Hope College’s junior class published the volume. The scan comes from the Allen County Public Library Genealogy Center via Internet Archive. The 456 × 684 px JPEG crops the page margins and tones the halftone print in navy and warm paper. It displays at up to 190 px wide in the email.
+
+https://archive.org/details/milestone1926hope/page/n5/mode/1up
+https://digitalcommons.hope.edu/milestone/11/

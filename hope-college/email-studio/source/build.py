@@ -75,6 +75,20 @@ def module(message, preview):
                 + row(f'<p style="margin:0;color:{NAVY};font:italic 14px/20px {SERIF}">{escape(spec["title"])}'
                       + f' · c. 1875</p><p style="margin:3px 0 0;color:{INK};font:12px/18px {SANS}">{credit}</p>',
                       bg="#fffdf7", pad="10px 36px 14px"))
+    if kind == "stats":
+        caption = (f'<h2 style="margin:0;font:normal 25px/30px {SERIF};color:{NAVY}">{escape(spec["title"])}</h2>')
+        eyebrow = f'<span style="font:700 12px/18px {SANS};color:#88401f;letter-spacing:1px;text-transform:uppercase">{escape(spec["label"])}</span>'
+        figures = []
+        for value, description in [(spec["first"], spec["firstLabel"]), (spec["second"], spec["secondLabel"])]:
+            figures.append(f'<td width="50%" valign="top" style="padding:9px 6px 12px 0">'
+                          + f'<strong style="font:normal 38px/42px {SERIF};color:{NAVY}">{escape(value)}</strong><br>'
+                          + f'<span style="font:15px/22px {SANS};color:{INK}">{escape(description)}</span></td>')
+        schedule = (f'<table {TABLE} width="100%" style="border-top:1px solid {NAVY};border-bottom:1px solid #bbc1c2">'
+                    + f'<tr><td colspan="2" style="padding-top:10px"><table {TABLE} width="100%"><tr>'
+                    + f'<td>{caption}</td><td align="right" style="padding-left:6px">{eyebrow}</td></tr></table></td></tr>'
+                    + f'<tr>{"".join(figures)}</tr></table>'
+                    + f'<p style="margin:10px 0 0;font:14px/20px {SANS};color:{INK}">{escape(spec["body"])}</p>')
+        return row(schedule, pad="0 36px 16px")
     contents = label(spec["label"])
     if kind == "digest":
         for item in spec["items"]:
@@ -84,7 +98,7 @@ def module(message, preview):
         contents += f'<p style="margin:0;font:15px/24px {SANS}">{tracked_link(message,preview,spec["eventCta"],True)}</p>'
     else:
         contents += h2(spec["title"])
-        if kind in {"stats","impact"}:
+        if kind == "impact":
             cells = []
             for number, descriptor in [(spec["first"],spec["firstLabel"]), (spec["second"],spec["secondLabel"])]:
                 cells.append(f'<td width="50%" valign="top" style="padding:10px 7px 16px 0"><strong style="color:{NAVY};font:normal 38px/43px {SERIF}">{escape(number)}</strong><br><span style="font:15px/23px {SANS};color:{INK}">{escape(descriptor)}</span></td>')
@@ -193,6 +207,8 @@ def plaintext(message):
         lines.append(action)
     if message["slug"] == "alumni":
         lines.append("From the postcard collection\nAn illustrated view of Hope, postmarked September 1909. PCK Series, Conrad and Dee Bult Postcard Collection.\nhttps://digitalcommons.calvin.edu/hh_bult_postcards/93/")
+    if message["slug"] == "monthly":
+        lines.append("Photograph from The Milestone (1926), published by Hope College’s junior class.\nhttps://archive.org/details/milestone1926hope/page/n5/mode/1up")
     lines.extend(["Independent Hope College portfolio specimen by Jocelyn Martinez. All gift actions are demonstrations.", ADDRESS, "Email preferences\n" + PREFS, "Unsubscribe\n" + UNSUB])
     return "\n\n".join(lines) + "\n"
 

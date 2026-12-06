@@ -283,28 +283,28 @@
     "title": "Recurring giving invitation",
     "stage": "Recurring giving",
     "subject": "A smaller gift, month by month",
-    "preheader": "See what a recurring scholarship gift could look like.",
+    "preheader": "See how $10 a month adds up to a year of scholarship support.",
     "audience": "Consented returning one-time supporters eligible for a recurring giving invitation.",
     "objective": "Show what a monthly commitment adds up to and open the form with monthly giving selected.",
     "eligibility": "Invite one-time supporters with at least two gifts in the prior year, whose latest gift was 30–364 days ago. Exclude active monthly supporters and updates-only readers. A follow-up requires a click.",
     "measurement": "New monthly selections among eligible one-time supporters who visit the form.",
     "kicker": "Monthly scholarship giving",
     "headline": "Page by page.",
-    "dek": "A monthly gift gives you a way to spread a commitment across the year.",
+    "dek": "A campus walk from the 1926 Hope College yearbook.",
     "body": [
-      "If you prefer smaller, regular gifts to a single larger one, you can explore monthly giving. The example below shows the arithmetic so you can decide whether that rhythm suits you."
+      "Thank you for giving to Hope. If you’d like to help another student with the cost of tuition, consider a monthly scholarship gift to The Hope Fund. You choose the amount."
     ],
     "module": {
       "kind": "stats",
-      "label": "Illustrative gift schedule",
-      "title": "A year of monthly gifts",
+      "label": "Example",
+      "title": "One year of giving",
       "first": "$10",
       "firstLabel": "each month",
       "second": "$120",
-      "secondLabel": "over 12 payments",
-      "body": "The total assumes twelve equal payments. You can try a different amount in the demonstration form."
+      "secondLabel": "after 12 gifts",
+      "body": "You can change the amount in the gift preview."
     },
-    "cta": "Try a monthly scholarship gift",
+    "cta": "Preview a monthly gift",
     "path": "",
     "anchor": "give",
     "params": {
@@ -312,7 +312,7 @@
       "frequency": "monthly",
       "amount": "10"
     },
-    "alt": "Twelve slim books on a shelf with the first volume picked out in orange.",
+    "alt": "A narrow campus walk curves past tall shade trees in Hope’s 1926 yearbook.",
     "theme": "orange",
     "schedule": "Eligible one-time supporter review, 10 a.m. ET",
     "stream": "Optional recurring invitation",
