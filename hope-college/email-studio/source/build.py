@@ -1,7 +1,7 @@
 """Build the portfolio previews, Klaviyo and Mailchimp sources, module fragments and campaign manifest."""
 import json
 from html import escape
-from editorial import cover, endplate, credits, HERO, PHOTOS
+from editorial import cover, endplate, credits, image, HERO, PHOTOS
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -67,6 +67,14 @@ def module(message, preview):
         return ""
     # Inline HTML attributes and inline styles allow each fragment to travel independently.
     kind = spec["kind"]
+    if kind == "event":
+        # A live caption stays readable when a mail client blocks the archival plate.
+        credit = anchored(spec["url"], spec["link"], preview, f"color:{NAVY};text-decoration:underline")
+        return (f'<tr><td bgcolor="#fffdf7" style="padding:0;background:#fffdf7;line-height:0">'
+                + image(HERO[message["slug"]], preview, 600) + '</td></tr>'
+                + row(f'<p style="margin:0;color:{NAVY};font:italic 14px/20px {SERIF}">{escape(spec["title"])}'
+                      + f' · c. 1875</p><p style="margin:3px 0 0;color:{INK};font:12px/18px {SANS}">{credit}</p>',
+                      bg="#fffdf7", pad="10px 36px 14px"))
     contents = label(spec["label"])
     if kind == "digest":
         for item in spec["items"]:
@@ -116,13 +124,13 @@ def render(message, preview):
     body = f'<p style="margin:0 0 14px;color:{NAVY};font:normal 20px/28px {SERIF}">Dear {name},</p>'
     body += "".join(paragraph(t) for t in message["body"])
     content = masthead() + cover(message, preview)
-    if message["slug"] == "impact":
+    if message["slug"] in ("impact", "giving-day"):
         content += module(message,preview)
     content += row(body, pad="25px 36px 12px")
     if message["slug"] == "alumni":
         content += row(cta(message, preview)) + module(message, preview)
     else:
-        if message["slug"] != "impact":
+        if message["slug"] not in ("impact", "giving-day"):
             content += module(message, preview)
         if "closing" in message:
             content += row(paragraph(message["closing"],"0"))
@@ -159,11 +167,13 @@ a:focus{{outline:3px solid #5482AB;outline-offset:2px}}
 
 
 def plaintext(message):
-    lines = ["Room to Learn · Hope College portfolio specimen", message["preheader"], message["headline"], message["dek"],
-             f"Dear {NAME},", *message["body"]]
+    lines = ["Room to Learn · Hope College portfolio specimen", message["preheader"], message["headline"]]
+    if message.get("dek"):
+        lines.append(message["dek"])
+    lines.extend([f"Dear {NAME},", *message["body"]])
     spec = message.get("module")
     action = message["cta"] + "\n" + destination(message, False)
-    if message["slug"] == "alumni":
+    if message["slug"] in ("alumni", "giving-day"):
         lines.append(action)
     if spec:
         lines.append(spec["label"])
@@ -179,7 +189,7 @@ def plaintext(message):
                 lines.append(spec["link"] + "\n" + spec["url"])
     if "closing" in message:
         lines.append(message["closing"])
-    if message["slug"] != "alumni":
+    if message["slug"] not in ("alumni", "giving-day"):
         lines.append(action)
     if message["slug"] == "alumni":
         lines.append("From the postcard collection\nAn illustrated view of Hope, postmarked September 1909. PCK Series, Conrad and Dee Bult Postcard Collection.\nhttps://digitalcommons.calvin.edu/hh_bult_postcards/93/")

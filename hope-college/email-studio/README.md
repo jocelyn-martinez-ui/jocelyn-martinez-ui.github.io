@@ -36,3 +36,8 @@ https://calendar.hope.edu/event/telling-their-stories-student-curated-exhibition
 The three excerpts in proofs/correspondence-spread.webp and the detail in proofs/alumni-mobile.webp are screenshots of the actual HTML. Chromium rendered every revised message at 320, 375, 600 and 768 CSS pixels. See proofs/browser-checks.csv for measured widths, decoded images and live links. qa.csv records source, consent and tracking checks. Native inbox, dark-mode and sender-account tests remain pending.
 
 To reproduce the proofs on a Linux display with system GTK 3, WebKitGTK 4.1 and PyGObject installed, run `GDK_SCALE=2 /usr/bin/python3 source/capture_webkit.py /tmp/mail-proofs`. Then run `python source/render_layout_proof.py /tmp/mail-proofs` with Pillow installed. source/render_proofs.py provides a separate Chromium workflow using Playwright.
+
+The Giving Day invitation uses a cropped, ink-toned detail of *Hope College Campus, Circa 1875* (H88-PH5910-003), Hope College Library, Archives and Special Collections. The image was reproduced on page 31 of the August 2011 issue of *News from Hope College*. The doorway vector remains available as an alternate. The linked JPEG is sized to 1,200 × 480 pixels for a 600-pixel-wide email.
+
+https://digitalcommons.hope.edu/envisioning_hope_college/5/
+https://magazine.hope.edu/wp-content/uploads/2016/11/2011-NfHC-Aug.pdf#page=23

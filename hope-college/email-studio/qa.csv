@@ -2,7 +2,7 @@ message,html_bytes,header_export,html_text_cta_parity,mailchimp_fields_and_desti
 launch,6781,610 x 850 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
 scholarships,8091,1200 x 576 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
 alumni,9452,1200 x 510 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
-giving-day,6753,1200 x 304 PNG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
+giving-day,6346,1200 x 480 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
 reminder,7440,960 x 490 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
 returning,6896,520 x 760 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending
 thank-you,6286,1200 x 564 JPEG,pass,pass,pass,pass,pass,pass,pass,480 px media query and fluid container verified,Not tested,Separate native client testing pending

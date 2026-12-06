@@ -67,7 +67,7 @@
     "title": "Giving Day announcement",
     "stage": "Event invitation",
     "subject": "Which part of Hope would you give to?",
-    "preheader": "Choose a fund before the sample Giving Day begins.",
+    "preheader": "Remember a favorite place on campus and explore a scholarship gift through The Hope Fund.",
     "audience": "Opted-in alumni, parents and community members eligible for the Giving Day campaign.",
     "objective": "Help readers choose the area they want to support before the day opens.",
     "eligibility": "Week three, Thursday at 10 a.m. Eastern. Recheck ask preferences, recurring status, the fourteen-day post-gift pause and the frequency cap before the sample invitation.",
@@ -80,7 +80,7 @@
     "html": "templates/giving-day.html",
     "text": "templates/giving-day.txt",
     "preview": "previews/giving-day.html",
-    "image": "assets/giving-day.png",
+    "image": "assets/campus-1875.jpg",
     "url": "https://jocelyn-martinez-ui.github.io/hope-college/giving/giving-day.html?utm_source=philanthropy_email&utm_medium=email&utm_campaign=room_to_learn&utm_content=giving_day_primary"
   },
   {

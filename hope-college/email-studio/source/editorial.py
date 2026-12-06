@@ -17,12 +17,12 @@ PHOTOS = {
     "campus-panorama": ("jpg",1200,510,"Graves Hall at Hope College, seen through trees along the front walk.","campus"),
     "campus-door": ("jpg",520,760,"The entrance and tower of Graves Hall at Hope College.","campus"),
     "scholarships": ("png",1200,304,"An illustrated framed print and museum label beside a notebook.","vector"),
-    "giving-day": ("png",1200,304,"A calendar and a marker in the campaign’s ink-and-paper linework.","vector"),
+    "campus-1875": ("jpg",1200,480,"Bird’s-eye drawing of early Hope College, with Van Vleck Hall among groves of trees and campus walks.","campus-archive"),
     "year-end": ("png",1200,304,"A letter, envelope and orange postage mark.","vector"),
     "monthly": ("png",1200,304,"A shelf of books with the first volume picked out in orange.","vector"),
 }
 HERO = {"launch":"chapel-portrait","scholarships":"work-in-detail","alumni":"campus-panorama",
-        "giving-day":"giving-day","reminder":"graves-arch","returning":"campus-door",
+        "giving-day":"campus-1875","reminder":"graves-arch","returning":"campus-door",
         "thank-you":"van-vleck-letter","impact":"campus-panorama","monthly":"monthly","year-end":"year-end"}
 
 
@@ -51,7 +51,7 @@ def title(msg, color, emphasis, size=52, centre=False, br=True):
 def cover(msg, preview):
     slug = msg["slug"]
     key = HERO[slug]
-    deck = escape(msg["dek"])
+    deck = escape(msg.get("dek", ""))
     kicker = msg["kicker"]
     def picture(key=key, width=600, bg=PAPER):
         return f'<tr><td align="center" bgcolor="{bg}" style="padding:0;line-height:0;background:{bg}">{image(key,preview,width)}</td></tr>'
@@ -79,7 +79,11 @@ def cover(msg, preview):
                 +picture()
                 +label_row("Graves Hall  /  Holland, Michigan",NAVY,CREAM,8,8))
     if slug=="giving-day":
-        return label_row(kicker,ORANGE,NAVY,22,8)+heading(ORANGE,NAVY,NAVY,size=65,before=2,after=28)+picture()
+        return (label_row(kicker,CREAM,"#854018",21,4)
+                + f'<tr><td class="pad" bgcolor="{CREAM}" style="padding:0 36px 17px;background:{CREAM}">'
+                + f'<h1 class="headline" style="margin:0;font:normal 53px/56px {SERIF};letter-spacing:-1.9px;color:{NAVY}">'
+                + f'<span style="white-space:nowrap">{escape(msg["head"])}</span> '
+                + f'<em style="white-space:nowrap">{escape(msg["emphasis"])}</em></h1></td></tr>')
     if slug=="reminder":
         return picture()+label_row(kicker,PAPER,INK,24,6)+heading(PAPER,NAVY,NAVY,size=49,br=False,before=2,after=17)
     if slug=="thank-you":
@@ -107,7 +111,7 @@ def endplate(msg,preview):
 
 def credits(msg, preview):
     kind = PHOTOS[HERO[msg["slug"]]][4]
-    if kind=="vector":
+    if kind in ("vector", "campus-archive"):
         return ""
     style = f'font:normal 12px/18px {SANS};color:{INK};text-decoration:underline'
     href = (("../../photo/#credits" if preview else PUBLIC+"photo/#credits"))

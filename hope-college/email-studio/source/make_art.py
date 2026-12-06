@@ -1,5 +1,4 @@
 """Editable layered SVG illustrations and 2x PNG email fallbacks. Requires Inkscape + Pillow."""
-import json
 import subprocess
 from html import escape
 from pathlib import Path
@@ -7,7 +6,6 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 N, O, P, S, B, W = "#002244", "#F46A1F", "#FAF8F1", "#D5E3E6", "#5482AB", "#FFFFFF"
-MESSAGES = json.loads((ROOT/"source/messages.json").read_text())
 
 
 def path(d, fill="none", stroke="none", width=1):
@@ -166,21 +164,31 @@ def monthly():
 
 
 def main():
-    makers=[launch,scholarships,giving_day,reminder,year_end,alumni,thank_you,monthly]
-    for msg, make in zip(MESSAGES,makers):
+    # The editable vector alternates have their own subjects and naming order.
+    illustrations = [
+        ('launch', launch, 'An open book, its pages fanning across a reading table.'),
+        ('scholarships', scholarships, 'A framed print and a museum label alongside an open museum notebook.'),
+        ('giving-day', giving_day, 'Three open doorways lead to books, a desk lamp and an easel.'),
+        ('reminder', reminder, 'A stack of paper slips next to an afternoon clock.'),
+        ('year-end', year_end, 'An unfolded letter with a dark blue envelope and an orange postage mark.'),
+        ('alumni', alumni, 'A campus notebook below an arched window looking out on a field.'),
+        ('thank-you', thank_you, 'An open envelope with a folded orange note inside.'),
+        ('monthly', monthly, 'Twelve slim books on a shelf with the first volume picked out in orange.'),
+    ]
+    for slug, make, description in illustrations:
         b,d,a=make()
         svg = ('<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" '
-               'width="1200" height="304" viewBox="0 0 600 152"><title>' + escape(msg["alt"]) + '</title>' +
+               'width="1200" height="304" viewBox="0 0 600 152"><title>' + escape(description) + '</title>' +
                layer("Ground",b) + layer("Setting",d) + layer("Subject",a) + '</svg>')
         svg=svg.replace("http://www.inkscape.org/namespaces/inkscape","http://www.inkscape.org/namespaces/inkscape")
-        source=ROOT/"assets"/(msg["slug"] + ".svg")
+        source=ROOT/"assets"/(slug + ".svg")
         dest=source.with_suffix(".png")
         source.write_text(svg + "\n")
         subprocess.run(["inkscape",str(source),"--export-type=png","--export-filename="+str(dest)],check=True,stdout=subprocess.DEVNULL)
         with Image.open(dest) as img:
             out=img.convert("RGB").quantize(colors=96)
             out.save(dest,optimize=True)
-    print(f"Rendered {len(MESSAGES)} vector masters and 2x email PNGs.")
+    print(f"Rendered {len(illustrations)} vector masters and 2x email PNGs.")
 
 
 if __name__=="__main__":
