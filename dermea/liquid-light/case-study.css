@@ -245,80 +245,95 @@ figcaption span {color:var(--mineral)}
   .ad-proof .channel-copy h3 br {display:none}
 }
 
-/* The campaign cover pairs a human gesture with its optical counterpart. */
-.touch-cover {
-  display:grid;
-  grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);
-  grid-template-rows:auto minmax(0,1fr) auto;
-  min-height:clamp(500px,44vw,770px);
-  background:#2b202c;
-  color:#faf1e9;
-  position:relative;
-  isolation:isolate;
+/* The wide plate reserves the left side of the photograph for live type. */
+.water-cover {
+  position:relative;isolation:isolate;display:grid;align-content:space-between;
+  width:100%;min-height:480px;aspect-ratio:2.06;padding:clamp(32px,3.6vw,76px) var(--pad);
+  background:#eae9e6;color:#173747;
 }
-.touch-cover::before {
-  content:"";
-  position:absolute;z-index:-1;inset:0 54.5% 0 0;
-  background:linear-gradient(90deg,rgba(31,21,32,.57),rgba(31,21,32,.40) 70%,transparent);
+.water-picture,.water-picture img {position:absolute;inset:0;width:100%;height:100%}
+.water-picture {z-index:-1}
+.water-picture img {object-fit:cover;object-position:50% 52%}
+.water-imprint {display:flex;align-items:center;gap:16px;width:max-content}
+.water-imprint img {width:clamp(110px,9.8vw,172px);height:auto}
+.water-imprint span {padding-left:16px;border-left:1px solid #77909a;font-size:13px;line-height:1.4}
+.water-title {font:400 clamp(92px,10.4vw,190px)/.82 var(--serif);letter-spacing:-.078em;margin:0 0 .12em -.055em;width:max-content}
+.water-title i {font-size:.55em;vertical-align:.26em;letter-spacing:-.07em}
+.water-title span {display:block;font-style:italic;margin-left:.16em;letter-spacing:-.082em}
+.water-colophon {display:flex;align-items:center;gap:clamp(16px,2.9vw,52px)}
+.water-colophon p {font:400 clamp(17px,1.5vw,29px)/1.18 var(--serif);letter-spacing:-.025em}
+.water-colophon small {font:12px/1.5 Arial,sans-serif}
+.cover-link {display:inline-flex;align-items:center;gap:9px;min-height:44px;font-size:13px;text-decoration:none}
+.cover-link:hover {text-decoration:underline}
+.contents {background:#f4f5f0;border-color:#b8c5c8}
+.touch-film {
+  background:#172936;color:#f7eff0;
+  padding-block:clamp(42px,5.1vw,94px);
+  display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.72fr);
+  grid-template-rows:1fr auto auto 1fr;column-gap:clamp(32px,8vw,155px);
 }
-.touch-surface {position:absolute;inset:0 auto 0 0;z-index:-2;width:45.5%;height:100%;object-fit:cover}
-.touch-imprint,.touch-title,.touch-object {grid-column:1;padding-inline:var(--pad)}
-.touch-imprint {grid-row:1;display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:clamp(28px,3vw,56px)}
-.touch-imprint img {width:clamp(108px,10vw,170px);height:auto}
-.touch-imprint p {font:12px/1.45 Arial,sans-serif;text-align:right;letter-spacing:.035em}
-.touch-title {grid-row:2;align-self:center;padding-block:24px 30px}
-.touch-title h1 {font:400 clamp(82px,8.3vw,159px)/.87 var(--serif);letter-spacing:-.065em;margin-left:-.055em}
-.touch-title h1 span {display:block;margin-left:.23em;white-space:nowrap}
-.touch-title h1 i {font-weight:400}
-.touch-object {grid-row:3;display:flex;align-items:center;gap:15px;padding-block:0 clamp(24px,2.65vw,52px)}
-.touch-object>img {width:clamp(53px,4.9vw,87px);aspect-ratio:4/5;object-fit:cover}
-.touch-object>div {padding:8px 13px;background:#302330}
-.touch-object p {font:400 clamp(18px,1.45vw,29px)/1.15 var(--serif);letter-spacing:-.025em}
-.touch-object small {display:block;font-size:12px;margin-top:3px}
-.touch-object .cover-link {display:inline-flex;align-items:center;gap:.75em;font-size:13px;min-height:44px}
-.touch-portrait {grid-column:2;grid-row:1/4;position:relative;min-height:0}
-.touch-portrait img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 48%}
-.touch-film {background:#ede8e2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(32px,7vw,130px);padding-block:clamp(38px,5.2vw,92px)}
-.film-player {background:#c4bec4;display:grid;place-items:center;padding:clamp(15px,2.4vw,43px);background:linear-gradient(120deg,#c6c1cb,#e5dcd9)}
-.film-player video {display:block;width:min(100%,340px);height:auto;aspect-ratio:9/16;background:#2b202c}
-.film-copy {max-width:32rem}
-.film-copy h2 {font:400 clamp(54px,5.5vw,100px)/.91 var(--serif);letter-spacing:-.06em;margin:20px 0}
-.film-copy>p:not(.eyebrow) {max-width:42ch;line-height:1.55}
-.film-cues {list-style:none;padding:0;margin:24px 0 0}
-.film-cues li {border-top:1px solid #bfb5bc}
-.film-cues li:last-child {border-bottom:1px solid #bfb5bc}
-.film-cues button,.film-cues li:not(:has(button)) {width:100%;display:flex;gap:1.25rem;align-items:center;padding:9px 4px;min-height:44px;text-align:left}
-.film-cues button {font:inherit;color:inherit;background:transparent;border:0;cursor:pointer}
-.film-cues button[aria-current="true"] {color:#422b40;background:#e0d5d9}
-.film-cues button:focus-visible {outline:3px solid #364e64;outline-offset:2px}
-.film-cues time {font:13px/1 Arial,sans-serif;font-variant-numeric:tabular-nums;width:4rem}
-.film-cues span {font-size:15px}
+.film-copy {grid-column:1;grid-row:1/3;align-self:end}
+.film-copy .eyebrow {color:#c8d9df}
+.film-copy h2 {font:400 clamp(62px,6.35vw,114px)/.96 var(--serif);letter-spacing:-.066em;margin:15px 0 20px}
+.film-copy>p:not(.eyebrow) {max-width:45ch;color:#e4e9e8}
+.film-player {grid-column:2;grid-row:1/5;align-self:center;justify-self:center;width:min(100%,325px)}
+.film-player video {width:100%;height:auto;aspect-ratio:9 / 16;display:block;background:#30242e}
+.film-cues {grid-column:1;grid-row:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,18px);list-style:none;margin:clamp(22px,3vw,46px) 0 0;padding:0}
+.film-cues button,.film-cues li:not(:has(button)) {display:grid;align-content:start;gap:5px;text-align:left;width:100%;font:inherit;color:inherit;min-height:44px}
+.film-cues button {background:transparent;border:0;padding:0;cursor:pointer}
+.film-cues img {width:100%;aspect-ratio:1.4;object-fit:cover}
+.film-cues time {font:12px/1.35 Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.05em;color:#c9d9e1;margin-top:5px}
+.film-cues span {font-size:14px;line-height:1.3}
+.film-cues button[aria-current] img {outline:2px solid #b8d4e2;outline-offset:2px}
+.film-cues button[aria-current] span,.film-cues button:hover span {text-decoration:underline;text-underline-offset:4px}
+.film-cues button:focus-visible {outline:3px solid #f5e3e5;outline-offset:4px}
+.film-downloads {grid-column:1;grid-row:4;align-self:start;gap:18px;margin-top:16px}
 .letter-proof .channel-copy>a {display:flex;width:fit-content}
-@media(max-width:850px) and (min-width:651px){
- .touch-imprint,.touch-title,.touch-object {padding-inline:28px}
- .touch-title h1 {font-size:clamp(66px,9.5vw,82px)}
+@media(min-width:651px) and (max-width:900px){
+ .water-cover {min-height:440px}
+ .water-colophon {align-items:flex-start;flex-direction:column;gap:3px}
+ .touch-film {grid-template-columns:minmax(0,1.05fr) minmax(0,.75fr);column-gap:30px}
+ .film-copy h2 {font-size:60px}
 }
 @media(max-width:650px){
- .touch-cover {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;min-height:0}
- .touch-cover::before {inset:0}
- .touch-surface {width:100%}
- .touch-imprint {grid-column:1;grid-row:1;padding:12px var(--pad);background:#2b202c}
- .touch-imprint img {width:100px}
- .touch-imprint p {font-size:11px}
- .touch-portrait {grid-column:1;grid-row:2;aspect-ratio:1.73}
- .touch-portrait img {object-position:65% 46%}
- .touch-title {grid-row:3;padding:23px var(--pad) 14px}
- .touch-title h1 {font-size:clamp(44px,13.5vw,78px);line-height:.94}
- .touch-title h1 span {display:inline;margin-left:.1em}
- .touch-object {grid-row:4;padding:0 var(--pad) 18px;gap:10px}
- .touch-object>img {width:42px}
- .touch-object>div {padding:4px 8px}
- .touch-object p {font:14px/1.25 Arial,sans-serif}
- .touch-object small {font-size:11px}
- .touch-object .cover-link {min-height:44px}
- .touch-film {grid-template-columns:1fr;gap:25px}
- .film-player {padding:14px}
- .film-player video {width:min(82%,280px)}
- .film-copy h2 {font-size:clamp(51px,11.5vw,72px)}
- .film-copy h2 br {display:none}
+ .water-cover {display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;min-height:0;aspect-ratio:auto;padding:0;background:#eeedeb}
+ .water-imprint {grid-row:1;margin:19px var(--pad) 0;gap:11px}
+ .water-imprint img {width:95px}
+ .water-imprint span {font-size:12px;padding-left:11px}
+ .water-title {grid-row:2;margin:13px var(--pad) 12px;font-size:clamp(48px,13.6vw,87px);line-height:.98}
+ .water-title span {display:inline;margin-left:.1em}
+ .water-title i {font-size:.61em;vertical-align:.15em}
+ .water-picture,.water-picture img {position:static;width:100%;height:auto}
+ .water-picture {grid-row:3;display:block;z-index:auto}
+ .water-picture img {aspect-ratio:1.55;object-fit:cover;object-position:56% 49%}
+ .water-colophon {grid-row:4;justify-content:space-between;gap:8px;padding:10px var(--pad) 12px;background:#f4f3ef}
+ .water-colophon p {font-size:clamp(16px,4.6vw,23px)}
+ .water-colophon small {font-size:11px}
+ .cover-link {font-size:12px;gap:6px;white-space:nowrap}
+ .cover-link svg {width:23px;height:23px}
+ .touch-film {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:0;padding-block:35px}
+ .film-copy,.film-player,.film-cues,.film-downloads {grid-column:1}
+ .film-copy {grid-row:1}
+ .film-copy h2 {font-size:clamp(48px,12vw,72px);margin:12px 0}
+ .film-player {grid-row:2;width:min(73%,280px);margin-top:22px}
+ .film-cues {grid-row:3;gap:9px;margin-top:22px}
+ .film-cues time {font-size:11px}
+ .film-cues span {font-size:12px}
+ .film-downloads {grid-row:4}
+}
+
+.botanical-plate {display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);background:#e4ece1;color:#183d35;margin:0 0 clamp(22px,3.5vw,60px)}
+.botanical-plate figure {position:relative;min-width:0}
+.botanical-plate figure img {position:absolute;inset:0;height:100%;object-fit:cover}
+.botanical-text {padding:clamp(26px,3.5vw,64px)}
+.botanical-text h3 {font:400 clamp(39px,4.6vw,78px)/.96 var(--serif);letter-spacing:-.06em;margin:16px 0}
+.botanical-text>p:not(.eyebrow) {max-width:40ch}
+.botanical-text .plant-name {border-top:1px solid #adbdaf;display:flex;align-items:center;gap:14px;margin:18px 0 0;padding-top:13px}
+.plant-name i {font:italic 24px/1.3 var(--serif)}
+.plant-name [lang="ko"] {font:15px/1.5 system-ui,sans-serif}
+.botanical-text>a {display:inline-flex;min-height:44px;align-items:center;font-size:14px}
+@media(max-width:650px){
+ .botanical-plate {grid-template-columns:1fr}
+ .botanical-plate figure {aspect-ratio:1.65}
+ .botanical-text {padding:22px 20px}
 }
