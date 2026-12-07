@@ -1,5 +1,5 @@
 /* Shared typography and colour for the festival, reader and print archive. */
-:root{--ink:#171717;--paper:#f2efe8;--muted:#575652;--surface:#fbfaf6;--line:#c6c3ba;--display:var(--body)}
+:root{--ink:#121212;--paper:#fbfaf7;--lime:#e8e7e3;--muted:#54534f;--surface:#fff;--line:#c3c2bd;--display:var(--body)}
 body{font-variant-numeric:tabular-nums}
 :focus-visible{outline:3px solid #2060cc!important;outline-offset:4px}
 .masthead :focus-visible,.festival-footer :focus-visible,.concept-bar :focus-visible,.notice :focus-visible,.sample-pass :focus-visible{outline-color:var(--lime)!important}
@@ -16,7 +16,7 @@ body{font-variant-numeric:tabular-nums}
 .programme-intro h1,.page-heading h1,.detail-copy h1,.publication-heading h1,.ecosystem-heading h1,.screen-study h1{font-size:clamp(44px,5.6vw,92px);letter-spacing:-.065em;line-height:1.01;font-weight:530}
 .programme-intro h1 em,.page-heading h1 em,.ecosystem-heading h1 em,.publication-heading h1 em{color:inherit}
 .programme-intro h1{margin:16px 0 20px}
-.tempo{display:block;width:24%;fill:currentColor;flex:0 1 320px;min-width:0}
+.tempo{display:block;width:16%;max-width:162px;height:auto;flex:none;margin-inline:auto}
 .guide-callout{flex:0 0 232px;font-weight:550;letter-spacing:-.025em;line-height:1.32}
 .guide-callout small{font-weight:400;margin-top:5px}
 .guide-callout .mini-book-mark{width:62px;height:auto;flex:none}
@@ -33,7 +33,7 @@ input::placeholder{color:#63625c}
 .session-row:has(.is-selected) .session-time time:after{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:6px;background:var(--ink)}
 .session-time time{font:520 clamp(19px,2vw,31px)/1.1 var(--body);letter-spacing:-.045em}
 .detail-image img,.quiet-editorial img{filter:grayscale(1)}
-.access-intro,.plan-summary,.break-preference,.wordmark-study,.study-stage,.spread-stage,.campaign-section,.ecosystem-board,.production-strip,.plan-day .break-label,.connected-section,.publication-mockup>span{background:#e3e0d9;color:var(--ink)}
+.access-intro,.plan-summary,.break-preference,.wordmark-study,.study-stage,.spread-stage,.campaign-section,.ecosystem-board,.production-strip,.plan-day .break-label,.connected-section,.publication-mockup>span{background:#e8e7e3;color:var(--ink)}
 .plan-day .break-label{border-color:var(--ink)}
 .plan-day .break-label.short-break{background:#f4e4d7}
 .break-ruler{background:#b9b7af}
@@ -105,7 +105,7 @@ button.button.primary:hover,a.button.primary:hover{color:var(--lime)}
 @media(prefers-reduced-motion:reduce){.motion-mark.is-playing span{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
 .connected-section .section-top>p,.card-connection>div:last-child>p,.card-connection .text-button{color:var(--ink)}
 .card-connection .primary{background:var(--ink);color:var(--paper)}
-.sign-family,.state-specimen{background:#e3e0d9}
+.sign-family,.state-specimen{background:#e8e7e3}
 .sign-family img{filter:none}
 .guide-spread figure{scroll-margin-top:1rem}
 .study-toolbar fieldset button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
@@ -122,6 +122,12 @@ button.button.primary:hover,a.button.primary:hover{color:var(--lime)}
 .reader-controls .button:disabled{color:#65635f;border-color:#aaa8a2}
 .room-number{background:var(--ink);color:var(--paper)}
 .room-number b{color:var(--lime)}
-.room-schematic,.pass-form,.conflict-current,.replacement-summary,.conditions-panel{background:#e4e1da;color:var(--ink)}
+.room-schematic,.pass-form,.conflict-current,.replacement-summary,.conditions-panel{background:#e8e7e3;color:var(--ink)}
 .room-nodes>a[aria-current]{background:var(--ink);color:var(--paper)}
 .room-nodes>a[aria-current] b{color:var(--lime)}
+
+.guide-callout .mini-book-mark{background:none;border:1px solid var(--line);padding:0;box-shadow:none}
+.small-button.is-selected,.button.added{background:var(--ink);color:var(--paper)}
+.skip{background:var(--paper);color:var(--ink)}
+.festival-footer .brand:after,.masthead .brand:after{background:currentColor}
+::selection{background:#323232;color:white}

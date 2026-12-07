@@ -1,11 +1,20 @@
-# INTERVAL print and web edition
+# INTERVAL print, motion and web edition
 
-Run the following from the `interval` directory. The design uses the local Instrument Sans variable font, with its licence in `assets/fonts`. All deliverables are checked in. The deployed site needs no build step.
+Run the production scripts from the `interval` directory. All finished assets are checked in. The site serves static files.
 
-- `python source/edition.py` uses Node to read the programme from `data.js`. It creates four PDFs with live type, vector marks, hyperlinks and 3 mm of bleed, then exports trimmed WebP proofs, four social frames, a story and three PNG display ads. It requires FontTools, ReportLab, PyMuPDF and Pillow.
-- `python source/material.py` uses NumPy, SciPy and Pillow to project the trimmed artwork onto the wall and book studies. It uses a fixed seed. Run it again after changing the featured sheets.
-- From the repository root, run `python interval/source/check.py` with Playwright and Chromium. The optional `CHROMIUM` environment variable selects a local browser executable. The test server binds to loopback.
+- `python source/edition.py` reads the fictional programme in `data.js` with Node. It builds five trim-and-bleed PDFs, trimmed WebP proofs, four social frames, one story and three display ads. It also packages the live-type poster PDF with six outlined SVG plates. Dependencies are FontTools, ReportLab, PyMuPDF and Pillow. The local Instrument Sans licence is in `assets/fonts`.
+- `python source/material.py` projects the exact trimmed pages onto the procedural wall and reader’s spread. It uses Pillow, NumPy and SciPy.
+- `python source/film.py` renders a silent 12-second H.264 ident at 1280 × 720 and 24 fps, plus a still image. It uses Pillow, FontTools and FFmpeg with libx264. The film holds the fully opened mark between 5.30 and 7.60 seconds.
+- Run `python interval/source/check.py` from the repository root for the keyboard, reduced-motion, planner, reader and responsive walkthrough. Set `CHROMIUM` to the installed browser executable when needed.
 
-The PDFs use RGB artwork. The guide is in reader order. Ask the printer for a stock profile, imposition, ink drawdown for Signal and a folded proof before approving production. Check registration and the smallest reversed lines at actual size. Scan the final signs from the intended distance. The QR links use the public portfolio domain. They must change if the festival moves.
+## Artwork and production
 
-The room, tape and string images are illustrative. The wall and spread are procedural studies. None documents a physical installation or an actual print run.
+The cut sits at 67% of the period’s height. On the opening sheet the foot moves right by approximately 10% of the diameter and down by 6%. The poster, cover mark and film use the same proportion. Pages 2–3 continue one mark across the binding. Pages 4–5 pair the actual Saturday timetable with the tape session.
+
+The PDFs contain RGB artwork. The A5 publication is in reader order with 3 mm bleed. Stock, ink density, imposition, fold alignment and installed sign legibility require physical proofing. The room codes target the public portfolio domain.
+
+## Image credits
+
+Fons Hickmann’s *Seltene Platten* (2000) appears as a credited visual reference in the case study. [Designer’s project record](https://fonshickmann.com/work/lab_seltene_platten_poster/)
+
+The foyer is an AI-assisted placement study made with the finished Hold poster as its artwork input. The art direction called for a near-front elevation, a thin aluminium frame, pale plaster, a recessed glass doorway, diffuse light and restrained monochrome grain. The PDFs and SVGs are the artwork masters. The room, tape and string images are illustrations. The mockups depict a proposed festival.

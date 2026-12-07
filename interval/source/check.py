@@ -35,6 +35,12 @@ with sync_playwright() as pw:
     page.keyboard.press('Tab')
     assert loc('.skip').evaluate('e=>e===document.activeElement')
     page.keyboard.press('Enter')
+    enter('[data-plate="1"]')
+    expect(loc('.plate-reader')).to_be_visible()
+    page.keyboard.press('ArrowRight')
+    expect(loc('#reader-pdf')).to_have_attribute('href', url+'/downloads/INTERVAL-Campaign-Posters.pdf#page=2')
+    page.keyboard.press('Escape')
+    expect(loc('[data-plate="1"]')).to_be_focused()
     for i in range(7):
         key = loc('.keys button').nth(i)
         key.press('Enter')

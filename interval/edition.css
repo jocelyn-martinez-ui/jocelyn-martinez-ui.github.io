@@ -1,143 +1,190 @@
-@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSans-variable.woff) format('woff');font-weight:400 700;font-display:swap}
-@font-face{font-family:Unbounded;src:url(assets/fonts/Unbounded-variable.woff) format('woff');font-weight:200 900;font-display:swap}
-:root{--ink:#171717;--paper:#f2efe8;--ash:#a6a6a2;--signal:#d9f44c;--line:#17171750;--gap:clamp(60px,8vw,152px);--mono:'Courier New',monospace}
-*{box-sizing:border-box}
-body,h1,h2,p,figure,dl,dd{margin:0}
-body{background:var(--paper);color:var(--ink);font:450 17px/1.45 Instrument,Arial,sans-serif;letter-spacing:-.02em;-webkit-font-smoothing:antialiased}
-img,svg{display:block;width:100%;height:auto}
-a,button{color:inherit;text-decoration:none;touch-action:manipulation}
-button{cursor:pointer;background:none;border:0;padding:0;font:inherit;letter-spacing:inherit}
-:focus-visible{outline:3px solid #2769ce;outline-offset:5px}
-.skip{position:fixed;top:-10em;left:1em;z-index:10;padding:12px;background:white}
-.skip:focus{top:1em}
-.wrap{width:91.6%;max-width:1650px;margin-inline:auto}
-.folio,.folio nav,.title,.micro,.label,.specs,.end,.controls{display:flex;align-items:center;justify-content:space-between}
-.folio{padding:23px 0;border-bottom:1px solid var(--ink);font-size:15px;font-weight:520}
-.folio nav,.end{gap:clamp(20px,3vw,60px)}
-.author{font-weight:640;font-size:21px;letter-spacing:-.044em}
-.link,.label a,.specs a{display:inline-block;border-bottom:1px solid currentColor;font-size:16px;line-height:1.5;font-weight:520;letter-spacing:-.025em}
-.link:hover,.label a:hover,.specs a:hover{border-bottom-color:transparent}
-.folio a:hover,.end a:hover,.plates a:hover span{text-decoration:underline;text-underline-offset:5px}
-.title{padding:clamp(46px,5vw,92px) 0 clamp(33px,3.6vw,68px);align-items:flex-end}
-h1{font-size:min(13.15vw,237px);font-weight:680;letter-spacing:-.053em;line-height:.77;margin-left:-.048em}
-.period{display:inline-block;vertical-align:baseline;color:transparent;position:relative;width:.175em}
-.period:after{content:"";position:absolute;bottom:calc(.5lh - .365em);left:.060em;width:.152em;height:.152em;border-radius:50%;background:var(--ink)}
-.title>div{width:25%;padding-left:1.4%;display:flex;flex-direction:column;align-items:start;gap:clamp(12px,1.8vw,36px)}
-.title p{font-size:clamp(26px,2.95vw,54px);line-height:.99;font-weight:510;letter-spacing:-.056em}
-.wall a,.book{display:block}
-.micro,.label>span,.specs p,.plates span{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.028em}
-.wall figcaption{padding-block:14px}
-.opening,.split,.score,.spread-head{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
-.opening{grid-template-columns:1.85fr 1fr;padding-block:var(--gap);align-items:end}
-h2,.next{font-size:clamp(46px,5.55vw,101px);line-height:.99;letter-spacing:-.065em;font-weight:520;text-wrap:balance}
-.opening h2{font-size:clamp(48px,7.1vw,130px)}
-.opening p,.split p,.spread-head p{font-size:clamp(18px,1.45vw,26px);max-width:47ch;line-height:1.42;letter-spacing:-.025em}
-.opening p,.split h2+p{margin-top:1.5em}
-dl>div{display:grid;grid-template-columns:30% 1fr;border-top:1px solid var(--line);padding:15px 0;gap:5px;font-size:16px}
-dt{color:#55544e}
-.opening nav{display:flex;gap:10px 20px;margin-top:26px;flex-wrap:wrap}
-.night{background:var(--ink);color:var(--paper);--line:#f2efe854}
-.label{gap:10px;border-top:1px solid;padding-block:20px}
-.night .label,.campaign .label{border:0;padding-top:32px}
-.label a,.specs a{font-size:15px}
-.score{grid-template-columns:32% 1fr;gap:6%;padding:5vw 0 var(--gap)}
-.score h2,.split h2{font-size:clamp(42px,4.9vw,88px)}
-.keys{margin-top:46px;counter-reset:score;max-width:380px}
-.keys button{counter-increment:score;width:100%;display:flex;align-items:center;text-align:left;gap:20px;border-top:1px solid var(--line);min-height:46px;font-size:19px}
-.keys button:before{content:'0' counter(score);font:12px var(--mono)}
-.keys button[aria-pressed=true],.keys button:hover,.night a:hover{color:var(--signal)}
-.keys button[aria-pressed=true]:after{content:'';width:10px;height:10px;margin-left:auto;background:currentColor;border-radius:50%}
-#field{overflow:hidden}
-.score figcaption{margin-top:18px;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-#explain{font-size:17px}
-.controls{gap:14px;font-size:15px}
-#play{color:var(--signal);border-bottom:1px solid;width:90px;text-align:left;padding-block:8px}
-.controls label{margin-left:10px}
-.controls input{min-height:36px}
-.night :focus-visible{outline-color:var(--signal)}
-input{accent-color:var(--signal);cursor:pointer;max-width:24vw}
-.composition,.route,.close{padding-bottom:var(--gap)}
-.composition{padding-top:var(--gap)}
-.split{padding-top:clamp(40px,5vw,100px)}
-.split .link{margin-top:1.4em}
-.type-proof p{font-size:min(8.18vw,145px);font-weight:680;line-height:1;letter-spacing:-.053em;padding:20px 0;border-bottom:1px solid var(--line)}
-.type-proof p:first-child{font:500 min(5.32vw,95px)/1.45 Unbounded,Arial,sans-serif;letter-spacing:-.063em;color:#73716c}
-.campaign{background:#dfddd6;padding-bottom:5vw}
-.spread-head{align-items:end;padding-block:4vw 3.6vw}
-.plates,.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
-.plates img{box-shadow:0 2px 3px #1717171c,0 10px 18px #17171712}
-.plates span{display:block;margin-top:18px}
-.all{margin-top:3em}
-#publication,#prototype,#reflection{padding-top:var(--gap)}
-#publication{padding-bottom:var(--gap)}
-.specs{padding-top:20px;gap:12px 24px;flex-wrap:wrap}
-.specs p,.end a:first-child{margin-right:auto}
-.sign{background:#aca9a1;padding:10% 22%}
-.sign img{box-shadow:1px 2px 3px #17171742,8px 9px 15px #17171726}
-.ticket{display:grid;grid-template-columns:1fr 26%;background:var(--ink);color:var(--paper);padding:5%;margin-top:40px;align-items:end}
-.ticket .micro{align-self:start}
-.ticket strong{font-size:clamp(21px,2.8vw,48px);font-weight:520;letter-spacing:-.052em;margin-top:1em}
-.ticket b,.ticket small{grid-column:2;border-left:1px dashed var(--ash);text-align:center}
-.ticket b{grid-row:1/3;font-size:clamp(44px,6vw,100px);line-height:1;font-weight:500;letter-spacing:-.07em;color:var(--signal);align-self:stretch;display:grid;align-items:center}
-.ticket>span:last-of-type{grid-row:3}
-.frames{grid-template-columns:repeat(4,1fr);gap:1.1vw}
-.demo{background:#e1dfd8;padding:7%;font-variant-numeric:tabular-nums}
-.demo .micro{font-size:12px;margin-bottom:30px}
-.session{display:grid;grid-template-columns:24% 1fr;padding:20px 0;border-top:1px solid var(--line);font-size:clamp(18px,1.6vw,29px);line-height:1.2}
-.session b{font-weight:550;letter-spacing:-.035em}
-.session small{display:block;font-size:15px;margin-top:6px}
-.gap{display:flex;align-items:center;gap:16px;border-top:1px solid var(--line);padding:22px 0}
-.gap span{font-size:23px;letter-spacing:-.04em}
-.gap strong{font-size:15px;font-weight:500}
-.gap div{flex:1;position:relative;height:1px;background:#99978e}
-.gap i{display:block;width:44.444%;background:var(--ink);height:1px;position:relative;transition:width .65s cubic-bezier(.2,.7,.1,1)}
-.gap i:after,.gap i:before{content:"";position:absolute;right:-5px;top:-5px;background:var(--ink);border-radius:50%;height:11px;width:11px}
-.gap i:before{left:-5px}
-.demo button{display:block;margin-top:12px;background:var(--ink);color:var(--paper);padding:14px 18px;width:100%}
-.demo button:hover{color:var(--signal)}
-.notes{margin-top:4vw;border-bottom:1px solid var(--line)}
-details{border-top:1px solid var(--line);padding:1.3em 0}
-summary{cursor:pointer;font-size:clamp(19px,1.7vw,30px);letter-spacing:-.04em}
-details p{max-width:68ch;margin:18px 0 12px}
-.close{align-items:start}
-.close .fine{font-size:16px;margin-top:22px;max-width:58ch;color:#585752}
-.next{display:inline-block;margin:6vw 0;font-size:clamp(68px,11vw,200px)}
-.end{border-top:1px solid var(--line);padding-block:30px;flex-wrap:wrap;font-size:15px}
-@media(max-width:960px){
- .title>div{width:29%}.title h1{font-size:13vw}.opening{grid-template-columns:1.4fr 1fr;gap:5%}
- .split,.spread-head{gap:5%}.demo{padding:6%}.score{grid-template-columns:34% 1fr}
- .score h2{font-size:4.8vw}.score figcaption{flex-direction:column;align-items:start}.keys button{min-height:42px}
- .session small{font-size:14px}.ticket .micro{font-size:10px}.ticket>span:last-of-type{font-size:14px}
+@font-face {
+  font-family: Instrument;
+  src: url(assets/fonts/InstrumentSans-variable.woff) format('woff');
+  font-weight: 400 700;
+  font-display: swap;
 }
-@media(max-width:740px){
- .wrap{width:90%}.folio{padding:17px 0;font-size:13px}.folio nav{gap:15px}.author{font-size:17px}
- .title{display:block;padding:40px 0 24px}.title h1{font-size:18.97vw;line-height:.8}
- .title>div{width:auto;flex-direction:row;align-items:flex-end;justify-content:space-between;margin-top:25px;padding:0}
- .title p{font-size:clamp(22px,5vw,30px)}.title a{font-size:14px}
- .wall figcaption,.label>span,.specs p,.plates span{font-size:10px}
- .wall figcaption{gap:12px}.wall figcaption span+span{text-align:right}
- .opening,.split,.score,.spread-head{display:grid;grid-template-columns:1fr;gap:32px}
- h2,.score h2,.split h2,.opening h2{font-size:clamp(38px,10vw,68px)}
- .opening p,.split h2+p{margin-top:22px}
- .label a,.specs a{font-size:14px}.label{padding:15px 0}
- .score{padding-top:24px;gap:20px}.score h2 br{display:none}.score h2 br:after{content:" "}
- .keys{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:24px;max-width:none}
- .keys button{font-size:16px;width:auto;min-height:42px;border:0}
- .keys button:before,.keys button[aria-pressed=true]:after{display:none}
- .keys button[aria-pressed=true]{text-decoration:underline;text-underline-offset:6px}
- #explain{min-height:2.85em}.controls{width:100%}.controls input{flex:1;max-width:36vw;min-width:48px}
- .score figcaption{gap:6px}
- .type-proof p{font-size:18.7vw;padding:10px 0}.type-proof p:first-child{font-size:11.7vw}
- .campaign{padding-bottom:40px}.spread-head{padding:30px 0;gap:20px}
- .plates{gap:12px;grid-template-columns:1fr 1fr}.plates a:first-child{grid-column:1/-1}
- .plates span{margin:10px 0 16px}.all{margin-top:1em}
- .frames{grid-template-columns:1fr 1fr;gap:10px}.specs p{width:100%}
- .specs{justify-content:start}.sign{padding:10% 22%}
- .ticket b{font-size:12vw}.ticket strong{font-size:6vw}
- .demo{padding:6%}.demo button{font-size:16px}.notes{margin-top:36px}
- .gap{gap:12px}.gap strong{font-size:14px}.gap span{font-size:20px}
- .end{gap:16px 22px}.end a:first-child{width:100%}
+:root {
+  --ink: #121212;
+  --paper: #fbfaf7;
+  --board: #e8e7e3;
+  --rule: #b9b8b2;
+  --section: clamp(66px, 8vw, 132px);
 }
-@media(max-width:600px){.wall a{overflow:hidden}.wall img{width:114%;max-width:none;margin-left:-7%}}
-@media(max-width:390px){.folio nav{gap:10px}.folio nav a:first-child{font-size:0}.folio nav a:first-child:after{content:'Work';font-size:13px}.title a{font-size:13px}.ticket .micro{font-size:9px}.label{flex-wrap:wrap}.session{grid-template-columns:26% 1fr}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, figure { margin: 0 }
+body {
+  background: var(--paper); color: var(--ink);
+  font: 445 17px/1.43 Instrument, Arial, sans-serif;
+  letter-spacing: -.023em; -webkit-font-smoothing: antialiased;
+}
+img, svg, video { display: block; max-width: 100%; height: auto }
+img { width: 100% }
+a, button { color: inherit; text-decoration: none; touch-action: manipulation }
+button { font: inherit; letter-spacing: inherit; cursor: pointer; background: none; border: 0; padding: 0 }
+a:hover, button:hover { text-decoration: underline; text-underline-offset: .21em }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #4d79b6; outline-offset: 4px }
+.skip { position: fixed; z-index: 10; left: 16px; top: -100px; padding: 12px; background: white; color: black }
+.skip:focus { top: 10px }
+.wrap { width: 90%; max-width: 1584px; margin-inline: auto }
+.folio, .folio nav, .contents, .cover-foot, .section-rule, .bottom, figcaption, .reader-foot, .plate-reader header {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 18px;
+}
+.folio { padding: 21px 0 17px; border-bottom: 1px solid var(--ink); font-size: 15px }
+.folio nav { gap: clamp(17px, 2.8vw, 50px) }
+.author { font-weight: 630; letter-spacing: -.047em; font-size: 21px }
+.cover { display: grid; grid-template-columns: 1fr 1.08fr; gap: 4%; padding: clamp(24px, 3.1vw, 56px) 0 20px }
+.cover-info { display: flex; align-items: start; flex-direction: column; justify-content: space-between; padding: 4px 0 35px }
+.cover-kind, .caption, .cover-plate figcaption, figcaption, .imprint, .contents, .bottom { font-size: 14px; line-height: 1.35 }
+.cover-kind span, figcaption i { color: #787773; margin: 0 .35em; font-style: normal }
+.cover-title { padding-block: 50px }
+.cover-title h1 { font-size: clamp(52px, 8.63vw, 152px); font-weight: 645; line-height: .91; letter-spacing: -.07em; margin-left: -.045em }
+.terminal { display: inline-block; width: .17em; margin-left: .052em; position: relative; color: transparent }
+.terminal::after { content: ''; position: absolute; width: .135em; height: .135em; border-radius: 100%; left: .03em; bottom: .089em; background: var(--ink) }
+.cover-title p { margin-top: .58em; font-size: clamp(34px, 4.1vw, 73px); font-weight: 420; line-height: .99; letter-spacing: -.064em }
+.cover-foot { flex-wrap: wrap; width: 100%; align-items: end; gap: 16px }
+.cover-foot p { font-size: 16px; line-height: 1.26 }
+.cover-plate { width: 100%; max-width: 730px; justify-self: end }
+.cover-plate img { width: 100% }
+.cover-plate figcaption { margin-top: 18px }
+.contents { flex-wrap: wrap; justify-content: start; gap: 12px clamp(16px, 2.5vw, 42px); border-top: 1px solid; padding: 16px 0 19px }
+.contents a:last-child { margin-left: auto; font-weight: 610 }
+.caption, .cover-kind { font-weight: 540 }
+h2, h3 { font-weight: 465; line-height: .99; letter-spacing: -.064em }
+h2 { font-size: clamp(42px, 5.8vw, 106px) }
+h3 { font-size: clamp(34px, 3.75vw, 68px) }
+h2 + p, h3 + p { margin-top: 1.15em }
+.caption + h2, .caption + h3 { margin-top: .42em }
+.link { display: inline-block; font-size: 15px; font-weight: 530; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px }
+.link:hover { text-decoration-thickness: 2px }
+.actions { display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: baseline }
+.section-head, .split, .colophon { display: grid; grid-template-columns: 1.3fr 1fr; gap: 8%; align-items: end }
+.section-head { padding: var(--section) 0 clamp(32px, 4vw, 72px) }
+.section-head > div + div, .origin #context, .edition-strip > div > p:not(.caption), .card-study > div > p:not(.caption), .split > div:first-child > p {
+  max-width: 48ch; font-size: clamp(17px, 1.4vw, 23px); line-height: 1.45; letter-spacing: -.028em;
+}
+.section-head .link, .colophon .actions, .card-study .link, .split .link { margin-top: 1.35em }
+.gallery { background: var(--board); padding-bottom: var(--section) }
+.plates { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(28px, 4.2vw, 70px) 2.2% }
+.plate, .foyer, .book-view a, .reference a:first-child, .leaf-pair a, .frames a { display: block }
+.plates figcaption, .foyer figcaption, .book-view figcaption, .objects figcaption { margin-top: 12px }
+.plate:hover img, .frames a:hover img { outline: 1px solid var(--ink); outline-offset: 3px }
+.plate-reader { inset: 0; padding: 0; max-width: min(820px, 96vw); width: 100%; max-height: 96dvh; border: 0; background: var(--board); color: var(--ink) }
+.plate-reader::backdrop { background: rgb(0 0 0 / .75) }
+.plate-reader header, .reader-foot { background: var(--paper); padding: 8px 20px; align-items: center }
+.plate-reader h2 { font-size: 24px; letter-spacing: -.045em }
+.plate-reader button, .reader-foot a { min-height: 42px; display: inline-flex; align-items: center }
+.reader-image { padding: 18px }
+.reader-image img { width: auto; max-height: calc(94dvh - 155px); margin: auto }
+.origin { display: grid; grid-template-columns: .85fr 1.2fr; gap: 12%; align-items: center; padding-block: var(--section) }
+.reference { width: 85%; margin-inline: auto }
+.reference img { border: 1px solid #dad9d3 }
+.reference figcaption { display: block; margin-top: 15px; color: #4d4d49 }
+.reference figcaption a { display: inline-block; text-decoration: underline; text-underline-offset: 3px }
+.origin #context { max-width: 46ch }
+.origin .lead { font-size: clamp(19px, 1.72vw, 28px); line-height: 1.28; margin-bottom: 1em }
+.imprint { display: flex; justify-content: space-between; gap: 18px; border-top: 1px solid var(--rule); margin: 32px 0 18px; padding-top: 13px }
+.publication { border-top: 1px solid var(--rule) }
+.book-view img { width: 100% }
+.book-view figcaption { padding-bottom: 18px }
+.edition-strip { padding-block: clamp(42px,6vw,106px) var(--section); display: grid; grid-template-columns: .75fr 1.65fr; gap: 9%; align-items: center }
+.edition-strip > div > p:not(.caption) { margin-bottom: 1.3em }
+.edition-strip .link + br + .link { margin-top: .6em }
+.leaf-pair { display: grid; grid-template-columns: 1fr 1fr; align-items: start; border: 1px solid var(--rule) }
+.leaf-pair a + a { border-left: 1px solid var(--rule) }
+.motion { background: var(--ink); color: var(--paper); padding-bottom: var(--section) }
+.film { width: 100%; background: var(--paper) }
+.score { display: grid; grid-template-columns: .78fr 1.5fr; gap: 9%; align-items: center; margin-top: clamp(48px,6vw,110px) }
+.keys { display: flex; flex-direction: column; margin-top: 24px }
+.keys button { min-height: 42px; border-top: 1px solid #555; text-align: left; display: flex; justify-content: space-between; align-items: center }
+.keys button[aria-pressed=true] { font-weight: 660 }
+.keys button[aria-pressed=true]::after { content: ''; background: currentColor; width: .6em; height: .6em; border-radius: 50% }
+#field { width: 100% }
+.score figcaption { flex-wrap: wrap; border-top: 1px solid #555; padding-top: 12px; align-items: center }
+.controls { display: flex; gap: 12px; align-items: center; font-size: 14px }
+.controls button { min-height: 42px; text-decoration: underline; text-underline-offset: 3px }
+.controls input { width: 100px; accent-color: var(--paper); cursor: pointer }
+.objects { display: grid; grid-template-columns: .66fr 1.34fr; gap: 12%; align-items: center; padding-block: var(--section) }
+.objects > figure { width: 88%; margin-inline: auto }
+.objects img { border: 1px solid #c7c5bd }
+.card-study { display: grid; grid-template-columns: .95fr 1fr; gap: 7%; align-items: center }
+.frames { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5% }
+.prototype { padding: var(--section) 0 }
+.section-rule { border-top: 1px solid; padding-top: 14px }
+.split { align-items: center; margin-block: 44px 36px }
+.split > div > p { max-width: 43ch }
+.demo { background: var(--board); padding: 6%; font-variant-numeric: tabular-nums }
+.demo .micro { margin-bottom: 22px; font-size: 14px }
+.session { display: grid; grid-template-columns: 23% 1fr; padding: 16px 0; border-top: 1px solid var(--rule); font-size: clamp(18px,1.6vw,28px) }
+.session b { font-weight: 550; line-height: 1.1 }
+.session small { display: block; font-size: 14px; margin-top: 4px }
+.gap { display: flex; gap: 14px; align-items: center; padding: 15px 0; border-top: 1px solid var(--rule) }
+.gap strong { font-size: 14px; font-weight: 500 }
+.gap div { flex: 1; height: 1px; background: var(--rule) }
+.gap i { display: block; width: 44.444%; height: 1px; background: var(--ink); position: relative }
+.gap i::before, .gap i::after { content:''; position:absolute; right:-4px; top:-4px; background:var(--ink); border-radius:50%; height:9px; width:9px }
+.gap i::before { left: -4px }
+.demo button { display: block; width: 100%; background: var(--ink); color: var(--paper); padding: 13px; margin-top: 10px }
+.notes details { border-top: 1px solid var(--rule); padding: 16px 0 }
+.notes summary { cursor: pointer; font-size: clamp(17px, 1.55vw, 25px) }
+.notes p { margin: 15px 0; max-width: 70ch }
+.colophon { border-top: 1px solid; padding: clamp(38px,5vw,80px) 0 var(--section); align-items: start }
+.colophon p { max-width: 53ch }
+.bottom { padding: 21px 0 32px; border-top: 1px solid; flex-wrap: wrap }
+@media (max-width: 900px) {
+  .cover-title h1 { font-size: 8.6vw }
+  .cover-foot { flex-direction: column; align-items: start }
+  .origin { gap: 7% }
+  .reference { width: 100% }
+  .objects { gap: 5%; grid-template-columns: .7fr 1.3fr }
+  .card-study { gap: 5% }
+  .section-head, .split { gap: 5%; grid-template-columns: 1fr 1fr }
+}
+@media (max-width: 680px) {
+  .wrap { width: 89% }
+  .folio { font-size: 13px; padding: 14px 0 }
+  .folio nav { gap: 12px }
+  .author { font-size: 16px }
+  .cover { position: relative; display: flex; flex-direction: column; padding-top: 22px; gap: 0 }
+  .cover-info, .cover-title { display: contents }
+  .cover-kind { order: 0; font-size: 13px }
+  .cover-title h1 { order: 1; font-size: 14vw; margin-top: .27em }
+  .cover-plate { order: 2; margin: 4px 0 13px auto; width: 80% }
+  .cover-plate figcaption { margin-top: 4px; font-size: 12px }
+  .cover-title p { order: 3; font-size: clamp(33px,8.9vw,54px); margin: 0 }
+  .cover-foot { order: 4; flex-direction: row; align-items: end; margin-top: 18px }
+  .cover-foot p, .cover-foot a { font-size: 13px }
+  .contents { font-size: 13px; gap: 11px 17px }
+  .contents a:last-child { margin-left: 0 }
+  .section-head, .split, .colophon, .origin, .edition-strip, .score { grid-template-columns: 1fr; gap: 26px }
+  .section-head { align-items: start }
+  .section-head h2 br { display: none }
+  .section-head h2 br::after { content: ' ' }
+  .section-head h2 { max-width: 13ch }
+  .plates { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 26px 12px }
+  .plates figcaption { font-size: 13px; margin-top: 7px }
+  .plate-reader header, .reader-foot { padding-inline: 12px; font-size: 15px }
+  .origin #context { order: -1 }
+  .reference { width: 68%; margin-left: auto; margin-right: 0 }
+  .origin .lead { margin-top: 1.2em }
+  .imprint { font-size: 13px }
+  .edition-strip { padding-top: 36px }
+  .book-view img { min-height: 180px; object-fit: cover }
+  .book-view figcaption, .foyer figcaption { gap: 15px; font-size: 12px }
+  .keys { flex-direction: row; flex-wrap: wrap; gap: 0 18px; margin-top: 15px }
+  .keys button { border: 0; font-size: 15px; gap: 5px }
+  .keys button[aria-pressed=true]::after { width: 6px; height: 6px }
+  .score figcaption { align-items: start }
+  .objects { grid-template-columns: 1fr; gap: 38px }
+  .objects > figure { width: 72%; margin-inline: 0 auto }
+  .card-study { grid-template-columns: 1.1fr 1fr }
+  .frames { grid-template-columns: 1fr 1fr; gap: 12px }
+  .bottom { font-size: 13px; gap: 12px }
+}
+@media (max-width: 370px) {
+  .folio nav { gap: 9px }
+  .author { font-size: 15px }
+  .cover-foot { gap: 10px }
+  .cover-foot a { font-size: 12px }
+  .section-rule { flex-wrap: wrap }
+}

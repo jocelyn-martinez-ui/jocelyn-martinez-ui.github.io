@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 558" role="img" aria-labelledby="name">
+  <title id="name">Hold. A black period opens along a displaced horizontal cut.</title>
+  <defs>
+    <clipPath id="upper"><rect x="0" y="0" width="600" height="351.94"/></clipPath>
+    <clipPath id="foot"><rect x="0" y="351.94" width="600" height="220"/></clipPath>
+  </defs>
+  <g fill="#121212">
+    <circle cx="270" cy="267" r="249" clip-path="url(#upper)"/>
+    <circle cx="270" cy="267" r="249" clip-path="url(#foot)" transform="translate(48 29)"/>
+  </g>
+</svg>

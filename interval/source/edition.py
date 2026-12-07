@@ -1,7 +1,6 @@
 """Rebuild the INTERVAL print edition and its trimmed web proofs.
 Run from interval/ with Python, fonttools, reportlab, PyMuPDF, Pillow and Node.
 """
-from math import sin,cos,pi,sqrt
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from subprocess import check_output
@@ -28,7 +27,7 @@ for name,weight in [('Book',450),('Medium',550),('Bold',680)]:
     fm.registerFont(PrintFont(name,fp))
 
 D=json.loads(check_output(['node','-e','global.window={};require("./data.js");console.log(JSON.stringify(window.IntervalData))']))
-ink,paper,ash,signal='#171717','#F2EFE8','#A6A6A2','#D9F44C'
+ink,paper,ash='#121212','#FBFAF7','#ABA9A3'
 base='https://jocelyn-martinez-ui.github.io/interval/index.html'
 def begin(name,w=297,h=420,screen=False):
     global C,H,B,S,W,filename
@@ -92,78 +91,105 @@ def export(prefix,width,fmt='WEBP',digits=1):
         img=img.resize((width,round(width*H/600)),Image.Resampling.LANCZOS)
         img.save(prefix+str(i+1).zfill(digits)+'.'+fmt.lower(),fmt,quality=92,method=5)
     doc.close()
-def spiral(cx,cy,s=1):
-    # Archimedean spiral, one continuous acceleration with a silent centre
-    for i in range(1560):
-        t=i/1560; a=2*pi*24*t-.4
-        r=34+285*t
-        x=cx+s*(r*cos(a)+33*sin(a*2+4*t)*t)
-        y=cy+s*(r*sin(a)+55*sin(a+7*t)*t)
-        dot(x,y,s*(.65+5.8*t**.76)*(.35+.65*(1+sin(a+10*t))*.5))
-def echo(x,y,r,n=30):
-    for i in range(n):
-        t=(i+1)/n
-        dot(x+.15*r*t*t,y-.16*r*t,r*(.07+.93*t**1.47),stroke=1.1+t*1.65)
-    dot(x,y,r*.048,signal)
-def meta(n):
-    word(25,52,39)
-    text(572,36,'A festival for close listening',14,'Medium',-.016,align='right')
-    text(572,54,'Saturday  +  Sunday     /     0'+str(n),13,'Book',.005,align='right')
-def foot(a,b):
-    rule(769);text(26,810,a,26,'Medium',-.046);text(573,809,b,14,'Medium',-.01,align='right')
+def segment(x, y, radius, cut, lower, colour=None):
+    """Clip a true circle at a horizontal chord. cut is relative to radius."""
+    chord = y + radius * cut
+    top, bottom = (chord, y + radius) if lower else (y - radius, chord)
+    C.saveState()
+    mask = C.beginPath()
+    mask.rect(x-radius-1, H-bottom, radius*2+2, bottom-top)
+    C.clipPath(mask, stroke=0)
+    dot(x, y, radius, colour)
+    C.restoreState()
+
+def held(x, y, radius, gap, shift=0, colour=None):
+    segment(x, y, radius, .34, False, colour)
+    segment(x+shift, y+gap, radius, .34, True, colour)
+
 def arrow(x,y,ang,size,c=None):
     C.saveState();C.translate(x,H-y);C.rotate(ang);C.scale(size/100,size/100)
     C.setLineWidth(10);C.setStrokeColor(HexColor(c or fg));C.line(-48,0,43,0)
     p=C.beginPath();p.moveTo(3,42);p.lineTo(45,0);p.lineTo(3,-42);C.drawPath(p);C.restoreState()
-begin('Campaign-Posters')
-page();meta(1)
-spiral(298,412,.89)
-foot('Everything begins with a pause.','Two days    /    Three rooms')
-C.showPage()
-page(ink)
-echo(420,565,311,32)
-rect(-12,754,624,108,ink)
-meta(2)
-text(23,143,'Between\nthe notes.',69,'Medium',-.063,lead=.92)
-foot('Acoustic performance','Sat    14:00 – 14:50     /     Room 02')
-C.showPage()
-page();meta(3)
-for i in range(7):
-    r=3.10*1.80**i
-    dot(299,91+sum(2*3.10*1.80**k+11 for k in range(i))+r,r)
+def imprint(number, title):
+    text(28, 42, 'Studies for a listening festival', 14)
+    text(572, 42, f'{title}    /    {number:02}', 14, align='right')
 
-text(26,680,'Saturday',25,'Medium',-.05)
-for i,s in enumerate(D['sessions'][:4]):
-    x=26+i*140
-    text(x,716,s['start'],21,'Medium',-.04)
-    text(x,740,s['title'],14,'Book',-.03)
-foot('Take your time.','Four sessions    /    Three rooms')
+def caption(head, lines, number):
+    text(26, 722, head, 39, 'Medium', -.055)
+    text(28, 761, lines, 19, lead=1.18)
+    text(28, 821, 'INTERVAL.', 16, 'Bold', -.04)
+    text(572, 821, f'Listening edition    /    {number:02}', 14, align='right')
+
+begin('Campaign-Posters')
+page()
+imprint(1, 'Hold')
+held(279, 322, 239, 28, 46)
+caption('Everything begins with a pause.',
+        'A festival for close listening.\nSaturday and Sunday, across three rooms.', 1)
 C.showPage()
-page(ink);meta(4)
-text(22,188,'Know the\nsetting.',106,'Medium',-.068,lead=.91)
-for i,(a,b) in enumerate([('Seating','Seated or standing?'),('Light','Daylight or dim light?'),('Sound','Spoken or amplified?')]):
-    y=426+110*i;rule(y);text(27,y+41,'0'+str(i+1),18)
-    text(113,y+43,a,29,'Medium',-.04);text(113,y+78,b,21)
-    for j in range(i+1):dot(549-j*45,y+53,17,signal if j==i else paper)
-foot('Plan your visit.','Read each session’s access notes')
+
+page(ink)
+imprint(2, 'Rest')
+# Opposing fragments leave the session title inside the silent measure.
+segment(282, 301, 233, 0, False)
+text(26, 409, 'Between', 99, 'Book', -.07)
+text(194, 497, 'the notes.', 91, 'Medium', -.067)
+segment(329, 530, 206, 0, True)
+text(28, 779, 'Acoustic performance', 25, 'Medium', -.04)
+text(28, 812, 'Saturday    14:00–14:50', 19)
+text(572, 812, 'Room 02    /    Studio', 17, align='right')
 C.showPage()
-page();meta(5)
-text(18,300,'01',303,'Medium',-.048)
-arrow(479,195,180,188)
-text(25,383,'Listening room',67,'Medium',-.066)
-for j in range(9):
-    for i in range(16):
-        if (i-7.5)**2+(j-4)**2>11:dot(44+34*i,441+j*34,13.4)
-foot('Start with listening.','Left from the welcome desk')
+
+page()
+imprint(3, 'Entries')
+text(23, 154, 'Saturday.', 101, 'Book', -.068)
+for i, session in enumerate(D['sessions'][:4]):
+    y = 216+i*139
+    rule(y, 28, 544)
+    text(28, y+44, session['start'], 34, 'Medium', -.05)
+    text(28, y+76, session['title'], 19)
+    # The distance from the common time axis is proportional to the start time.
+    hour, minute = map(int, session['start'].split(':'))
+    x = 278 + (60*(hour-11)+minute)*1.35
+    dot(x, y+59, 36)
+text(28, 817, 'INTERVAL.', 18, 'Bold')
+text(572, 817, 'Four entrances into the day', 16, align='right')
 C.showPage()
-page();meta(6)
-text(22,175,'Leave\nsome space.',90,'Medium',-.066,lead=.96)
-dot(85,410,58);dot(515,410,58)
-text(301,416,'45 minutes',20,'Medium',align='center')
-for i,(a,b,d) in enumerate([('11:00 – 11:45','Deep listening','01'),('12:30 – 13:20','Tape as landscape','03')]):
-    y=569+100*i;rule(y);text(26,y+53,a,21,'Medium');text(197,y+54,b,25,'Medium',-.04);text(570,y+53,'Room '+d,17,align='right')
-foot('Build your programme.','Saturday     /     Sample plan')
-C.showPage();export('assets/print/poster-',1080)
+
+page(ink)
+imprint(4, 'Conditions')
+text(23, 193, 'Room', 128, 'Book', -.068)
+text(122, 300, 'tone.', 128, 'Book', -.068)
+for i, (name, note) in enumerate([('Seating','All seated or mixed'),('Light','Steady, daylight or dim'),('Sound','Spoken, acoustic or amplified')]):
+    y = 384+i*115
+    rule(y)
+    dot(50, y+54, [6,13,21][i])
+    text(103, y+57, name, 37, 'Medium', -.05)
+    text(572, y+57, note, 16, align='right')
+text(28, 817, 'Read the conditions before choosing a session.', 20)
+C.showPage()
+
+page()
+imprint(5, 'Direction')
+# Only the rim of the overscale period fits on the sheet.
+dot(-101, 357, 303)
+text(19, 448, '01', 168, 'Medium', -.058, paper)
+arrow(435, 387, 180, 162)
+caption('Listening room.', 'Turn left from the welcome desk.\nAll seated. Steady light.', 5)
+C.showPage()
+
+page()
+imprint(6, 'Distance')
+text(22, 211, '11:45', 103, 'Book', -.067)
+dot(57, 268, 26)
+dot(542, 574, 26)
+text(570, 683, '12:30', 103, 'Book', -.067, align='right')
+text(28, 391, 'Forty-five minutes', 37, 'Medium', -.055)
+text(28, 428, 'between sounds.', 37, 'Book', -.055)
+text(28, 788, 'Deep listening ends. Tape as landscape begins.', 21)
+text(28, 822, 'Saturday    /    Sample itinerary', 15)
+C.showPage()
+export('assets/print/poster-',1080)
 
 begin('Pocket-Listening-Guide',148,210)
 def folio(num,title,bg=paper):
@@ -178,21 +204,34 @@ def copy(y,lines):
 def entry(y,head,body):
     rule(y,48,504);text(47,y+43,head,30,'Medium',-.038)
     text(48,y+80,body,19,lead=1.3)
-page(ink);word(38,117,106)
-text(48,161,'Pocket listening guide',23,'Medium')
-text(552,160,'Saturday   +   Sunday',17,align='right')
-echo(249,600,335,35)
-rect(-15,768,630,100,ink)
-text(48,814,'Make space.',24,'Medium',-.04);text(552,812,'Two days    /    Three rooms',16,align='right')
+page();word(37,96,79)
+text(42,140,'Pocket listening guide',29,'Book')
+text(42,179,'Saturday and Sunday',18)
+# A cover mark bleeds through the fore-edge. Its displaced foot returns on page two.
+held(476,490,310,30,-62)
+text(42,793,'Make space.',28,'Medium',-.05)
+text(42,822,'Two days    /    Three rooms',15)
 C.showPage()
-folio(2,'An invitation');heading('A different\nkind of\nattention.')
-dot(300,507,19)
-copy(661,'A room changes when people listen. A small sound\nbecomes a landmark. A pause gives the next note\nsomewhere to begin.')
+folio(2,'An invitation')
+text(42,155,'A different',78,'Book',-.064)
+text(112,228,'kind of',78,'Book',-.064)
+text(42,301,'attention.',78,'Medium',-.064)
+segment(600,466,178,.34,False)
+segment(558,492,178,.34,True)
+copy(710,'A room changes when people listen. A small sound\nbecomes a landmark. A pause gives the next note\nsomewhere to begin.')
 C.showPage()
 folio(3,'The format key');heading('Three ways\nto listen.')
-for i,(a,b) in enumerate([('Spoken','A conversation, an introduction or a guided\nexercise in paying attention.'),('Acoustic','The sound of a material in motion. Listen for\nwood, wire and unamplified strings.'),('Amplified','Recordings and electronic sounds played\nthrough speakers. Check the volume notes.')]):
-    y=309+157*i;entry(y,a,b)
-    for j in range(i+1):dot(541-24*j,y+35,9)
+# The two curves meet page two at the binding. All reading matter stays to the right.
+segment(0,466,178,.34,False)
+segment(-42,492,178,.34,True)
+for i, (name, note) in enumerate([
+    ('Spoken','Voices, conversation and\nguided attention.'),
+    ('Acoustic','Wood, wire and unamplified\nstrings in motion.'),
+    ('Amplified','Recorded or electronic sound.\nCheck the volume notes.')]):
+    y=303+i*152
+    rule(y,195,357)
+    text(195,y+43,name,32,'Medium',-.044)
+    text(195,y+80,note,21,lead=1.25)
 C.showPage()
 def timetable(day,num):
     folio(num,'Programme');heading(day+'.')
@@ -212,7 +251,7 @@ def photo(name,x,y,w,h):
     img=ImageOps.fit(img,(int(w*2.5),int(h*2.5)),centering=(.5,.5))
     C.drawInlineImage(img,x,H-y-h,w,h)
 photo('tape-landscape',-14,94,628,364)
-dot(510,456,35,signal)
+segment(509,456,32,0,True,paper)
 text(46,527,'12:30 – 13:20    /    Amplified    /    All seated    /    Dim light',18)
 text(45,607,'Tape as landscape.',58,'Medium',-.055,limit=510)
 copy(680,'A loop returns with a little of the room caught in it.\nRecorded fragments overlap, fade and begin again.\nExpect changes in volume.')
@@ -247,14 +286,14 @@ qr(42,434,218,'#programme')
 text(48,705,'jocelyn-martinez-ui.github.io/interval/',19,'Medium')
 text(48,747,'Independent concept edition. All sessions and rooms are fictional.',15)
 C.showPage()
-page(ink);word(46,72,36);dot(300,405,32,signal)
+page(ink);word(46,72,36);held(299,388,132,14,22,paper)
 text(46,719,'For the sound.\nFor the silence.\nFor something new.',29,'Medium',-.04)
 text(554,783,'Concept edition',15,align='right')
 C.showPage();export('assets/print/guide-',868,digits=2)
 begin('Wayfinding-System')
 for i,r in enumerate(D['rooms'].values()):
     page();word(27,55,39);text(570,53,'Room guide    /    0'+str(i+1),17,align='right')
-    rule(91);text(16,364,'0'+str(i+1),286,'Medium',-.049)
+    rule(91);dot(147,281,146);text(145,350,'0'+str(i+1),177,'Medium',-.057,paper,align='center')
     arrow(478,259,[180,90,0][i],188)
     text(21,490,r['name'],72,'Medium',-.061,limit=560)
     rule(627)
@@ -266,16 +305,15 @@ page(ink);word(25,52,39);text(574,51,'Welcome desk',18,align='right')
 text(20,158,'Three rooms.',82,'Medium',-.065)
 for i,r in enumerate(D['rooms'].values()):
     y=206+139*i;rule(y);text(24,y+96,'0'+str(i+1),83,'Medium',-.045)
-    text(169,y+85,r['name'],39,'Medium',-.05);arrow(531,y+72,[180,90,0][i],74,signal)
+    text(169,y+85,r['name'],39,'Medium',-.05);arrow(531,y+72,[180,90,0][i],74,paper)
 rule(624);qr(407,652,166,'#rooms')
 text(26,736,'Room directory',36,'Medium',-.04)
 text(27,789,'Concept venue    /    Digital guide',18)
 C.showPage();export('assets/print/sign-',868)
 begin('Listening-Card',105,148)
 page();word(33,69,47);text(565,69,'A listening note',22,align='right')
-for i in range(60):
-    a=i*pi/30;dot(300+214*sin(a),389-214*cos(a),4+i*.127)
-text(300,402,'One minute.',45,'Medium',-.053,align='center')
+held(270,359,203,28,42)
+text(32,654,'One minute.',61,'Book',-.06)
 text(36,708,'Notice a sound you would usually pass over.\nLet it finish before you name it.',25,lead=1.24)
 text(36,802,'Concept edition    /    No admission',18)
 C.showPage()
@@ -284,55 +322,113 @@ for i in range(6):rect(36,192+i*68,528,1,ash)
 word(36,711,34);text(36,759,'Open the room guide',23);arrow(310,752,0,25);qr(373,609,194,'#rooms')
 C.showPage();export('assets/print/card-',800)
 
+# Four A5 brand plates. Values use the same normalized units as the posters.
+begin('Identity-Notes',148,210)
+folio(1,'Identity notes')
+word(42,208,99)
+text(45,276,'A period on the baseline.',37,'Book',-.05)
+held(283,492,155,18,30)
+text(48,704,'Carry the terminal out of the word. Enlarge it until',21)
+text(48,731,'its weight is felt before the title is read.',21)
+C.showPage()
+folio(2,'Construction')
+text(44,158,'Open the mark.',64,'Book',-.061)
+for x, gap, shift in [(130,0,0),(300,12,0),(458,12,20)]:
+    held(x,341,65,gap,shift)
+for x, label in [(130,'Whole'),(300,'Cut'),(458,'Displace')]:
+    text(x,480,label,20,'Medium',align='center')
+copy(593,'Draw a circle. Cut horizontally at 67% of its height.\nOn the opening poster the foot moves right by 10%\nof the diameter and down by 6%. Keep the cut edges\nparallel. At small sizes, use the whole period.')
+C.showPage()
+folio(3,'Typography and ink')
+text(45,178,'Listening.',84,'Book',-.064)
+text(47,228,'Instrument Sans Regular    /    Display',19)
+text(45,345,'Saturday 11:00',57,'Medium',-.05)
+text(47,389,'Instrument Sans Medium    /    Programme',19)
+rect(48,477,246,107,ink);rect(299,477,253,107,ash)
+text(48,622,'Ink    #121212',20,'Medium');text(299,622,'Rule    #ABA9A3',20,'Medium')
+copy(696,'Paper    #FBFAF7. Use ink for small text. Reserve\nthe middle grey for rules, surfaces and dividers.')
+C.showPage()
+folio(4,'Spacing and time')
+text(43,158,'A held beat.',67,'Book',-.062)
+for x, size in [(65,4),(208,12),(530,13)]:
+    dot(x,313,size)
+text(48,446,'Print',28,'Medium')
+copy(488,'Keep the main fields quiet. A flush-left title and\na small information band give the eye a return point.')
+text(48,615,'Motion',28,'Medium')
+copy(657,'Let the closed period grow. Open the cut, then hold\nboth edges still. Close it again before the next word.')
+C.showPage()
+C.save()
+
 # Native social artwork and display sizes. Render to sRGB PNG for email and ads.
 for i in range(1,5):
     begin('Social',1080,1350,True)
     page(ink if i in (1,4) else paper)
     word(30,58,39);text(568,54,'0%d    /    04'%i,18,align='right')
-    if i==1:
-        text(26,168,'Everything\nbegins with\na pause.',83,'Medium',-.063,lead=.96)
-        echo(460,600,266,24)
-        text(32,681,'A festival for\nclose listening.',23,'Medium')
-    elif i==2:
-        text(26,172,'Three ways\nto listen.',86,'Medium',-.06,lead=.93)
-        for j,(a,b) in enumerate([('Spoken','Voices and guided listening'),('Acoustic','Materials and instruments'),('Amplified','Recordings and electronics')]):
-            y=319+138*j;rule(y,32,536)
-            text(31,y+57,a,38,'Medium',-.047);text(32,y+94,b,21)
-            for k in range(j+1):dot(550-k*45,y+65,17)
-    elif i==3:
-        photo('listening-room',0,93,600,392);dot(511,485,39,signal)
-        text(28,575,'The room is\npart of it.',64,'Medium',-.06,lead=.94)
-        text(32,707,'Check seating, light and sound before choosing.',22)
+    if i == 1:
+        held(290,302,195,21,40)
+        text(26,617,'Everything begins',54,'Book',-.058)
+        text(26,674,'with a pause.',54,'Medium',-.058)
+        text(29,722,'A festival for close listening.',19)
+    elif i == 2:
+        text(25,169,'Three ways',77,'Book',-.064)
+        text(96,241,'to listen.',77,'Book',-.064)
+        for j,(name,note) in enumerate([('Spoken','Voices and guided listening'),('Acoustic','Materials and instruments'),('Amplified','Recordings and electronics')]):
+            y=300+143*j
+            rule(y,32,536)
+            text(31,y+56,name,39,'Medium',-.047)
+            text(32,y+92,note,21)
+            dot(540,y+63,8+j*11)
+    elif i == 3:
+        photo('listening-room',0,109,600,347)
+        segment(496,452,46,0,True)
+        text(28,556,'The room is',66,'Book',-.06)
+        text(102,617,'part of it.',66,'Medium',-.06)
+        text(32,707,'Check seating, light and sound.',23)
     else:
-        text(25,169,'Leave a\nlittle room.',82,'Medium',-.06,lead=.95)
-        dot(91,427,60);dot(509,427,60)
-        text(300,433,'45 minutes',22,align='center')
-        text(32,617,'Choose your sessions. Keep time between them.',22)
-        rule(652,32,536);text(32,711,'Explore the programme',32,'Medium',-.04,signal)
-        arrow(543,700,45,39,signal)
+        text(25,180,'Leave a',82,'Book',-.063)
+        text(103,257,'little room.',82,'Book',-.063)
+        dot(62,385,30)
+        dot(538,525,30)
+        text(300,459,'45 minutes',23,'Medium',align='center')
+        text(32,643,'Choose your sessions. Keep time between them.',22)
+        rule(668,32,536)
+        text(32,721,'Explore the programme',29,'Medium',-.04)
+        arrow(544,711,45,35)
     C.showPage()
     export('assets/digital/frame-%d-'%i,1080,'PNG')
     Path('assets/digital/frame-%d-1.png'%i).rename('assets/digital/frame-%d.png'%i)
 begin('Story',1080,1920,True);page(ink);word(34,166,64)
 text(36,219,'Saturday  +  Sunday    /    Three rooms',22)
-echo(438,514,207,22)
+held(477,494,153,19,34)
 text(32,463,'A new\nsound.',64,'Medium',-.06,lead=.94)
 text(31,733,'Your own\npace.',64,'Medium',-.06,lead=.94)
-rule(850,34,532);text(35,904,'Find your session',30,'Medium',-.045,signal);arrow(541,895,45,40,signal)
+rule(850,34,532);text(35,904,'Find your session',30,'Medium',-.045,paper);arrow(541,895,45,40,paper)
 C.showPage();export('assets/digital/story-',1080,'PNG')
 for w,h in [(728,90),(300,250),(320,50)]:
     begin('Display',w,h,True);page(ink)
     if w==300:
         word(25,82,70)
-        echo(445,299,160,15)
+        held(495,307,115,14,25)
         text(26,206,'Make\nspace.',58,'Medium',-.06,lead=.93)
-        text(28,446,'Plan your visit',31,'Medium',-.035,signal);arrow(236,437,45,29,signal)
+        text(28,446,'Plan your visit',31,'Medium',-.035,paper);arrow(236,437,45,29,paper)
     else:
         word(14,H*.5+12,36)
         if w==728:
             text(204,43,'A festival for close listening.',16,'Medium',-.032)
         else:
             for k in range(5):dot(202+k*34,H/2,2+k*2.7)
-        text(552,H*.5+7,'Programme',21 if w==728 else 25,'Medium',-.02,signal,align='right');arrow(576,H/2,45,17,signal)
+        text(552,H*.5+7,'Programme',21 if w==728 else 25,'Medium',-.02,paper,align='right');arrow(576,H/2,45,17,paper)
     C.showPage();export('assets/digital/ad-',w,'PNG')
     Path('assets/digital/ad-1.png').rename('assets/digital/ad-%dx%d.png'%(w,h))
+
+# Keep the fully typeset print PDF and a vector version of each trimmed plate together.
+# Editable SVG paths preserve the custom circular mark and optical spacing in any editor.
+from zipfile import ZipFile, ZIP_DEFLATED
+poster_file = Path('downloads/INTERVAL-Campaign-Posters.pdf')
+with fitz.open(poster_file) as document, ZipFile('downloads/INTERVAL-Poster-Artwork.zip', 'w', ZIP_DEFLATED) as archive:
+    archive.write(poster_file,poster_file.name)
+    for index, plate in enumerate(document,1):
+        # Crop before vector conversion so the SVG opens at the finished A3 ratio.
+        plate.set_cropbox(plate.trimbox)
+        svg = plate.get_svg_image(text_as_path=True)
+        archive.writestr(f'INTERVAL-{index:02}.svg',svg)

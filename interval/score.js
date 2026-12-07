@@ -15,7 +15,7 @@
     'Keep two marks equal. Change only the time between them.',
     'Remove a circle from a field of identical points.'
   ];
-  let choice = 4, animation = 0, last = 0;
+  let choice = 0, animation = 0, last = 0;
   const dots = [];
   function draw(position) {
     // A short rest at each end of the eight-second cycle.
@@ -27,9 +27,9 @@
         circle = document.createElementNS(field.namespaceURI, 'circle');
         dots.push(circle);
         field.append(circle);
-        circle.setAttribute('fill', ring ? 'none' : signal ? '#d9f44c' : '#f2efe8');
+        circle.setAttribute('fill', ring ? 'none' : signal ? '#fbfaf7' : '#fbfaf7');
         if (ring) {
-          circle.setAttribute('stroke','#f2efe8');
+          circle.setAttribute('stroke','#fbfaf7');
           circle.setAttribute('stroke-width','1.6');
         }
       }
