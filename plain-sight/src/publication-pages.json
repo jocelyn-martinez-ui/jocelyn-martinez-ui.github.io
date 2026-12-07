@@ -1,43 +1,43 @@
 [
   {
     "page": 1,
-    "title": "A second look",
+    "title": "The Observation Archive",
     "chapter": "Cover",
-    "description": "Cover with a large editorial title and the complete seated portrait.",
-    "sourceId": "gesture-seated",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nCOVER\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n01 / 24\nA second\nlook.\nPLAIN SIGHT\nFive source images. Three studies. A practice of\nattention.\n2026 / EDITION 03\n\n\nIMAGE DESCRIPTION\nCover with a large editorial title and the complete seated portrait."
+    "description": "Mulberry cover with the complete anthurium and water glass in a vertical plate.",
+    "sourceId": "arrangement-bloom",
+    "text": "AN INDEPENDENT IMAGE JOURNAL\nPlain\nSight\nThe Observation\nArchive\nOBS. 003    /    A stem holds the room\nGESTURES     /     ARRANGEMENTS     /     IN BETWEEN\nEDITION 04\n\nIMAGE DESCRIPTION\nMulberry cover with the complete anthurium and water glass in a vertical plate."
   },
   {
     "page": 2,
-    "title": "Attention is a medium",
-    "chapter": "Editorial",
-    "description": "Editorial introduction and transparent source-image provenance.",
+    "title": "An archive of the ordinary",
+    "chapter": "Opening note",
+    "description": "An opening note on the small stone beside the glass and the purpose of an observation record.",
     "sourceId": null,
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nEDITORIAL\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n02 / 24\nNothing new.\nSomething\nnoticed.\nA wall beside a seated figure. A stem connecting a dark\nflower to a clear glass. A chair holding the scale of an\nempty room.\nThe material does not change when we look again. The relationships do.\nThis edition moves between the whole image, its existing editorial crops\nand new notes on what those edits make visible.\nThis is a self-directed studio concept by Jocelyn Martinez. All five original image scenes are AI-generated. The\neleven derivatives are crops, not additional photographs. No real shoot, commissioned talent, camera settings\nor client results are implied.\n\n\nIMAGE DESCRIPTION\nEditorial introduction and transparent source-image provenance."
+    "text": "PLAIN SIGHT     /     OPENING NOTE\n02   /   24\nA NOTE ON LOOKING\nNothing is ordinary\nwhen given enough\nattention.\nThere is a small stone to the\nright of the glass. It is easy to\nmiss when the flower is in the\nframe.\nEach record starts with a whole scene. Turn the\npage and something at its edge gets a moment of its\nown.\nJocelyn Martinez    /    Self-directed publication\n\nIMAGE DESCRIPTION\nAn opening note on the small stone beside the glass and the purpose of an observation record."
   },
   {
     "page": 3,
-    "title": "Five sources, three studies",
-    "chapter": "Index",
-    "description": "A five-source image index with chapter and publication page references.",
+    "title": "Index of observations",
+    "chapter": "Contents",
+    "description": "Five small source images form a contents register with stable observation numbers and page destinations.",
     "sourceId": null,
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nINDEX\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n03 / 24\nThe source index.\n01\nA posture, a pause\nGestures / 2 derivative crops\nSOURCE PAGE 06\n02\nThe weight of a fold\nGestures / 2 derivative crops\nSOURCE PAGE 08\n03\nA stem holds the room\nArrangements / 2 derivative crops\nSOURCE PAGE 12\n04\nObjects in conversation\nArrangements / 2 derivative crops\nSOURCE PAGE 14\n05\nA room held by light\nIn Between / 3 derivative crops\nSOURCE PAGE 18\n\n\nIMAGE DESCRIPTION\nA five-source image index with chapter and publication page references."
+    "text": "PLAIN SIGHT     /     CONTENTS\n03   /   24\nThe register\n OBS. 001\nA posture, a pause\nGestures\n06\nOBS. 002\nThe weight of a fold\nGestures\n08\nOBS. 003\nA stem holds the room\nArrangements\n12\nOBS. 004\nObjects in conversation\nArrangements\n14\nOBS. 005\nA room held by light\nIn Between\n18\n\nIMAGE DESCRIPTION\nFive small source images form a contents register with stable observation numbers and page destinations."
   },
   {
     "page": 4,
-    "title": "Observe. Reframe. Read.",
+    "title": "At the edge of a frame",
     "chapter": "Method",
-    "description": "Three editorial actions and the relationship between original images and derivatives.",
-    "sourceId": null,
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nMETHOD\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n04 / 24\nThe frame\nis a choice.\n01\nObserve\nGive the whole image time. Notice where the subject sits and what the\nsurrounding space contributes.\n02\nReframe\nPlace a crop beside its source. Ask what gains emphasis and what\ninformation is lost.\n03\nRead\nFollow the sequence. The next image can offer context, sharpen a detail or\nprovide a pause.\n\n\nIMAGE DESCRIPTION\nThree editorial actions and the relationship between original images and derivatives."
+    "description": "A small wall-led crop with a short score for looking carefully at a single image.",
+    "sourceId": "gesture-seated",
+    "text": "PLAIN SIGHT     /     METHOD\n04   /   24\nA SCORE FOR LOOKING\nFind an edge.\nFollow it.\nSee what stays.\nThe wall beside the seated figure.   OBS. 001 / detail B\n\nIMAGE DESCRIPTION\nA small wall-led crop with a short score for looking carefully at a single image."
   },
   {
     "page": 5,
     "title": "Gestures",
     "chapter": "Gestures",
-    "description": "Chapter opening with the complete fabric portrait, a generous title and a brief human-scale observation.",
+    "description": "Chapter opening for Gestures. The hand lifts. The cloth takes longer to settle.",
     "sourceId": "gesture-fabric",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nGESTURES\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n05 / 24\nSTUDY 01 / PEOPLE · POSTURE · FABRIC\nGestures.\nA body.\nA fold.\nA pause.\nTwo human scenes, observed from\ndifferent distances. Keep room around\nthe gesture before moving closer.\n\n\nIMAGE DESCRIPTION\nChapter opening with the complete fabric portrait, a generous title and a brief human-scale observation."
+    "text": "PLAIN SIGHT     /     GESTURES\n05   /   24\nSTUDY I\nGestures\nPosture and cloth\nThe hand lifts. The\ncloth takes longer\nto settle.\nOBS. 002   /   Detail\n\nIMAGE DESCRIPTION\nChapter opening for Gestures. The hand lifts. The cloth takes longer to settle."
   },
   {
     "page": 6,
@@ -45,15 +45,15 @@
     "chapter": "Gestures",
     "description": "A woman in a dark jacket and ivory trousers sits to the left of a sunlit wall; the empty wall occupies almost half the composition.",
     "sourceId": "gesture-seated",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nGESTURES\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n06 / 24\nORIGINAL GENERATED SOURCE 01\nA posture, a pause\nThe empty wall is active space. Keeping the chair and the cast light in the frame makes the posture\nfeel situated, rather than isolated.\nSOURCE 01 / FULL COMPOSITION — NO ADDITIONAL CROP\n\n\nIMAGE DESCRIPTION\nA woman in a dark jacket and ivory trousers sits to the left of a sunlit wall; the empty wall occupies almost half the composition."
+    "text": "PLAIN SIGHT     /     GESTURES\n06   /   24\nOBS. 001    /    FULL SCENE\nA posture, a pause\nThe chair holds her weight. The wall gives the posture somewhere to\nsettle.\n\nIMAGE DESCRIPTION\nA woman in a dark jacket and ivory trousers sits to the left of a sunlit wall; the empty wall occupies almost half the composition."
   },
   {
     "page": 7,
-    "title": "Presence, or the space beside it.",
+    "title": "The space beside her",
     "chapter": "Gestures",
-    "description": "Two actual crops from the seated source: a close portrait and a wall-led edit.",
+    "description": "Two details of A posture, a pause. Sleeve, hand and knee gather at the same edge. Beyond the chair, light has most of the wall to itself.",
     "sourceId": "gesture-seated",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nGESTURES\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n07 / 24\nFRAMING DECISIONS / SOURCE 01\nPresence, or the\nspace beside it.\nCROP 1 / FROM SOURCE 01\nBring the posture\nforward\nA square edit brings the face, hands and folded\ntrousers into one compact reading. It gains\nintimacy and gives up the breathing room of\nthe original.\nCROP 2 / FROM SOURCE 01\nLet absence take the lead\nMoving attention toward the wall makes the\nfigure partial. The chair edge becomes a trace\nof presence; use this as a pause after the full\nscene, not as a replacement portrait.\nCompare both with the original: plain-sight/light-table.html?source=gesture-seated\n\n\nIMAGE DESCRIPTION\nTwo actual crops from the seated source: a close portrait and a wall-led edit."
+    "text": "PLAIN SIGHT     /     GESTURES\n07   /   24\nOBS. 001   /   DETAILS A & B\nThe space beside her\nA / Sleeve, hand and knee gather at\nthe same edge.\nB / Beyond the chair, light has most of the wall to itself.\n\nIMAGE DESCRIPTION\nTwo details of A posture, a pause. Sleeve, hand and knee gather at the same edge. Beyond the chair, light has most of the wall to itself."
   },
   {
     "page": 8,
@@ -61,31 +61,31 @@
     "chapter": "Gestures",
     "description": "A woman turns her head while lifting ivory fabric at both shoulders; soft folds cross her torso against a warm grey wall.",
     "sourceId": "gesture-fabric",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nGESTURES\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n08 / 24\nORIGINAL GENERATED SOURCE 02\nThe weight of a fold\nThe full portrait holds the relationship between the turned head, raised hands and falling cloth. Its\nvertical format lets the fabric carry the movement.\nSOURCE 02 / FULL COMPOSITION — THE FOLD CONNECTS HAND AND BODY\n\n\nIMAGE DESCRIPTION\nA woman turns her head while lifting ivory fabric at both shoulders; soft folds cross her torso against a warm grey wall."
+    "text": "PLAIN SIGHT     /     GESTURES\n08   /   24\nOBS. 002    /    FULL SCENE\nThe weight of a fold\nA turn of the head pulls the eye upward. The longest fold runs in the\nother direction.\n\nIMAGE DESCRIPTION\nA woman turns her head while lifting ivory fabric at both shoulders; soft folds cross her torso against a warm grey wall."
   },
   {
     "page": 9,
-    "title": "From gesture to material.",
+    "title": "What the cloth holds",
     "chapter": "Gestures",
-    "description": "Two derivatives of the fabric portrait: the head and shoulder, then the fabric alone.",
+    "description": "Two details of The weight of a fold. A lifted hand gathers the cloth at the shoulder. A diagonal of linen continues after the face leaves the frame.",
     "sourceId": "gesture-fabric",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nGESTURES\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n09 / 24\nFRAMING DECISIONS / SOURCE 02\nFrom gesture to material.\nCROP 1 / FROM SOURCE 02\nFollow the turn\nRemoving the lower fabric directs attention to\nthe turn of the head and the hand at the\nshoulder. The composition becomes a gesture\nof attention rather than a study of the garment.\nCROP 2 / FROM SOURCE 02\nRead the material\nTaking the face out of the frame changes the\nsubject to light and material. The diagonal fold\ncarries the eye across the edit; this detail\nbelongs beside its parent image.\nCompare both with the original: plain-sight/light-table.html?source=gesture-fabric\n\n\nIMAGE DESCRIPTION\nTwo derivatives of the fabric portrait: the head and shoulder, then the fabric alone."
+    "text": "PLAIN SIGHT     /     GESTURES\n09   /   24\nOBS. 002   /   DETAILS A & B\nWhat the cloth holds\nA / A lifted hand gathers the cloth at\nthe shoulder.\nB / A diagonal of linen continues after the face leaves the\nframe.\n\nIMAGE DESCRIPTION\nTwo details of The weight of a fold. A lifted hand gathers the cloth at the shoulder. A diagonal of linen continues after the face leaves the frame."
   },
   {
     "page": 10,
-    "title": "Two scenes, one attention",
+    "title": "A fold, held open",
     "chapter": "Gestures",
-    "description": "The two distinct original human scenes are labelled together, followed by a short editorial reflection.",
-    "sourceId": null,
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nGESTURES\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n10 / 24\nA gesture\nleaves a trace.\nSOURCE 01 / SEATED\nSOURCE 02 / FABRIC\nThese are two original generated scenes. Their four derivative crops explore\nposture, absence, attention and material. The sequence gets its variety from\nscale and framing, not a fictional fashion shoot.\n\n\nIMAGE DESCRIPTION\nThe two distinct original human scenes are labelled together, followed by a short editorial reflection."
+    "description": "An enlarged fabric derivative runs to the trim above a dark caption band.",
+    "sourceId": "gesture-fabric",
+    "text": "What lasts\na little longer.\nOBS. 002    /    GESTURES    /    DETAIL B\n\nIMAGE DESCRIPTION\nAn enlarged fabric derivative runs to the trim above a dark caption band."
   },
   {
     "page": 11,
     "title": "Arrangements",
     "chapter": "Arrangements",
-    "description": "Still-life chapter opening with the whole flower composition set against the chapter title.",
+    "description": "Chapter opening for Arrangements. A slight lean keeps the whole arrangement in balance.",
     "sourceId": "arrangement-bloom",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nARRANGEMENTS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n11 / 24\nSTUDY 02 / OBJECTS · TEXTURE · BALANCE\nArrange-\nments.\nOne dark flower. One clear\nglass. A small conversation.\nTwo still lifes organized by the\nrelationships between ordinary things.\n\n\nIMAGE DESCRIPTION\nStill-life chapter opening with the whole flower composition set against the chapter title."
+    "text": "PLAIN SIGHT     /     ARRANGEMENTS\n11   /   24\nSTUDY II\nArrangements\nGlass, linen and stone\nA slight lean keeps\nthe whole\narrangement in\nbalance.\nOBS. 003   /   Full scene\n\nIMAGE DESCRIPTION\nChapter opening for Arrangements. A slight lean keeps the whole arrangement in balance."
   },
   {
     "page": 12,
@@ -93,15 +93,15 @@
     "chapter": "Arrangements",
     "description": "A burgundy anthurium leans above a clear glass of water on a pale stone block, with rumpled linen to the left and a small stone to the right.",
     "sourceId": "arrangement-bloom",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nARRANGEMENTS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n12 / 24\nORIGINAL GENERATED SOURCE 03\nA stem holds the room\nA narrow stem connects two different visual weights: the dark flower above and the glass below. The\nlinen and stone keep the arrangement from becoming perfectly symmetrical.\nSOURCE 03 / FULL COMPOSITION — FLOWER, GLASS, LINEN, STONE\n\n\nIMAGE DESCRIPTION\nA burgundy anthurium leans above a clear glass of water on a pale stone block, with rumpled linen to the left and a small stone to the right."
+    "text": "PLAIN SIGHT     /     ARRANGEMENTS\n12   /   24\nOBS. 003    /    FULL SCENE\nA stem holds the room\nThe dark flower catches the eye first. Below it, the waterline cuts the\nstem in two.\n\nIMAGE DESCRIPTION\nA burgundy anthurium leans above a clear glass of water on a pale stone block, with rumpled linen to the left and a small stone to the right."
   },
   {
     "page": 13,
-    "title": "The stem, or the weight below.",
+    "title": "Below the bloom",
     "chapter": "Arrangements",
-    "description": "Two actual crops from the flower source isolate the flower-and-glass relationship and the material base.",
+    "description": "Two details of A stem holds the room. The flower and stem hold together in a narrow frame. Glass, cloth and stone share a ledge. The flower is just outside it.",
     "sourceId": "arrangement-bloom",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nARRANGEMENTS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n13 / 24\nFRAMING DECISIONS / SOURCE 03\nThe stem, or the weight below.\nCROP 1 / FROM SOURCE 03\nKeep the vertical\nconversation\nThis tighter vertical edit keeps the flower and\nwater connected while removing the pedestal.\nIt makes the fragile stem more prominent and\nthe setting less important.\nCROP 2 / FROM SOURCE 03\nGive weight to the base\nThe base edit exchanges the flower for three\nsurfaces: glass, linen and stone. Their different\nedges and textures become the subject. The\nabsent flower is understood through the\noriginal.\nCompare both with the original: plain-sight/light-table.html?source=arrangement-bloom\n\n\nIMAGE DESCRIPTION\nTwo actual crops from the flower source isolate the flower-and-glass relationship and the material base."
+    "text": "PLAIN SIGHT     /     ARRANGEMENTS\n13   /   24\nOBS. 003   /   DETAILS A & B\nBelow the bloom\nA / The flower and stem hold together\nin a narrow frame.\nB / Glass, cloth and stone share a ledge. The flower is just\noutside it.\n\nIMAGE DESCRIPTION\nTwo details of A stem holds the room. The flower and stem hold together in a narrow frame. Glass, cloth and stone share a ledge. The flower is just outside it."
   },
   {
     "page": 14,
@@ -109,31 +109,31 @@
     "chapter": "Arrangements",
     "description": "A pale sculptural vase, leafy branch, cut pomegranates and a stemmed glass sit on a cloth-covered table in diagonal sunlight.",
     "sourceId": "arrangement-table",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nARRANGEMENTS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n14 / 24\nORIGINAL GENERATED SOURCE 04\nObjects in conversation\nThe vase anchors the left side while the branch reaches right. The glass and fruit bridge their\ndifferent scales. A diagonal band of light ties the objects together.\nSOURCE 04 / FULL COMPOSITION — A HEAVY VASE AND A REACHING BRANCH\n\n\nIMAGE DESCRIPTION\nA pale sculptural vase, leafy branch, cut pomegranates and a stemmed glass sit on a cloth-covered table in diagonal sunlight."
+    "text": "PLAIN SIGHT     /     ARRANGEMENTS\n14   /   24\nOBS. 004    /    FULL SCENE\nObjects in conversation\nThe fruit weighs down one end of the table. A thin branch reaches\ntoward the other.\n\nIMAGE DESCRIPTION\nA pale sculptural vase, leafy branch, cut pomegranates and a stemmed glass sit on a cloth-covered table in diagonal sunlight."
   },
   {
     "page": 15,
-    "title": "Weight and counterweight.",
+    "title": "The weight of a table",
     "chapter": "Arrangements",
-    "description": "Two crops from the table source: the clustered objects and the lighter diagonal composition.",
+    "description": "Two details of Objects in conversation. The vessel, fruit and glass make a compact group. The glass sits beneath a branch and a descending band of sunlight.",
     "sourceId": "arrangement-table",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nARRANGEMENTS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n15 / 24\nFRAMING DECISIONS / SOURCE 04\nWeight and counterweight.\nCROP 1 / FROM SOURCE 04\nCollect the visual weight\nThe lower, wider edit gathers the vase, glass\nand fruit into a dense cluster. It strengthens\nmaterial relationships while reducing the\noriginal's airy branch and wall.\nCROP 2 / FROM SOURCE 04\nLet light organize the\nimage\nRemoving the heavy vase leaves the branch and\nglass suspended across the light. The diagonal\nnow organizes the image. Compare the quieter\nbalance with the clustered object edit.\nCompare both with the original: plain-sight/light-table.html?source=arrangement-table\n\n\nIMAGE DESCRIPTION\nTwo crops from the table source: the clustered objects and the lighter diagonal composition."
+    "text": "PLAIN SIGHT     /     ARRANGEMENTS\n15   /   24\nOBS. 004   /   DETAILS A & B\nThe weight of a table\nA / The vessel, fruit and glass make a\ncompact group.\nB / The glass sits beneath a branch and a descending\nband of sunlight.\n\nIMAGE DESCRIPTION\nTwo details of Objects in conversation. The vessel, fruit and glass make a compact group. The glass sits beneath a branch and a descending band of sunlight."
   },
   {
     "page": 16,
-    "title": "A table is a small stage",
+    "title": "Between two glasses",
     "chapter": "Arrangements",
-    "description": "An editorial pause with material detail from each of the two still-life sources.",
+    "description": "Two glass details from different arrangements sit across a shared horizontal rule.",
     "sourceId": "arrangement-table",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nARRANGEMENTS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n16 / 24\nObjects\nare always\nin dialogue.\nFROM SOURCE 03 / BASE\nFROM SOURCE 04 / OBJECTS\n\n\nIMAGE DESCRIPTION\nAn editorial pause with material detail from each of the two still-life sources."
+    "text": "PLAIN SIGHT     /     ARRANGEMENTS\n16   /   24\nBetween\ntwo glasses.\nOBS. 003    /    LOW GLASS\nOBS. 004    /    STEMMED GLASS\nOne sits on stone. The other seems to stand\nabove the cloth on the finest thread.\n\nIMAGE DESCRIPTION\nTwo glass details from different arrangements sit across a shared horizontal rule."
   },
   {
     "page": 17,
     "title": "In Between",
     "chapter": "In Between",
-    "description": "An unobscured chapter title beside the tall window crop of the room and a short reflection.",
+    "description": "Chapter opening for In Between. The chair gives the empty room someone’s measure.",
     "sourceId": "between-room",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nIN BETWEEN\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n17 / 24\nSTUDY 03 / SPACE · GEOMETRY · LIGHT\nIn Between.\nAlmost\nnothing.\nAnd enough.\nOne room. Three closer\nreadings.\n\n\nIMAGE DESCRIPTION\nAn unobscured chapter title beside the tall window crop of the room and a short reflection."
+    "text": "PLAIN SIGHT     /     IN BETWEEN\n17   /   24\nSTUDY III\nIn Between\nA room and its light\nThe chair gives the\nempty room\nsomeone’s\nmeasure.\nOBS. 005   /   Detail\n\nIMAGE DESCRIPTION\nChapter opening for In Between. The chair gives the empty room someone’s measure."
   },
   {
     "page": 18,
@@ -141,54 +141,54 @@
     "chapter": "In Between",
     "description": "An empty wooden chair stands beside a tall opening in a warm stone room; a sharp triangle of sunlight crosses the wall and floor.",
     "sourceId": "between-room",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nIN BETWEEN\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n18 / 24\nORIGINAL GENERATED SOURCE 05\nA room held by light\nThe opening, chair and triangle of light establish three different geometries. Keeping them together\nmakes the empty space feel inhabited without adding a figure.\nSOURCE 05 / FULL COMPOSITION — ONE ROOM, NOT SEVERAL LOCATIONS\n\n\nIMAGE DESCRIPTION\nAn empty wooden chair stands beside a tall opening in a warm stone room; a sharp triangle of sunlight crosses the wall and floor."
+    "text": "PLAIN SIGHT     /     IN BETWEEN\n18   /   24\nOBS. 005    /    FULL SCENE\nA room held by light\nThe chair is just far enough from the doorway to leave a path for the\nlight.\n\nIMAGE DESCRIPTION\nAn empty wooden chair stands beside a tall opening in a warm stone room; a sharp triangle of sunlight crosses the wall and floor."
   },
   {
     "page": 19,
-    "title": "Make a threshold",
+    "title": "Through the opening",
     "chapter": "In Between",
-    "description": "A tall window crop appears beside a small full-source reference and its actual framing note.",
+    "description": "The tall doorway crop occupies the left page edge beside a small view of its parent scene.",
     "sourceId": "between-room",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nIN BETWEEN\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n19 / 24\nFRAMING DECISION / SOURCE 05\nMake a threshold.\nORIGINAL / SOURCE 05\nThis tall edit removes the chair and lets\nthe opening become a threshold. The\nvertical edge frames a small glimpse\noutside, while the floor light keeps the\nspace connected.\nCROP 01 / FROM SOURCE 05\n\n\nIMAGE DESCRIPTION\nA tall window crop appears beside a small full-source reference and its actual framing note."
+    "text": "PLAIN SIGHT     /     IN BETWEEN\n19   /   24\nOBS. 005 / DETAIL A\nThrough\nthe opening\nWith the chair outside the\nframe, the sliver of tree is\nenough to suggest another\nplace.\nThe full room\n\nIMAGE DESCRIPTION\nThe tall doorway crop occupies the left page edge beside a small view of its parent scene."
   },
   {
     "page": 20,
-    "title": "Scale and the path of light",
+    "title": "The chair and its shadow",
     "chapter": "In Between",
-    "description": "The chair crop and floor-shadow crop show two different framings of the same room.",
+    "description": "Two room details isolate the chair and the passage of sunlight across the floor.",
     "sourceId": "between-room",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nIN BETWEEN\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n20 / 24\nFRAMING DECISIONS / SOURCE 05\nA trace of presence.\nCROP 02 / CHAIR\nThe chair gives the room a human scale even\nwhen no person is present. Removing the\nopening concentrates the relationship\nbetween its rigid edges and the sloping light.\nCROP 03 / SHADOW\nThe wider floor edit connects opening and chair\nthrough shadow. It changes a vertical room into\na horizontal sequence, useful as a closing image\nafter the more enclosed crops.\n\n\nIMAGE DESCRIPTION\nThe chair crop and floor-shadow crop show two different framings of the same room."
+    "text": "PLAIN SIGHT     /     IN BETWEEN\n20   /   24\nOBS. 005   /   DETAILS B & C\nThe chair and its shadow\nB   /   A chair for scale.\nC / Across the floor, a bright edge joins chair\nand opening.\n\nIMAGE DESCRIPTION\nTwo room details isolate the chair and the passage of sunlight across the floor."
   },
   {
     "page": 21,
-    "title": "One room, three edits",
+    "title": "Anatomy of a room",
     "chapter": "In Between",
-    "description": "A lineage diagram groups the original room image with all three of its actual derivative crops.",
+    "description": "A contact sheet pairs the complete room with all three derivatives, labelled A through C.",
     "sourceId": "between-room",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nIN BETWEEN\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n21 / 24\nOne room.\nThree readings.\nORIGINAL / SOURCE 05\nCROP 1\nThreshold\nCROP 2\nHuman scale\nCROP 3\nLight across\nThe derivatives stay attached to their parent. A contact sheet can reveal an\neditorial decision without pretending to document exposures that never\nhappened.\n\n\nIMAGE DESCRIPTION\nA lineage diagram groups the original room image with all three of its actual derivative crops."
+    "text": "PLAIN SIGHT     /     IN BETWEEN\n21   /   24\nOne room, three edits\nOBS. 005   /   FULL SCENE\nA    /    Opening\nB    /    Chair\nC    /    Floor\nThree frames share the same source.\nEach one shifts the room’s centre of\ngravity.\n\nIMAGE DESCRIPTION\nA contact sheet pairs the complete room with all three derivatives, labelled A through C."
   },
   {
     "page": 22,
-    "title": "The same attention",
-    "chapter": "Synthesis",
-    "description": "Three labelled original sources connect the human, still-life and architectural studies.",
+    "title": "A small exercise",
+    "chapter": "Field assignment",
+    "description": "A practical field exercise for making a personal photograph of an object and a changing shadow.",
     "sourceId": null,
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nSYNTHESIS\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n22 / 24\nDifferent subjects.\nThe same attention.\nSOURCE 02\nGestures\nSOURCE 03\nArrangements\nSOURCE 05\nIn Between\nA fold, a stem, a band of light. Repeated warmth and directional light connect\nthe image world. Different spatial relationships keep the three studies distinct.\n\n\nIMAGE DESCRIPTION\nThree labelled original sources connect the human, still-life and architectural studies."
+    "text": "PLAIN SIGHT     /     FIELD ASSIGNMENT\n22   /   24\nFIELD ASSIGNMENT\nLeave the chair\nwhere it is.\nChoose a subject\nA glass of water, a folded sleeve or an empty chair by a\nwindow.\nKeep the frame\nMake one wide photograph. Wait until the shadow moves\nand make a second from the same place.\nWrite one line\nName the first thing you saw and the thing you almost\nmissed. Keep both uncropped files.\n\nIMAGE DESCRIPTION\nA practical field exercise for making a personal photograph of an object and a changing shadow."
   },
   {
     "page": 23,
-    "title": "A transparent edition",
+    "title": "Colophon",
     "chapter": "Colophon",
-    "description": "Production details, image provenance, authorship and the limits of this digital review edition.",
+    "description": "Design, photographic provenance, typography, edition format and physical proofing status.",
     "sourceId": null,
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nCOLOPHON\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n23 / 24\nLook once.\nLook again.\nCREATOR\nJocelyn Martinez / self-directed concept, visual identity, editorial art direction and interface\nreconstruction.\nIMAGE PROVENANCE\nFive existing AI-generated source scenes. Eleven existing derivative crops. New authored\nframing notes. No shoot, real models, camera settings, client campaign or user-study findings\nare implied.\nPRODUCTION\n24 A4 portrait pages, 210 × 297 mm. RGB digital-review PDF; no external bleed, commercial\npreflight or physical proof. Effective image resolution varies. A printer-ready edition needs\nsource-resolution and color-profile review.\nTYPE & SOURCE\nBodoni Moda and DM Sans, embedded under SIL Open Font License. Editable layout source:\nplain-sight/src/build_publication.py. All original source images and the previous edition are\npreserved.\nContinue the observation online: jocelyn-martinez-ui.github.io/plain-sight/\n\n\nIMAGE DESCRIPTION\nProduction details, image provenance, authorship and the limits of this digital review edition."
+    "text": "PLAIN SIGHT     /     COLOPHON\n23   /   24\nColophon\nDirection & design\nJocelyn Martinez. A self-directed portfolio project in\nphotographic editing, publication design and digital\nexhibition.\nImage material\nFive existing AI-generated scenes and eleven editorial\ncrops derived from those scenes. Observation numbers\nidentify images across media.\nType & colour\nBodoni Moda and DM Sans. Paper, soft ink and mulberry\ncarry the edition. Sage and faded rose divide the\nstudies.\nProduction\n24 A4 portrait pages. Embedded type and RGB images.\nDigital review edition with trim-edge compositions.\nPhysical papers, bleed and press colour require printer\nproofing.\nOpen the observation archive online\n\nIMAGE DESCRIPTION\nDesign, photographic provenance, typography, edition format and physical proofing status."
   },
   {
     "page": 24,
-    "title": "The ordinary, observed differently",
+    "title": "A place to return to",
     "chapter": "Back cover",
-    "description": "Closing statement and an original still-life composition.",
-    "sourceId": "arrangement-table",
-    "text": "PLAIN SIGHT / OBSERVATION EDITION\nBACK COVER\nTHE ORDINARY, OBSERVED DIFFERENTLY.\n24 / 24\nThe ordinary,\nobserved\ndifferently.\nPLAIN SIGHT / STUDIES 01–03\nFIVE SOURCES. ELEVEN CROPS. A SECOND LOOK.\n\n\nIMAGE DESCRIPTION\nClosing statement and an original still-life composition."
+    "description": "A small room detail and a final invitation on the mulberry back cover.",
+    "sourceId": "between-room",
+    "text": "OBS. 005   /   DETAIL B\nA place to\nreturn to.\nPLAIN SIGHT     /     THE OBSERVATION ARCHIVE\n\nIMAGE DESCRIPTION\nA small room detail and a final invitation on the mulberry back cover."
   }
 ]

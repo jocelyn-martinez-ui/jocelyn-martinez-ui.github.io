@@ -1,16 +1,18 @@
-# PLAIN SIGHT — Print & Production Notes
+# Plain Sight — print and production notes
 
-## Observation edition / 03
+## Observation Archive, edition 04
 
-- **Document:** `downloads/PLAIN_SIGHT_Studies_01-03.pdf`
-- **Actual page count:** 24 complete designed pages (not mocked-up spreads)
-- **Trim/page size:** A4 portrait, 210 × 297 mm, 595.28 × 841.89 pt
-- **Working safe area:** 40pt (about 14mm) for the main grid; running folios sit outside this area
-- **Color:** RGB composite PDF meant for **digital review and print concept evaluation**, not validated commercial CMYK output
-- **Bleed:** **No external 3 mm bleed included.** Full-bleed-looking compositions reach the document trim edge only; a commercial printer would require extending artwork to a supplied bleed size.
-- **Raster source size:** Primarily ~1024–1400 px on long dimensions; variable effective DPI. Suitable for screen presentation; not guaranteed at 300 DPI for a full A4 page.
-- **Fonts:** Bodoni Moda and DM Sans are embedded by ReportLab under the SIL Open Font License. License copies are preserved in `src/fonts/`.
-- **Printer/supplier proof:** None. No spot colors, Pantone system or physical proof is claimed.
+| Artwork | Format verified with Poppler | Placed raster resolution |
+| --- | --- | --- |
+| [Reading edition](../downloads/PLAIN_SIGHT_Studies_01-03.pdf) | 24 pages, A4 portrait, 210 × 297 mm | 109–1244 ppi |
+| [Exhibition poster](../downloads/PLAIN_SIGHT_Observation_Poster.pdf) | 1 page, A3 portrait, 297 × 420 mm | 156 ppi |
+| [Observation card](../downloads/PLAIN_SIGHT_Observation_Card.pdf) | 2 sides, A6 landscape, 148 × 105 mm | 273 ppi on the illustrated side |
+
+These are finished RGB review artworks. Type stays vector and the Bodoni Moda and DM Sans fonts used for lettering are embedded. The book uses a 36-point primary margin with intentional edge plates. The media, trim and bleed boundaries coincide. An external bleed, output intent, conversion to a printer's target profile, imposition and a physical proof are pending. The lower-resolution images require a size or source-resolution decision for print.
+
+The two-sided card suggests an uncoated writable stock. The poster uses a solid mulberry field. Paper finish and ink coverage are design proposals. A physical sample is needed to assess the dark field, highlight detail and legibility at viewing distance.
+
+The production source is [build_publication.py](../src/build_publication.py). It embeds the five existing AI-generated source scenes and selected derivatives, writes the final PDFs, and renders the reader pages and exhibition previews from those PDFs. The downloadable edition-02 file and earlier identity guide remain available. Edition 03 can be retrieved from the baseline commit listed in the [verification notes](observation-archive/verification.md).
 
 ## Previous-edition identity guide
 

@@ -79,9 +79,18 @@
       text('#' + kind + '-title', item.title);
       text('#' + kind + '-note', item.note);
     }
-    text('#source-identity', 'SOURCE ' + source.number);
-    text('#crop-identity', 'FROM SOURCE ' + source.number + ' / CROP ' + (source.crops.indexOf(crop) + 1));
-    text('#source-meta', 'SOURCE ' + source.number + ' / ' + source.seriesName.toUpperCase());
+    const [left, top, width, height] = crop.bounds;
+    const boundary = $('#crop-boundary');
+    boundary.style.left = 100 * left / source.width + '%';
+    boundary.style.top = 100 * top / source.height + '%';
+    boundary.style.width = 100 * width / source.width + '%';
+    boundary.style.height = 100 * height / source.height + '%';
+    boundary.hidden = !$('#bounds-toggle').checked;
+    const record = 'OBS. ' + source.number.padStart(3, '0');
+    const letter = String.fromCharCode(65 + source.crops.indexOf(crop));
+    text('#source-identity', record);
+    text('#crop-identity', record + ' / DETAIL ' + letter);
+    text('#source-meta', record + ' / ' + source.seriesName.toUpperCase());
     text('#table-status', 'Source ' + source.number + ', ' + source.title + '. Comparing: ' + crop.title + '.');
     $('#table-look').dataset.look = source.id;
     $('#table-look').href = 'light-table.html' + model.query(location.search, {look:source.id});
@@ -95,6 +104,7 @@
     event.preventDefault(); navigate({source:link.dataset.selectSource, crop:null});
   }));
   $('#crop-select')?.addEventListener('change', event => navigate({crop:event.target.value}));
+  $('#bounds-toggle')?.addEventListener('change', event => { $('#crop-boundary').hidden = !event.target.checked; });
   $('#guide-toggle')?.addEventListener('change', event => all('[data-guides]').forEach(guide => { guide.hidden = !event.target.checked; }));
   all('.inspection-frame img').forEach(image => image.addEventListener('error', () => { $('#table-error').hidden = false; }));
 
@@ -111,7 +121,12 @@
     if (!viewer || typeof viewer.showModal !== 'function') return;
     const item = state().look;
     if (!item) {
-      if (viewer.open) { viewer.close(); origin?.focus({preventScroll:true}); }
+      if (viewer.open) {
+        viewer.close();
+        // Let history restore the fragment before returning keyboard focus.
+        const trigger = origin;
+        requestAnimationFrame(() => { if (!viewer.open) trigger?.focus({preventScroll:true}); });
+      }
       lastLook = null; return;
     }
     const list = viewerSequence(item);
@@ -120,7 +135,7 @@
       setImage($('#viewer-image'), item);
       $('#viewer-image').sizes = '(max-width: 760px) 90vw, 70vw';
       text('#viewer-title', item.title);
-      text('#viewer-series', 'SOURCE ' + item.number + ' / ' + item.seriesName);
+      text('#viewer-series', 'OBS. ' + item.number.padStart(3, '0') + ' / ' + item.seriesName);
       text('#viewer-note', item.note);
       $('#viewer-inspect').href = 'light-table.html?source=' + item.id;
       $('#viewer-direct').href = 'assets/images/' + item.id + '.webp';
@@ -172,6 +187,14 @@
       text('#page-title',item.title); text('#page-description',item.description); text('#page-transcript',item.text);
       $('#page-source').href = item.sourceId ? 'light-table.html?source=' + item.sourceId : 'light-table.html';
       $('#page-source').textContent = item.sourceId ? 'Inspect this image’s framing ↗' : 'Inspect the source images ↗';
+      const source = sources.find(record => record.id === item.sourceId);
+      const related = source?.crops.filter(crop => crop.page === selected) || [];
+      $('#page-details').replaceChildren(...related.map(crop => {
+        const link = document.createElement('a');
+        link.href = 'light-table.html?source=' + source.id + '&crop=' + crop.id;
+        link.textContent = 'Detail ' + String.fromCharCode(65 + source.crops.indexOf(crop)) + ' · ' + crop.title;
+        return link;
+      }));
       $('#page-select').value = String(selected);
       $('[data-page-prev]').disabled = selected === 1;
       $('[data-page-next]').disabled = selected === pages.length;
@@ -217,12 +240,12 @@
   if (motion) {
     const preference = matchMedia('(prefers-reduced-motion: reduce)');
     const applyMotionPreference = () => {
-      if (preference.matches) { $('#motion-scene').classList.remove('is-playing'); motion.setAttribute('aria-pressed','false'); }
+      if (preference.matches) { $('#motion-scene').classList.remove('is-playing','has-started'); motion.setAttribute('aria-pressed','false'); }
       motion.disabled = preference.matches;
       motion.textContent = preference.matches ? 'Motion reduced' : ($('#motion-scene').classList.contains('is-playing') ? 'Pause motion' : 'Play motion');
       text('#motion-status',preference.matches ? 'Your reduced-motion preference is respected. The static composition is shown.' : ($('#motion-scene').classList.contains('is-playing') ? 'Motion is playing. You can pause it at any time.' : 'Motion is paused.'));
     };
-    motion.addEventListener('click', () => { if (preference.matches) return; const playing=$('#motion-scene').classList.toggle('is-playing'); motion.setAttribute('aria-pressed',String(playing)); applyMotionPreference(); });
+    motion.addEventListener('click', () => { if (preference.matches) return; $('#motion-scene').classList.add('has-started'); const playing=$('#motion-scene').classList.toggle('is-playing'); motion.setAttribute('aria-pressed',String(playing)); applyMotionPreference(); });
     preference.addEventListener('change',applyMotionPreference); applyMotionPreference();
   }
   function sync() { renderIndex(); renderTable(); renderPublication(); renderViewer(); }

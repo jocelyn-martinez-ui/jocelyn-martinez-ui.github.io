@@ -1,164 +1,338 @@
-"""Reproducible 24-page editorial edition and its exact web page previews."""
-from pathlib import Path
-import json, subprocess, shutil
+"""Build the Observation Archive reading edition and exhibition specimens.
+
+Run from any directory with ReportLab, Pillow, pypdf and Poppler installed.
+Coordinates throughout the layout are points measured from the top left.
+"""
+import json
+import subprocess
 from io import BytesIO
-from reportlab.pdfgen import canvas
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from PIL import Image
+from pypdf import PdfReader
+from reportlab.lib.colors import HexColor
+from reportlab.lib.pagesizes import A3, A4, A6, landscape
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.lib.colors import HexColor
-from reportlab.lib.utils import ImageReader
-from PIL import Image, ImageDraw
-from pypdf import PdfReader
-R=Path(__file__).resolve().parents[1];W,H=595.2756,841.8898;M=40
-PAPER='#f2efe8';INK='#282824';RED='#723e43';MUTED='#62615a';RULE='#b6b3a9'
-for name,file in [('Display','BodoniModa-Regular.ttf'),('Italic','BodoniModa-Italic.ttf'),('Body','DMSans-Regular.ttf'),('Medium','DMSans-Medium.ttf')]:pdfmetrics.registerFont(TTFont(name,str(R/'src/fonts'/file)))
-D=json.loads((R/'src/collection.json').read_text());records={x['id']:x for s in D for x in [s,*s['crops']]}
-output=R/'downloads/PLAIN_SIGHT_Studies_01-03.pdf';archive=R/'downloads/archive/PLAIN_SIGHT_Studies_Edition02.pdf';archive.parent.mkdir(exist_ok=True)
-if not archive.exists():shutil.copyfile(output,archive)
-c=canvas.Canvas(str(output),pagesize=(W,H),pageCompression=1)
-c.setTitle('PLAIN SIGHT — The observation edition');c.setAuthor('Jocelyn Martinez');c.setSubject('Five generated image sources, eleven editorial crops, three photographic studies. Digital review specimen.')
-pages=[];cur={}
-def txt(text,x,y,size=11,font='Body',color=INK):
- c.setFillColor(HexColor(color));c.setFont(font,size);c.drawString(x,y,text)
-def lines(text,x,y,size=40,font='Display',leading=None,color=INK):
- for t in text.split('\n'):txt(t,x,y,size,font,color);y-=leading or size*1.05
- return y
-def para(text,x,y,width=330,size=12,color=INK,font='Body'):
- words=text.split();line=''
- for word in words:
-  trial=(line+' '+word).strip()
-  if pdfmetrics.stringWidth(trial,font,size)>width and line:txt(line,x,y,size,font,color);y-=size*1.5;line=word
-  else:line=trial
- if line:txt(line,x,y,size,font,color);y-=size*1.5
- return y
+from reportlab.pdfgen.canvas import Canvas
 
-def line(x,y,w,color=RULE):c.setStrokeColor(HexColor(color));c.setLineWidth(.5);c.line(x,y,x+w,y)
-def image(id,x,y,w,h):
- im=Image.open(R/f'assets/images/{id}.webp');iw,ih=im.size;scale=min(w/iw,h/ih);dw,dh=iw*scale,ih*scale;buf=BytesIO();im.convert('RGB').save(buf,format='JPEG',quality=92,optimize=True);buf.seek(0);c.drawImage(ImageReader(buf),x+(w-dw)/2,y+(h-dh)/2,dw,dh,mask='auto');return dw,dh
+ROOT = Path(__file__).resolve().parents[1]
+PAPER, INK, MULBERRY = '#F1EEE6', '#33342E', '#543038'
+LINEN, SAGE, ROSE, MUTE = '#D8D2C6', '#C8CCB9', '#DBC5BC', '#58594F'
+SOURCES = json.loads((ROOT / 'src/collection.json').read_text())
+for family, file in [('Roman', 'BodoniModa-Regular'), ('Italic', 'BodoniModa-Italic'),
+                     ('Sans', 'DMSans-Regular'), ('Medium', 'DMSans-Medium')]:
+    pdfmetrics.registerFont(TTFont(family, str(ROOT / f'src/fonts/{file}.ttf')))
 
-def base(n,title,chapter,description,source=None,dark=False):
- global cur
- c.setFillColor(HexColor(INK if dark else PAPER));c.rect(0,0,W,H,fill=1,stroke=0)
- col=PAPER if dark else INK
- txt('PLAIN SIGHT / OBSERVATION EDITION',M,H-32,9,'Medium',col);txt(chapter.upper(),W-190,H-32,9,'Body',col)
- line(M,H-45,W-2*M,'#66675f' if dark else RULE)
- line(M,42,W-2*M,'#66675f' if dark else RULE);txt('THE ORDINARY, OBSERVED DIFFERENTLY.',M,25,8,'Body',col);txt(f'{n:02d} / 24',W-78,25,9,'Medium',col)
- cur={'page':n,'title':title,'chapter':chapter,'description':description,'sourceId':source}
- c.bookmarkPage(f'page-{n}');
- if n in [1,5,11,17,23]:c.addOutlineEntry(title,f'page-{n}',0,False)
-def done():pages.append(cur.copy());c.showPage()
-def source_page(n,s,subtitle):
- base(n,s['title'],s['seriesName'],s['alt'],s['id'])
- txt('ORIGINAL GENERATED SOURCE '+s['number'],M,H-78,10,'Medium',RED)
- lines(s['title'],M,H-123,33)
- image(s['id'],M,170,W-2*M,480)
- para(s['note'],M,134,W-2*M,11)
- txt(subtitle,M,64,9,'Medium',MUTED);done()
-def crop_page(n,s,title,desc):
- base(n,title,s['seriesName'],desc,s['id'])
- txt('FRAMING DECISIONS / SOURCE '+s['number'],M,H-78,10,'Medium',RED)
- if n == 7:lines('Presence, or the\nspace beside it.',M,H-124,35,leading=42)
- else:para(title,M,H-124,W-2*M,35,font='Display')
- # Distinct source/crop hierarchy; two variants never become two exposures.
- cs=s['crops'][:2];gap=24;cw=(W-2*M-gap)/2
- for i,cr in enumerate(cs):
-  x=M+i*(cw+gap);image(cr['id'],x,330,cw,305)
-  txt('CROP '+str(i+1)+' / FROM SOURCE '+s['number'],x,308,9,'Medium',RED)
-  y=para(cr['title'],x,279,cw,20,font='Display')
-  para(cr['note'],x,y-18,cw,11)
- txt('Compare both with the original: plain-sight/light-table.html?source='+s['id'],M,64,8,'Body',MUTED);done()
-base(1,'A second look','Cover','Cover with a large editorial title and the complete seated portrait.','gesture-seated')
-lines('A second',M,H-160,82);lines('look.',M,H-244,98,'Italic',color=RED)
-image('gesture-seated',M,195,W-2*M,340)
-txt('PLAIN SIGHT',M,148,20,'Medium');para('Five source images. Three studies. A practice of attention.',M,115,310,12);txt('2026 / EDITION 03',W-158,115,10,'Medium');done()
-base(2,'Attention is a medium','Editorial','Editorial introduction and transparent source-image provenance.')
-lines('Nothing new.\nSomething\nnoticed.',M,H-150,66)
-para('A wall beside a seated figure. A stem connecting a dark flower to a clear glass. A chair holding the scale of an empty room.',M,390,390,15)
-para('The material does not change when we look again. The relationships do. This edition moves between the whole image, its existing editorial crops and new notes on what those edits make visible.',M,284,410,12)
-line(M,170,W-2*M)
-para('This is a self-directed studio concept by Jocelyn Martinez. All five original image scenes are AI-generated. The eleven derivatives are crops, not additional photographs. No real shoot, commissioned talent, camera settings or client results are implied.',M,146,W-2*M,10,color=MUTED);done()
-base(3,'Five sources, three studies','Index','A five-source image index with chapter and publication page references.')
-lines('The source index.',M,H-130,48)
-for i,s in enumerate(D):
- y=H-245-i*111;image(s['id'],M,y-24,74,88);txt(s['number'],M+94,y+39,27,'Display',RED);txt(s['title'],M+140,y+43,15,'Medium');txt(s['seriesName']+' / '+str(len(s['crops']))+' derivative crops',M+140,y+20,10);txt('SOURCE PAGE '+str(s['page']).zfill(2),M+140,y-2,9,'Medium',MUTED);line(M,y-38,W-2*M)
-done()
-base(4,'Observe. Reframe. Read.','Method','Three editorial actions and the relationship between original images and derivatives.',dark=True)
-lines('The frame\nis a choice.',M,H-170,71,color=PAPER)
-for y,num,title,body in [(415,'01','Observe','Give the whole image time. Notice where the subject sits and what the surrounding space contributes.'),(295,'02','Reframe','Place a crop beside its source. Ask what gains emphasis and what information is lost.'),(175,'03','Read','Follow the sequence. The next image can offer context, sharpen a detail or provide a pause.')]:
- txt(num,M,y,26,'Display',PAPER);txt(title,M+65,y+4,18,'Medium',PAPER);para(body,M+65,y-23,390,11,PAPER)
-done()
-base(5,'Gestures','Gestures','Chapter opening with the complete fabric portrait, a generous title and a brief human-scale observation.','gesture-fabric')
-txt('STUDY 01 / PEOPLE · POSTURE · FABRIC',M,H-84,10,'Medium',RED);lines('Gestures.',M,H-183,82)
-image('gesture-fabric',310,170,245,420);lines('A body.\nA fold.\nA pause.',M,400,33,'Italic');para('Two human scenes, observed from different distances. Keep room around the gesture before moving closer.',M,250,220,12);done()
-source_page(6,D[0],'SOURCE 01 / FULL COMPOSITION — NO ADDITIONAL CROP')
-crop_page(7,D[0],'Presence, or the space beside it.','Two actual crops from the seated source: a close portrait and a wall-led edit.')
-source_page(8,D[1],'SOURCE 02 / FULL COMPOSITION — THE FOLD CONNECTS HAND AND BODY')
-crop_page(9,D[1],'From gesture to material.','Two derivatives of the fabric portrait: the head and shoulder, then the fabric alone.')
-base(10,'Two scenes, one attention','Gestures','The two distinct original human scenes are labelled together, followed by a short editorial reflection.',dark=True)
-lines('A gesture\nleaves a trace.',M,H-150,58,color=PAPER)
-image('gesture-seated',M,280,290,260);image('gesture-fabric',360,280,195,350)
-txt('SOURCE 01 / SEATED',M,252,10,'Medium',PAPER);txt('SOURCE 02 / FABRIC',360,252,10,'Medium',PAPER)
-para('These are two original generated scenes. Their four derivative crops explore posture, absence, attention and material. The sequence gets its variety from scale and framing, not a fictional fashion shoot.',M,180,450,12,PAPER);done()
-base(11,'Arrangements','Arrangements','Still-life chapter opening with the whole flower composition set against the chapter title.','arrangement-bloom')
-txt('STUDY 02 / OBJECTS · TEXTURE · BALANCE',M,H-84,10,'Medium',RED);lines('Arrange-\nments.',M,H-160,63)
-image('arrangement-bloom',300,180,255,450)
-para('One dark flower.\nOne clear glass.\nA small conversation.',M,390,215,16)
-para('Two still lifes organized by the relationships between ordinary things.',M,210,210,11);done()
-source_page(12,D[2],'SOURCE 03 / FULL COMPOSITION — FLOWER, GLASS, LINEN, STONE')
-crop_page(13,D[2],'The stem, or the weight below.','Two actual crops from the flower source isolate the flower-and-glass relationship and the material base.')
-source_page(14,D[3],'SOURCE 04 / FULL COMPOSITION — A HEAVY VASE AND A REACHING BRANCH')
-crop_page(15,D[3],'Weight and counterweight.','Two crops from the table source: the clustered objects and the lighter diagonal composition.')
-base(16,'A table is a small stage','Arrangements','An editorial pause with material detail from each of the two still-life sources.','arrangement-table',dark=True)
-lines('Objects\nare always\nin dialogue.',M,H-150,60,color=PAPER)
-image('arrangement-bloom-base',M,150,240,200);image('arrangement-table-objects',310,150,245,200)
-txt('FROM SOURCE 03 / BASE',M,125,9,'Medium',PAPER);txt('FROM SOURCE 04 / OBJECTS',310,125,9,'Medium',PAPER);done()
-base(17,'In Between','In Between','An unobscured chapter title beside the tall window crop of the room and a short reflection.','between-room')
-txt('STUDY 03 / SPACE · GEOMETRY · LIGHT',M,H-84,10,'Medium',RED)
-lines('In Between.',M,H-162,67)
-image('between-room-window',285,140,270,490)
-lines('Almost\nnothing.\nAnd enough.',M,370,31,'Italic');para('One room.\nThree closer readings.',M,200,150,11);done()
-source_page(18,D[4],'SOURCE 05 / FULL COMPOSITION — ONE ROOM, NOT SEVERAL LOCATIONS')
-base(19,'Make a threshold','In Between','A tall window crop appears beside a small full-source reference and its actual framing note.','between-room')
-txt('FRAMING DECISION / SOURCE 05',M,H-84,10,'Medium',RED);lines('Make a threshold.',M,H-137,43)
-image('between-room-window',M,145,230,520);image('between-room',330,385,150,225)
-txt('ORIGINAL / SOURCE 05',330,365,9,'Medium',MUTED);para(D[4]['crops'][0]['note'],330,310,220,12)
-txt('CROP 01 / FROM SOURCE 05',M,112,10,'Medium',RED);done()
-base(20,'Scale and the path of light','In Between','The chair crop and floor-shadow crop show two different framings of the same room.','between-room')
-txt('FRAMING DECISIONS / SOURCE 05',M,H-84,10,'Medium',RED);lines('A trace of presence.',M,H-137,43)
-image('between-room-chair',M,240,230,400);image('between-room-shadow',310,355,245,255)
-txt('CROP 02 / CHAIR',M,216,9,'Medium',RED);para(D[4]['crops'][1]['note'],M,190,230,11)
-txt('CROP 03 / SHADOW',310,330,9,'Medium',RED);para(D[4]['crops'][2]['note'],310,300,245,11);done()
-base(21,'One room, three edits','In Between','A lineage diagram groups the original room image with all three of its actual derivative crops.','between-room')
-lines('One room.\nThree readings.',M,H-130,48)
-image('between-room',M,285,230,320);txt('ORIGINAL / SOURCE 05',M,262,10,'Medium',RED)
-for i,cr in enumerate(D[4]['crops']):
- y=530-i*145;image(cr['id'],325,y-35,100,125);txt('CROP '+str(i+1),445,y+40,9,'Medium',RED);para(['Threshold','Human scale','Light across'][i],445,y+17,110,11)
-para('The derivatives stay attached to their parent. A contact sheet can reveal an editorial decision without pretending to document exposures that never happened.',M,175,440,12);done()
-base(22,'The same attention','Synthesis','Three labelled original sources connect the human, still-life and architectural studies.')
-lines('Different subjects.\nThe same attention.',M,H-130,45)
-for i,s in enumerate([D[1],D[2],D[4]]):
- x=M+i*178;image(s['id'],x,270,158,290);txt('SOURCE '+s['number'],x,245,9,'Medium',RED);txt(s['seriesName'],x,223,12,'Medium')
-para('A fold, a stem, a band of light. Repeated warmth and directional light connect the image world. Different spatial relationships keep the three studies distinct.',M,160,450,12);done()
-base(23,'A transparent edition','Colophon','Production details, image provenance, authorship and the limits of this digital review edition.')
-lines('Look once.\nLook again.',M,H-150,65)
-y=430
-for h,b in [('CREATOR','Jocelyn Martinez / self-directed concept, visual identity, editorial art direction and interface reconstruction.'),('IMAGE PROVENANCE','Five existing AI-generated source scenes. Eleven existing derivative crops. New authored framing notes. No shoot, real models, camera settings, client campaign or user-study findings are implied.'),('PRODUCTION','24 A4 portrait pages, 210 × 297 mm. RGB digital-review PDF; no external bleed, commercial preflight or physical proof. Effective image resolution varies. A printer-ready edition needs source-resolution and color-profile review.'),('TYPE & SOURCE','Bodoni Moda and DM Sans, embedded under SIL Open Font License. Editable layout source: plain-sight/src/build_publication.py. All original source images and the previous edition are preserved.')]:
- txt(h,M,y,10,'Medium',RED);y=para(b,M,y-23,490,11)-30
-c.linkURL('https://jocelyn-martinez-ui.github.io/plain-sight/',(M,55,W-M,77),relative=0);txt('Continue the observation online: jocelyn-martinez-ui.github.io/plain-sight/',M,66,10,'Medium');done()
-base(24,'The ordinary, observed differently','Back cover','Closing statement and an original still-life composition.','arrangement-table',dark=True)
-lines('The ordinary,',M,H-155,55,color=PAPER);lines('observed',M,H-222,62,'Italic',color=PAPER);lines('differently.',M,H-287,58,color=PAPER)
-image('arrangement-table',M,170,W-2*M,300);txt('PLAIN SIGHT / STUDIES 01–03',M,115,15,'Medium',PAPER);txt('FIVE SOURCES. ELEVEN CROPS. A SECOND LOOK.',M,86,10,'Body',PAPER);done();c.save()
-reader=PdfReader(output)
-for info,p in zip(pages,reader.pages):info['text']=p.extract_text()+'\n\nIMAGE DESCRIPTION\n'+info['description']
-(R/'src/publication-pages.json').write_text(json.dumps(pages,ensure_ascii=False,indent=2))
-render=R/'assets/publication';render.mkdir(exist_ok=True)
-tmp=Path('/tmp/plain-sight-publication-render');tmp.mkdir(exist_ok=True)
-subprocess.run(['pdftoppm','-scale-to','1000','-png',str(output),str(tmp/'page')],check=True,stdout=subprocess.DEVNULL)
-for i in range(1,25):
- im=Image.open(tmp/f'page-{i:02d}.png').convert('RGB');im.save(render/f'page-{i:02d}.webp',quality=86,method=6);im.resize((212,300),Image.Resampling.LANCZOS).save(render/f'thumb-{i:02d}.webp',quality=80,method=6)
-sheet=Image.new('RGB',(1200,1500),'#d6d4cd');draw=ImageDraw.Draw(sheet)
-for i in range(1,25):
- im=Image.open(render/f'page-{i:02d}.webp');im.thumbnail((185,263));x=((i-1)%6)*200+7;y=((i-1)//6)*375+28;sheet.paste(im,(x,y));draw.text((x,y-18),f'PAGE {i:02d}',fill='#222222')
-out=R/'docs/reconstruction';out.mkdir(exist_ok=True);sheet.save(out/'publication-after-contact-sheet.jpg',quality=90)
-shutil.rmtree(tmp)
-print('Built',len(reader.pages),'pages;',output.stat().st_size,'PDF bytes')
+
+class Sheet:
+    def __init__(self, filename, size, title):
+        self.path = ROOT / 'downloads' / filename
+        self.w, self.h = size
+        self.pdf = Canvas(str(self.path), pagesize=size, pageCompression=1, invariant=1, initialFontName="Sans")
+        self.pdf.setTitle(title)
+        self.pdf.setAuthor('Jocelyn Martinez')
+        self.pdf.setSubject('Self-directed design concept. AI-generated source imagery. RGB review artwork.')
+        self.plates = {}
+
+    def rect(self, x, y, w, h, color):
+        self.pdf.setFillColor(HexColor(color))
+        self.pdf.rect(x, self.h-y-h, w, h, stroke=0, fill=1)
+
+    def rule(self, x, y, length, color=MUTE):
+        self.rect(x, y, length, .55, color)
+
+    def text(self, value, x, baseline, size=11, face='Sans', color=INK):
+        self.pdf.setFillColor(HexColor(color))
+        self.pdf.setFont(face, size)
+        self.pdf.drawString(x, self.h-baseline, value)
+
+    def paragraph(self, value, x, y, width, size=12, face='Sans', color=INK):
+        row = ''
+        for word in value.split():
+            trial = (row+' '+word).strip()
+            if row and pdfmetrics.stringWidth(trial, face, size) > width:
+                self.text(row, x, y, size, face, color)
+                row, y = word, y+size*1.42
+            else:
+                row = trial
+        self.text(row, x, y, size, face, color)
+        return y + size*1.42
+
+    def plate(self, key, x, y, *, width=None, height=None):
+        if key not in self.plates:
+            with Image.open(ROOT / f'assets/images/{key}.webp') as im:
+                buf = BytesIO()
+                im.convert('RGB').save(buf, format='JPEG', quality=94)
+                self.plates[key] = ImageReader(BytesIO(buf.getvalue()))
+        image = self.plates[key]
+        iw, ih = image.getSize()
+        scale = min(width/iw if width else float('inf'), height/ih if height else float('inf'))
+        w, h = iw*scale, ih*scale
+        self.pdf.drawImage(image, x, self.h-y-h, w, h)
+        return w, h
+
+    def ground(self, color=PAPER):
+        self.rect(0, 0, self.w, self.h, color)
+
+
+book = Sheet('PLAIN_SIGHT_Studies_01-03.pdf', A4, 'Plain Sight — The Observation Archive')
+W, H = A4
+pages = []
+
+
+def page(title, chapter, description, source=None, ground=PAPER, furniture=True):
+    n = len(pages)+1
+    pages.append(dict(page=n, title=title, chapter=chapter, description=description, sourceId=source))
+    book.ground(ground)
+    book.pdf.bookmarkPage(f'p{n}')
+    if n in (1,3,5,11,17,23):
+        book.pdf.addOutlineEntry(title, f'p{n}', 0)
+    if furniture:
+        ink = PAPER if ground in (INK, MULBERRY) else INK
+        book.rule(36,H-43,W-72,ink)
+        book.text('PLAIN SIGHT     /     '+chapter.upper(),36,H-25,9,'Medium',ink)
+        book.text(f'{n:02d}   /   24',W-77,H-25,9,'Medium',ink)
+
+
+def finish():
+    book.pdf.showPage()
+
+
+def obs(s):
+    return 'OBS. '+s['number'].zfill(3)
+
+
+page('The Observation Archive','Cover','Mulberry cover with the complete anthurium and water glass in a vertical plate.','arrangement-bloom',MULBERRY,False)
+book.text('AN INDEPENDENT IMAGE JOURNAL',36,49,10,'Medium',PAPER)
+book.rule(36,64,W-72,ROSE)
+book.plate('arrangement-bloom',232,142,width=327)
+book.text('Plain',31,252,75,'Roman',PAPER)
+book.text('Sight',31,333,77,'Italic',PAPER)
+book.text('The Observation',36,525,20,'Roman',PAPER)
+book.text('Archive',36,552,22,'Italic',PAPER)
+book.text('OBS. 003    /    A stem holds the room',232,655,10,'Sans',PAPER)
+book.rule(36,754,W-72,ROSE)
+book.text('GESTURES     /     ARRANGEMENTS     /     IN BETWEEN',36,778,9,'Medium',PAPER)
+book.text('EDITION 04',496,778,9,'Medium',PAPER)
+finish()
+
+page('An archive of the ordinary','Opening note','An opening note on the small stone beside the glass and the purpose of an observation record.')
+book.text('A NOTE ON LOOKING',36,58,10,'Medium',MULBERRY)
+for i,line in enumerate(['Nothing is ordinary','when given enough','attention.']):
+    book.text(line,34,168+i*58,50,'Italic' if i==2 else 'Roman')
+book.plate('arrangement-bloom-base',312,374,width=246)
+book.paragraph('There is a small stone to the right of the glass. It is easy to miss when the flower is in the frame.',36,425,233,15,'Roman')
+book.paragraph('Each record starts with a whole scene. Turn the page and something at its edge gets a moment of its own.',36,638,390,16,'Roman')
+book.text('Jocelyn Martinez    /    Self-directed publication',36,744,10)
+finish()
+
+page('Index of observations','Contents','Five small source images form a contents register with stable observation numbers and page destinations.')
+book.text('The register',32,113,55,'Roman')
+for i,s in enumerate(SOURCES):
+    y=166+i*116
+    book.rule(36,y,W-72)
+    book.plate(s['id'],36,y+10,width=81,height=89)
+    book.text(obs(s),147,y+29,10,'Medium',MULBERRY)
+    book.text(s['title'],147,y+61,24,'Roman')
+    book.text(s['seriesName'],147,y+85,11)
+    book.text(str(s['page']).zfill(2),521,y+53,20,'Italic')
+    book.pdf.linkRect('',f'p{s["page"]}',(36,H-y-98,W-36,H-y),thickness=0)
+finish()
+
+page('At the edge of a frame','Method','A small wall-led crop with a short score for looking carefully at a single image.','gesture-seated',SAGE)
+book.text('A SCORE FOR LOOKING',36,56,10,'Medium')
+book.plate('gesture-seated-space',296,115,width=262)
+for i,line in enumerate(['Find an edge.','Follow it.','See what stays.']):
+    book.text(line,34,503+i*56,46,'Italic' if i==1 else 'Roman')
+book.text('The wall beside the seated figure.   OBS. 001 / detail B',36,733,11)
+finish()
+
+
+def chapter(s, name, subject, note, color, image_id):
+    page(name,name,f'Chapter opening for {name}. {note}',s['id'],color)
+    book.text('STUDY '+{'Gestures':'I','Arrangements':'II','In Between':'III'}[name],36,57,11,'Medium')
+    book.text(name,32,150,54 if name=='Arrangements' else 65,'Roman')
+    book.rule(36,186,W-72)
+    book.text(subject,36,210,10,'Medium')
+    book.plate(image_id,239,241,width=320,height=448)
+    book.paragraph(note,36,515,158,19,'Italic')
+    book.text(obs(s)+'   /   '+('Detail' if image_id!=s['id'] else 'Full scene'),239,719,10)
+    finish()
+
+
+def source(s, phrase):
+    page(s['title'],s['seriesName'],s['alt'],s['id'])
+    book.text(obs(s)+'    /    FULL SCENE',36,56,10,'Medium',MULBERRY)
+    book.text(s['title'],34,114,34,'Roman')
+    wt,ht=book.plate(s['id'],36,148,width=W-72,height=536)
+    book.rule(36,710,W-72)
+    book.paragraph(phrase,36,737,W-82,15,'Roman')
+    finish()
+
+
+def diptych(s,title,caption_a,caption_b):
+    a,b=s['crops'][:2]
+    page(title,s['seriesName'],f'Two details of {s["title"]}. {caption_a} {caption_b}',s['id'])
+    book.text(obs(s)+'   /   DETAILS A & B',36,56,10,'Medium',MULBERRY)
+    book.text(title,34,122,37,'Roman')
+    _, h_a = book.plate(a['id'],36,174,width=192,height=285)
+    book.paragraph('A   /   '+caption_a,36,174+h_a+20,195,11)
+    _, h_b = book.plate(b['id'],250,360,width=309,height=337)
+    book.paragraph('B   /   '+caption_b,250,360+h_b+20,300,11)
+    finish()
+
+
+chapter(SOURCES[1],'Gestures','Posture and cloth','The hand lifts. The cloth takes longer to settle.',ROSE,'gesture-fabric-detail')
+source(SOURCES[0],'The chair holds her weight. The wall gives the posture somewhere to settle.')
+diptych(SOURCES[0],'The space beside her','Sleeve, hand and knee gather at the same edge.','Beyond the chair, light has most of the wall to itself.')
+source(SOURCES[1],'A turn of the head pulls the eye upward. The longest fold runs in the other direction.')
+diptych(SOURCES[1],'What the cloth holds','A lifted hand gathers the cloth at the shoulder.','A diagonal of linen continues after the face leaves the frame.')
+page('A fold, held open','Gestures','An enlarged fabric derivative runs to the trim above a dark caption band.','gesture-fabric',INK,False)
+book.plate('gesture-fabric-fabric',0,0,width=W)
+book.text('What lasts',35,601,57,'Roman',PAPER)
+book.text('a little longer.',35,664,57,'Italic',PAPER)
+book.text('OBS. 002    /    GESTURES    /    DETAIL B',38,790,10,'Medium',PAPER)
+finish()
+
+chapter(SOURCES[2],'Arrangements','Glass, linen and stone','A slight lean keeps the whole arrangement in balance.',LINEN,'arrangement-bloom')
+source(SOURCES[2],'The dark flower catches the eye first. Below it, the waterline cuts the stem in two.')
+diptych(SOURCES[2],'Below the bloom','The flower and stem hold together in a narrow frame.','Glass, cloth and stone share a ledge. The flower is just outside it.')
+source(SOURCES[3],'The fruit weighs down one end of the table. A thin branch reaches toward the other.')
+diptych(SOURCES[3],'The weight of a table','The vessel, fruit and glass make a compact group.','The glass sits beneath a branch and a descending band of sunlight.')
+page('Between two glasses','Arrangements','Two glass details from different arrangements sit across a shared horizontal rule.','arrangement-table',MULBERRY)
+book.text('Between',33,121,60,'Roman',PAPER)
+book.text('two glasses.',33,187,62,'Italic',PAPER)
+book.plate('arrangement-bloom-base',36,321,width=254)
+book.plate('arrangement-table-objects',306,351,width=253)
+book.text('OBS. 003    /    LOW GLASS',36,603,9,'Medium',PAPER)
+book.text('OBS. 004    /    STEMMED GLASS',306,603,9,'Medium',PAPER)
+book.paragraph('One sits on stone. The other seems to stand above the cloth on the finest thread.',36,680,414,20,'Roman',PAPER)
+finish()
+
+chapter(SOURCES[4],'In Between','A room and its light','The chair gives the empty room someone’s measure.',SAGE,'between-room-window')
+source(SOURCES[4],'The chair is just far enough from the doorway to leave a path for the light.')
+page('Through the opening','In Between','The tall doorway crop occupies the left page edge beside a small view of its parent scene.','between-room')
+book.plate('between-room-window',0,0,height=747)
+book.text('OBS. 005 / DETAIL A',357,76,10,'Medium',MULBERRY)
+book.text('Through',355,163,39,'Roman')
+book.text('the opening',355,210,36,'Italic')
+book.paragraph('With the chair outside the frame, the sliver of tree is enough to suggest another place.',357,290,198,13)
+book.plate('between-room',357,453,height=211)
+book.text('The full room',357,692,10)
+finish()
+page('The chair and its shadow','In Between','Two room details isolate the chair and the passage of sunlight across the floor.','between-room')
+book.text('OBS. 005   /   DETAILS B & C',36,56,10,'Medium',MULBERRY)
+book.text('The chair and its shadow',34,120,37,'Roman')
+book.plate('between-room-chair',36,171,height=424)
+book.plate('between-room-shadow',305,359,width=254)
+book.text('B   /   A chair for scale.',36,626,11)
+book.paragraph('C   /   Across the floor, a bright edge joins chair and opening.',305,626,240,11)
+finish()
+page('Anatomy of a room','In Between','A contact sheet pairs the complete room with all three derivatives, labelled A through C.','between-room')
+book.text('One room, three edits',34,112,42,'Roman')
+book.plate('between-room',36,159,height=381)
+book.text('OBS. 005   /   FULL SCENE',36,568,10,'Medium')
+for i,crop in enumerate(SOURCES[4]['crops']):
+    y=164+i*178
+    book.plate(crop['id'],325,y,height=126,width=143)
+    book.text('ABC'[i]+'    /    '+['Opening','Chair','Floor'][i],325,y+149,11)
+book.paragraph('Three frames share the same source. Each one shifts the room’s centre of gravity.',36,697,263,15,'Roman')
+finish()
+page('A small exercise','Field assignment','A practical field exercise for making a personal photograph of an object and a changing shadow.',ground=SAGE)
+book.text('FIELD ASSIGNMENT',36,58,10,'Medium')
+for i,line in enumerate(['Leave the chair','where it is.']):
+    book.text(line,33,185+i*61,55,'Italic' if i else 'Roman')
+for i,(title,detail) in enumerate([('Choose a subject','A glass of water, a folded sleeve or an empty chair by a window.'),('Keep the frame','Make one wide photograph. Wait until the shadow moves and make a second from the same place.'),('Write one line','Name the first thing you saw and the thing you almost missed. Keep both uncropped files.')]):
+    y=373+i*122
+    book.rule(36,y-25,W-72)
+    book.text(title,36,y+4,18,'Roman')
+    book.paragraph(detail,233,y+2,324,12)
+finish()
+page('Colophon','Colophon','Design, photographic provenance, typography, edition format and physical proofing status.')
+book.text('Colophon',33,124,60,'Roman')
+for i,(title,body) in enumerate([
+    ('Direction & design','Jocelyn Martinez. A self-directed portfolio project in photographic editing, publication design and digital exhibition.'),
+    ('Image material','Five existing AI-generated scenes and eleven editorial crops derived from those scenes. Observation numbers identify images across media.'),
+    ('Type & colour','Bodoni Moda and DM Sans. Paper, soft ink and mulberry carry the edition. Sage and faded rose divide the studies.'),
+    ('Production','24 A4 portrait pages. Embedded type and RGB images. Digital review edition with trim-edge compositions. Physical papers, bleed and press colour require printer proofing.')]):
+    y=202+i*124
+    book.rule(36,y-22,W-72)
+    book.text(title,36,y+5,18,'Roman')
+    book.paragraph(body,235,y+3,317,12)
+book.text('Open the observation archive online',36,735,13,'Medium',MULBERRY)
+book.pdf.linkURL('https://jocelyn-martinez-ui.github.io/plain-sight/',(36,H-744,370,H-716))
+finish()
+page('A place to return to','Back cover','A small room detail and a final invitation on the mulberry back cover.','between-room',MULBERRY,False)
+book.plate('between-room-chair',36,74,height=250)
+book.text('OBS. 005   /   DETAIL B',36,346,9,'Medium',PAPER)
+book.text('A place to',32,600,62,'Roman',PAPER)
+book.text('return to.',32,667,64,'Italic',PAPER)
+book.rule(36,753,W-72,ROSE)
+book.text('PLAIN SIGHT     /     THE OBSERVATION ARCHIVE',36,777,10,'Medium',PAPER)
+finish()
+book.pdf.save()
+
+
+def render(sheet, dest, prefix, size):
+    dest.mkdir(exist_ok=True,parents=True)
+    with TemporaryDirectory() as tmp:
+        subprocess.run(['pdftoppm','-scale-to',str(size),'-png',str(sheet.path),str(Path(tmp)/'p')],check=True)
+        for i,path in enumerate(sorted(Path(tmp).glob('p-*.png')),1):
+            with Image.open(path) as im:
+                im.save(dest/f'{prefix}-{i:02d}.webp',quality=88, method=5)
+                if prefix=='page':
+                    im.thumbnail((213,300),Image.Resampling.LANCZOS)
+                    im.save(dest/f'thumb-{i:02d}.webp',quality=83,method=5)
+
+
+reader=PdfReader(book.path)
+assert len(reader.pages)==len(pages)==24
+for entry,pdf_page in zip(pages,reader.pages):
+    entry['text']=pdf_page.extract_text().strip()+'\n\nIMAGE DESCRIPTION\n'+entry['description']
+(ROOT/'src/publication-pages.json').write_text(json.dumps(pages,indent=2,ensure_ascii=False)+'\n')
+render(book,ROOT/'assets/publication','page',1200)
+
+poster=Sheet('PLAIN_SIGHT_Observation_Poster.pdf',A3,'Plain Sight — Observation poster')
+poster.ground(MULBERRY)
+poster.text('PLAIN SIGHT     /     A DIGITAL EXHIBITION',48,70,16,'Medium',PAPER)
+poster.rule(48,89,poster.w-96,ROSE)
+poster.plate('arrangement-bloom',320,168,width=473)
+poster.text('Plain',41,349,105,'Roman',PAPER)
+poster.text('Sight',41,463,110,'Italic',PAPER)
+poster.text('The Observation',48,727,29,'Roman',PAPER)
+poster.text('Archive',48,769,31,'Italic',PAPER)
+poster.text('OBS. 003    /    A stem holds the room',320,912,15,'Sans',PAPER)
+poster.rule(48,1013,poster.w-96,ROSE)
+poster.text('Nothing is ordinary when given enough attention.',46,1065,27,'Italic',PAPER)
+poster.text('jocelyn-martinez-ui.github.io/plain-sight/',48,1121,17,'Sans',PAPER)
+poster.pdf.linkURL('https://jocelyn-martinez-ui.github.io/plain-sight/',(48,50,519,94))
+poster.pdf.showPage()
+poster.pdf.save()
+render(poster,ROOT/'assets/exhibition','poster',1000)
+
+card=Sheet('PLAIN_SIGHT_Observation_Card.pdf',landscape(A6),'Observation card — OBS. 003')
+card.ground(PAPER)
+card.text('PLAIN SIGHT',17,23,9,'Medium')
+card.text('OBS. 003  /  B',card.w-78,23,9,'Medium')
+card.rule(17,35,card.w-34)
+card.plate('arrangement-bloom-base',164,48,width=card.w-182)
+card.text('Below',16,119,34,'Roman')
+card.text('the bloom',16,157,29,'Italic')
+card.text('Arrangements',17,242,11)
+card.text('The glass, linen and the ledge.',17,card.h-19,9)
+card.pdf.showPage()
+card.ground(SAGE)
+card.text('OBSERVATION RECORD    /    OBS. 003',17,24,9,'Medium')
+card.rule(17,35,card.w-34)
+card.text('What did you almost miss?',16,76,23,'Roman')
+card.paragraph('Look along the top of the stone. Write down which edge you saw first.',17,105,card.w-35,11)
+for y in (158,192,226):card.rule(17,y,card.w-34)
+card.text('Return to the image    /    digital archive, pp. 12–13',17,card.h-24,9)
+card.pdf.linkURL('https://jocelyn-martinez-ui.github.io/plain-sight/publication.html?page=13#reader',(15,15,card.w-18,40))
+card.pdf.showPage()
+card.pdf.save()
+render(card,ROOT/'assets/exhibition','card',800)
+print('Built 24 publication pages, one A3 poster and one two-sided A6 card.')

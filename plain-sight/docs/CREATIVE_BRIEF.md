@@ -1,5 +1,7 @@
 # PLAIN SIGHT — Creative Brief
 
+Earlier studio brief. The [Observation Archive edition review](observation-archive/verification.md) documents the current identity, publication and implementation.
+
 **Type:** Self-initiated graphic design, photographic art-direction and web-design project, October 2026.  
 **Art-direction premise:** *The ordinary, observed differently.*
 
