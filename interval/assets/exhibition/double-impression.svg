@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450" role="img" aria-label="Two interleaved impressions of a full stop">
+  <defs>
+    <pattern id="first-screen" width="16" height="13.5" patternUnits="userSpaceOnUse">
+      <rect width="16" height="6.75" fill="#121212"/>
+    </pattern>
+    <pattern id="second-screen" width="16" height="13.5" patternUnits="userSpaceOnUse">
+      <rect y="6.75" width="16" height="6.75" fill="#121212"/>
+    </pattern>
+    <clipPath id="common-ink"><circle data-impression="-1" cx="-72" cy="-25.2" r="180"/></clipPath>
+  </defs>
+  <g transform="translate(300 225) rotate(-22)">
+    <circle data-impression="-1" cx="-72" cy="-25.2" r="180" fill="url(#first-screen)"/>
+    <circle data-impression="1" cx="72" cy="25.2" r="180" fill="url(#second-screen)"/>
+    <g clip-path="url(#common-ink)">
+      <circle data-impression="1" cx="72" cy="25.2" r="180" fill="#121212"/>
+    </g>
+  </g>
+</svg>

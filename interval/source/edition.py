@@ -5,6 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from subprocess import check_output
 import json
+from impressions import double_impression, minute_points
 import fitz
 from PIL import Image, ImageOps
 from fontTools.ttLib import TTFont
@@ -209,6 +210,60 @@ text(572, 818, 'Saturday    /    Sample itinerary', 14, align='right')
 C.showPage()
 export('assets/print/poster-',1080)
 
+# A2 exhibition edition. All three plates share a small programme imprint.
+def imprint_exposure(label):
+    word(30, 813, 22)
+    text(570, 812, label, 14, 'Medium', align='right')
+
+begin('Afterimage',420,594)
+page()
+double_impression(C, 303, H-316, 196, ink)
+text(27, 662, 'After the signal.', 73, 'Book', -.065)
+text(31, 706, 'Electronic listening performance', 21, 'Medium')
+text(31, 735, 'Sunday   13:00–14:00     Room 03, Black box', 17)
+imprint_exposure('Afterimage    /    I')
+C.showPage()
+
+page(ink)
+# The same three lines are printed twice. The second pass is reversed only
+# within the full stop, so the letters remain continuous across its edge.
+disc_x, disc_y, disc_r = 372, 432, 193
+dot(disc_x, disc_y, disc_r, paper)
+lines = [(25, 279, 'Between', 140), (156, 425, 'the', 155), (26, 570, 'notes.', 172)]
+for colour in [paper, ink]:
+    C.saveState()
+    if colour == ink:
+        aperture = C.beginPath()
+        aperture.circle(disc_x, H-disc_y, disc_r)
+        C.clipPath(aperture, stroke=0)
+    for x, y, line, size in lines:
+        text(x, y, line, size, 'Book', -.072, colour)
+    C.restoreState()
+text(31, 88, 'Acoustic performance', 19, 'Medium')
+text(31, 713, 'Saturday   14:00–14:50', 22, 'Medium')
+text(31, 742, 'Room 02, Studio', 18)
+imprint_exposure('Counterform    /    II')
+C.showPage()
+
+page()
+text(31, 74, 'A listening exercise in sixty seconds.', 20)
+for x, y, r in minute_points(255, 353, 198, 12.5):
+    dot(x,y,r)
+text(27, 674, 'Small', 97, 'Book', -.069)
+text(174, 744, 'sounds.', 97, 'Book', -.069)
+text(445, 513, 'Sunday', 19, 'Medium')
+text(445, 540, '11:00–11:45', 17)
+text(445, 567, 'Room 01', 17)
+imprint_exposure('One minute    /    III')
+C.showPage()
+export('assets/exhibition/impression-',1100)
+
+# Each SVG is individually available as outlined, editable vector paths.
+with fitz.open(filename) as plates:
+    for i, plate in enumerate(plates, 1):
+        plate.set_cropbox(plate.trimbox)
+        Path(f'assets/exhibition/impression-{i}.svg').write_text(plate.get_svg_image(text_as_path=True))
+
 # One printed period crosses two landscape A4 leaves. All measurements share
 # the 600-unit page width. Both halves use the identical circle and cut line.
 begin('Between-Sheets',297,210)
@@ -254,22 +309,20 @@ folio(2,'An invitation')
 text(42,155,'A different',78,'Book',-.064)
 text(112,228,'kind of',78,'Book',-.064)
 text(42,301,'attention.',78,'Medium',-.064)
-segment(600,466,178,.34,False)
-segment(558,492,178,.34,True)
+double_impression(C, 599, H-486, 145, ink)
 copy(710,'A room changes when people listen. A small sound\nbecomes a landmark. A pause gives the next note\nsomewhere to begin.')
 C.showPage()
 folio(3,'The format key');heading('Three ways\nto listen.')
 # The two curves meet page two at the binding. All reading matter stays to the right.
-segment(0,466,178,.34,False)
-segment(-42,492,178,.34,True)
+double_impression(C, -1, H-486, 145, ink)
 for i, (name, note) in enumerate([
     ('Spoken','Voices, conversation and\nguided attention.'),
     ('Acoustic','Wood, wire and unamplified\nstrings in motion.'),
     ('Amplified','Recorded or electronic sound.\nCheck the volume notes.')]):
     y=303+i*152
-    rule(y,195,357)
-    text(195,y+43,name,32,'Medium',-.044)
-    text(195,y+80,note,21,lead=1.25)
+    rule(y,221,331)
+    text(221,y+43,name,32,'Medium',-.044)
+    text(221,y+80,note,21,lead=1.25)
 C.showPage()
 def timetable(day,num):
     folio(num,'Programme');heading(day+'.')
@@ -350,7 +403,8 @@ text(27,789,'Concept venue    /    Digital guide',18)
 C.showPage();export('assets/print/sign-',868)
 begin('Listening-Card',105,148)
 page();word(33,69,47);text(565,69,'A listening note',22,align='right')
-held(270,359,203,28,42)
+for x, y, radius in minute_points(282, 359, 205, 14):
+    dot(x, y, radius)
 text(32,654,'One minute.',61,'Book',-.06)
 text(36,708,'Notice a sound you would usually pass over.\nLet it finish before you name it.',25,lead=1.24)
 text(36,802,'Concept edition    /    No admission',18)
@@ -395,6 +449,13 @@ copy(488,'Keep the main fields quiet. A flush-left title and\na small informatio
 text(48,615,'Motion',28,'Medium')
 copy(657,'Let the closed period grow. Open the cut, then hold\nboth edges still. Close it again before the next word.')
 C.showPage()
+folio(5,'The exhibition mark')
+text(43,157,'Two impressions.',57,'Book',-.062)
+for x, separation in [(121,0),(301,.5),(482,1)]:
+    double_impression(C,x,H-375,57,ink,separation)
+    text(x,495,f'{round(separation*100)}%',20,'Medium',align='center')
+copy(610,'Interleave two equal circles in alternating strips.\nShift their centres apart along the same axis. The\noverlap stays solid. Leave the small wordmark intact.')
+C.showPage()
 C.save()
 
 # Native social artwork and display sizes. Render to sRGB PNG for email and ads.
@@ -403,7 +464,7 @@ for i in range(1,5):
     page(ink if i in (1,4) else paper)
     word(30,58,39);text(568,54,'0%d    /    04'%i,18,align='right')
     if i == 1:
-        held(290,302,195,21,40)
+        double_impression(C, 306, H-299, 173, paper)
         text(26,617,'Everything begins',54,'Book',-.058)
         text(26,674,'with a pause.',54,'Medium',-.058)
         text(29,722,'A festival for close listening.',19)

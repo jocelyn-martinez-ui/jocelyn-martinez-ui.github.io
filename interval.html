@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbfaf7">
   <title>INTERVAL. Studies for a listening festival — Jocelyn Martinez</title>
-  <meta name="description" content="Everything begins with a pause. An exhibition of six posters, a pocket publication, a silent film and a working festival programme by Jocelyn Martinez.">
+  <meta name="description" content="Everything begins with a pause. An exhibition of nine posters, a pocket publication, two silent films and a working festival programme by Jocelyn Martinez.">
   <meta property="og:title" content="INTERVAL. Studies for a listening festival">
-  <meta property="og:image" content="https://jocelyn-martinez-ui.github.io/interval/assets/exhibition/between-sheets.webp">
+  <meta property="og:image" content="https://jocelyn-martinez-ui.github.io/interval/assets/exhibition/afterimage-installation.webp">
   <link rel="icon" href="assets/jm-mark.svg" type="image/svg+xml">
   <link rel="preload" as="font" href="interval/assets/fonts/InstrumentSans-variable.woff" type="font/woff" crossorigin>
   <link rel="stylesheet" href="assets/specimen-bridge.css">
@@ -15,6 +15,7 @@
   <script defer src="assets/decision-studies.js"></script>
   <script defer src="interval/score.js"></script>
   <script defer src="interval/plates.js"></script>
+  <script defer src="interval/registration.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -22,14 +23,15 @@
   <nav aria-label="Portfolio"><a href="index.html#work">Selected work</a><a href="about.html">About</a><a href="mailto:jocelyn.wisteria@gmail.com">Email ↗</a></nav>
 </header>
 <main id="main">
-  <section class="cover" aria-labelledby="project-title">
-    <img class="cover-photo" src="interval/assets/exhibition/between-sheets.webp" fetchpriority="high" width="1672" height="941" alt="Two sheets of ivory paper share one black period. A hand shifts the lower sheet. The print reads Everything begins with a pause.">
-    <div class="cover-info">
-      <p class="cover-kind">Art direction &amp; identity <span>/</span> 2026</p>
-      <div class="cover-title"><h1 id="project-title">INTERVAL<span class="terminal">.</span></h1>
-        <p>A festival for<br>close listening.</p></div>
-      <div class="cover-foot"><a href="#campaign">See the posters ↓</a><a href="#paper">Move the sheets ↓</a></div>
-    </div>
+  <section class="frontispiece wrap" aria-labelledby="project-title">
+    <div class="front-note"><p>A festival for close listening</p><p>Independent identity &amp; art direction</p></div>
+    <div class="front-title"><h1 id="project-title">INTERVAL<span>.</span></h1>
+      <p>Everything begins<br>with a pause.</p></div>
+    <figure class="front-art">
+      <img id="registration-art" src="interval/assets/exhibition/double-impression.svg" width="600" height="450" fetchpriority="high" alt="A full stop printed in two positions. Its striped edges overlap in solid black.">
+      <figcaption class="register-controls" hidden><label for="registration">Shift the period</label><input id="registration" type="range" min="0" max="100" value="100" aria-controls="registration-art"><output id="registration-reading" for="registration">100%</output></figcaption>
+    </figure>
+    <a class="front-enter" href="#campaign">Enter the exhibition <span aria-hidden="true">↓</span></a>
   </section>
   <nav class="contents wrap" aria-label="Exhibition index">
     <button id="index-toggle" aria-controls="chapter-links" aria-expanded="false" hidden>Exhibition index</button>
@@ -39,9 +41,20 @@
 
   <section id="campaign" class="gallery">
     <div class="wrap">
-      <div class="section-head"><div><p class="caption">Poster edition <i>/</i> A3</p><h2>Works on paper.</h2></div>
-        <div><p>A room made of full stops. A break measured from edge to edge. Six posters give the same mark six different jobs.</p>
-        <div class="actions"><a class="link" href="interval/downloads/INTERVAL-Campaign-Posters.pdf">Poster edition · PDF ↗</a><a class="link" href="interval/downloads/INTERVAL-Poster-Artwork.zip" download>Vector artwork ↓</a></div></div></div>
+      <div class="section-head"><div><p class="caption">Exhibition posters <i>/</i> A2</p><h2>Afterimage.</h2></div>
+        <div><p>What stays with you after a sound ends? Three session posters give the full stop a different part to play. It leaves an echo, turns the type inside out, then fades over a minute.</p>
+        <a class="link" href="interval/downloads/INTERVAL-Afterimage.pdf">Download the three prints · PDF ↗</a></div></div>
+      <div class="impressions">
+        <figure><a class="plate" data-plate="7" data-note="Alternate strips carry two impressions of the same period. Where they overlap, the ink closes into a solid lens. The session details sit low enough to give the mark the rest of the sheet." data-vector="interval/assets/exhibition/impression-1.svg" href="interval/downloads/INTERVAL-Afterimage.pdf#page=1" aria-label="Inspect After the signal, A2 exhibition print"><img src="interval/assets/exhibition/impression-1.webp" loading="lazy" width="1100" height="1556" alt="Two striped impressions of a black period sit above the title After the signal and a Sunday performance time."></a>
+          <figcaption><span><i>I</i> <strong>After the signal</strong></span><small>Double impression</small></figcaption></figure>
+        <figure><a class="plate" data-plate="8" data-note="The letters keep their position and change colour at the edge of the period. Read the session title first, then follow the exact point at which its strokes change from paper to ink." data-vector="interval/assets/exhibition/impression-2.svg" href="interval/downloads/INTERVAL-Afterimage.pdf#page=2" aria-label="Inspect Between the notes, A2 exhibition print"><img src="interval/assets/exhibition/impression-2.webp" loading="lazy" width="1100" height="1556" alt="Three staggered lines read Between the notes. The letters reverse as they cross a white period on black."></a>
+          <figcaption><span><i>II</i> <strong>Between the notes</strong></span><small>Counterform</small></figcaption></figure>
+        <figure><a class="plate" data-plate="9" data-note="Sixty impressions mark the seconds in a listening exercise. The intervals stay equal while the ink gradually diminishes, down to the smallest mark on the sheet." data-vector="interval/assets/exhibition/impression-3.svg" href="interval/downloads/INTERVAL-Afterimage.pdf#page=3" aria-label="Inspect Small sounds, A2 exhibition print"><img src="interval/assets/exhibition/impression-3.webp" loading="lazy" width="1100" height="1556" alt="A ring of sixty diminishing full stops rests above the staggered words Small sounds."></a>
+          <figcaption><span><i>III</i> <strong>Small sounds</strong></span><small>One minute</small></figcaption></figure>
+      </div>
+      <details class="poster-archive" id="festival-sheets">
+        <summary>Festival poster archive <span>Six A3 sheets</span></summary>
+        <div class="actions"><a class="link" href="interval/downloads/INTERVAL-Campaign-Posters.pdf">Six posters · PDF ↗</a><a class="link" href="interval/downloads/INTERVAL-Poster-Artwork.zip" download>Vector artwork ↓</a></div>
       <div class="plates">
         <figure><a class="plate" href="interval/downloads/INTERVAL-Campaign-Posters.pdf#page=4" data-plate="4" data-note="From across the room, you see two speakers and empty chairs. Look closer and the image resolves into periods. Each one changes size with the light in the original room study." aria-label="Inspect poster 4, Conditions"><img loading="lazy" width="1080" height="1527" src="interval/assets/print/poster-4.webp" alt="A listening room printed in thousands of small paper-coloured periods on a black field, above a key to seating, light and sound."></a>
           <figcaption><span><i>04</i> <strong>Conditions</strong></span><small>Room information</small></figcaption></figure>
@@ -56,15 +69,22 @@
         <figure><a class="plate" href="interval/downloads/INTERVAL-Campaign-Posters.pdf#page=5" data-plate="5" data-note="The edge of the sheet crops a single oversized period. The room number sits inside it, leaving the arrow its own clear field." aria-label="Inspect poster 5, Direction"><img loading="lazy" width="1080" height="1527" src="interval/assets/print/poster-5.webp" alt="01 sits inside a period cropped by the left edge of the poster, beside a left arrow."></a>
           <figcaption><span><i>05</i> <strong>Direction</strong></span><small>Wayfinding</small></figcaption></figure>
       </div>
+      </details>
     </div>
   </section>
   <dialog class="plate-reader" aria-labelledby="reader-title">
     <header><h2 id="reader-title">Poster</h2><button type="button" data-reader-close autofocus>Close ×</button></header>
-    <div class="reader-body"><div class="reader-image"><img id="reader-art" loading="lazy" src="interval/assets/print/poster-1.webp" alt="Hold. The lower part of a period moves to the right."></div><div class="reader-label"><p class="caption" id="reader-category"></p><p id="reader-note"></p></div></div>
+    <div class="reader-body"><div class="reader-image"><img id="reader-art" loading="lazy" src="interval/assets/print/poster-1.webp" alt="Hold. The lower part of a period moves to the right."></div><div class="reader-label"><p class="caption" id="reader-category"></p><p id="reader-note"></p><a class="link" id="reader-vector" download hidden>Download vector · SVG ↓</a></div></div>
     <div class="reader-foot"><button type="button" data-reader-back>← Previous</button><a href="interval/downloads/INTERVAL-Campaign-Posters.pdf" id="reader-pdf">Open PDF ↗</a><button type="button" data-reader-next>Next →</button></div>
   </dialog>
 
-  <section class="wrap paper-study" id="decisions" aria-labelledby="paper-title">
+  <section class="wrap paper-study" id="decisions" aria-label="Identity and visual reference">
+    <div class="reference-row" id="reference">
+      <figure class="reference"><a href="interval/assets/exhibition/seltene-platten-reference.webp"><img src="interval/assets/exhibition/seltene-platten-reference.webp" loading="lazy" width="1132" height="1600" alt="Fons Hickmann’s reference poster. A single black record with a pinhole centre sits above compact German type."></a></figure>
+      <div><p class="caption">Identity <i>/</i> The visual reference</p><h2>From record<br>to full stop.</h2>
+        <p>In Fons Hickmann’s <em>Seltene Platten</em> (2000), a pinhole turns a black disc into a record. Its narrow margins press the disc toward the edges, while the compact, left-aligned type leaves the lower right open. INTERVAL takes that difference in weight into the exhibition. The pinhole gives way to the blank interval between two impressions of a full stop.</p>
+        <div class="actions"><a class="link" href="https://fonshickmann.com/work/lab_seltene_platten_poster/">Hickmann’s poster ↗</a><a class="link" href="interval/downloads/INTERVAL-Identity-Notes.pdf">Identity notes ↗</a><a class="link" href="interval/directions.html">Early directions ↗</a></div></div>
+    </div>
     <div class="paper-intro" id="paper">
       <div id="context"><p class="caption">Identity <i>/</i> Paper study</p><h2 id="paper-title">Between <br>sheets.</h2>
         <p class="lead">I drew one period across two sheets. Their long edges meet inside the ink. Move the lower sheet and the table becomes part of the mark.</p>
@@ -78,25 +98,26 @@
         <figcaption class="sheet-controls" hidden><label for="sheet-gap">Space between sheets</label><input id="sheet-gap" type="range" min="0" max="24" step="1" value="12" aria-controls="sheet-stack" aria-valuetext="12 millimetres"><output for="sheet-gap" id="gap-reading">12 mm</output></figcaption>
       </figure>
     </div>
-    <div class="reference-row">
-      <figure class="reference"><a href="interval/assets/exhibition/seltene-platten-reference.webp"><img src="interval/assets/exhibition/seltene-platten-reference.webp" loading="lazy" width="1132" height="1600" alt="Fons Hickmann’s reference poster. A single black record with a pinhole centre sits above compact German type."></a></figure>
-      <div><p class="caption">The visual reference</p><h3>From record to full stop.</h3>
-        <p>In Fons Hickmann’s <em>Seltene Platten</em> (2000), a pinhole turns a black disc into a record. I kept the tension between the heavy form and the quiet type below it. For INTERVAL, a horizontal cut gives that space to the period itself.</p>
-        <div class="actions"><a class="link" href="https://fonshickmann.com/work/lab_seltene_platten_poster/">Hickmann’s poster ↗</a><a class="link" href="interval/downloads/INTERVAL-Identity-Notes.pdf">Identity notes ↗</a><a class="link" href="interval/directions.html">Early directions ↗</a></div></div>
-    </div>
+    <figure class="paper-photo"><img src="interval/assets/exhibition/between-sheets.webp" width="1672" height="941" loading="lazy" alt="A hand moves the lower of two printed leaves across a charcoal worktable, opening a gap in the ink."><figcaption>Between sheets <i>/</i> Print placement study</figcaption></figure>
+
   </section>
 
   <section id="publication" class="publication">
     <div class="section-head wrap"><div><p class="caption">Pocket listening guide</p><h2>The pocket guide.</h2></div><div><p>Saturday’s timetable faces a tape spool. One page is read in columns, the other in a single glance. The cover pushes the period past the fore-edge, where a hand meets the book.</p><a class="link" href="interval/guide.html">Read the twelve pages ↗</a></div></div>
     <figure class="book-view"><a href="interval/guide.html#page-4"><img src="interval/assets/edition.webp" loading="lazy" width="2100" height="1320" alt="An open pocket guide showing Saturday’s programme and Tape as landscape. A cropped cover and listening card flank the spread."></a>
       <figcaption class="wrap"><span>Reader’s spread <i>/</i> 04–05</span><span>A5 · Digital material study</span></figcaption></figure>
-    <div class="wrap edition-strip"><div><p class="caption">Inside the edition</p><h3>Across the fold.</h3><p>The period crosses the binding on pages two and three. Its two pieces line up when the reader opens the book flat.</p><a class="link" href="interval/downloads/INTERVAL-Pocket-Listening-Guide.pdf">Publication PDF ↗</a><br><a class="link" href="interval/guide.html#text-edition">Text edition ↗</a></div>
-      <div class="leaf-pair"><a href="interval/guide.html#page-2"><img src="interval/assets/print/guide-02.webp" loading="lazy" width="868" height="1232" alt="Page two, A different kind of attention. The top and foot of a period reach into the binding."></a><a href="interval/guide.html#page-3"><img src="interval/assets/print/guide-03.webp" loading="lazy" width="868" height="1232" alt="Page three completes the period beside a key to spoken, acoustic and amplified sessions."></a></div></div>
+    <div class="wrap edition-strip"><div><p class="caption">Inside the edition</p><h3>Across the fold.</h3><p>The two impressions meet in the gutter on pages two and three. Open the book flat and the stripes join. To the right, a clear column keeps the three listening formats readable.</p><a class="link" href="interval/downloads/INTERVAL-Pocket-Listening-Guide.pdf">Publication PDF ↗</a><br><a class="link" href="interval/guide.html#text-edition">Text edition ↗</a></div>
+      <div class="leaf-pair"><a href="interval/guide.html#page-2"><img src="interval/assets/print/guide-02.webp" loading="lazy" width="868" height="1232" alt="Page two, A different kind of attention. The striped edge of a period reaches into the binding."></a><a href="interval/guide.html#page-3"><img src="interval/assets/print/guide-03.webp" loading="lazy" width="868" height="1232" alt="Page three completes the double impression beside a key to spoken, acoustic and amplified sessions."></a></div></div>
   </section>
 
   <section id="identity" class="motion">
-    <div class="wrap"><div class="section-head"><div><p class="caption">Moving image</p><h2>A score for <br>one period.</h2></div><div><p>The word <em>Listen</em> gives up its full stop. It grows, opens, waits, then returns to the baseline. For just over two seconds the frame holds completely still.</p><a class="link" href="interval/assets/exhibition/a-score-for-one-period.mp4" download>Silent film · 12 s · MP4 ↓</a></div></div>
-      <video class="film" width="1280" height="720" controls playsinline preload="none" poster="interval/assets/exhibition/score-still.webp" aria-label="A score for one period. Silent film. The period after Listen enlarges, splits, rests and returns."><source src="interval/assets/exhibition/a-score-for-one-period.mp4" type="video/mp4"></video>
+    <div class="wrap"><div class="section-head"><div><p class="caption">Silent film <i>/</i> Eight seconds</p><h2>After sound.</h2></div><div><p>The period leaves the word <em>Sound</em>. Its two impressions drift apart, hold still for two seconds, then meet again on the baseline of a new word.</p><a class="link" href="interval/assets/exhibition/afterimage.mp4" download>Download Afterimage · MP4 ↓</a></div></div>
+      <video class="film" width="1280" height="720" controls playsinline preload="none" poster="interval/assets/exhibition/afterimage-still.webp" aria-label="Afterimage. Silent film. The terminal moves from Sound to Again, separating into two impressions during the pause."><source src="interval/assets/exhibition/afterimage.mp4" type="video/mp4"></video>
+      <details class="companion-film"><summary>A score for one period <span>Companion film · 12 s</span></summary>
+        <p>The period after <em>Listen</em> grows, opens a horizontal cut, waits, and returns to the word.</p>
+        <video class="film" width="1280" height="720" controls playsinline preload="none" poster="interval/assets/exhibition/score-still.webp" aria-label="A score for one period. Silent companion film."><source src="interval/assets/exhibition/a-score-for-one-period.mp4" type="video/mp4"></video>
+        <a class="link" href="interval/assets/exhibition/a-score-for-one-period.mp4" download>Download the companion film ↓</a>
+      </details>
       <div class="score" id="studies">
         <div><p class="caption">Interactive studies</p><h3>Seven scores.</h3>
         <div class="keys" role="group" aria-label="Choose a visual score"><button aria-pressed="true">Presence</button><button aria-pressed="false">Rhythm</button><button aria-pressed="false">Silence</button><button aria-pressed="false">Crescendo</button><button aria-pressed="false">Resonance</button><button aria-pressed="false">Interval</button><button aria-pressed="false">Absence</button></div></div>
@@ -106,11 +127,11 @@
   </section>
 
   <section id="connection" class="wrap in-space">
-    <div class="section-head"><div><p class="caption">Environmental graphics</p><h2>At the door.</h2></div><div><p>In the foyer, the period can be seen before the invitation can be read. At the next turn it carries a room number. The arrow sits beside the number so a visitor can read both in one glance.</p><a class="link" href="interval/downloads/INTERVAL-Wayfinding-System.pdf">Four wayfinding sheets · PDF ↗</a></div></div>
-    <figure class="foyer"><img src="interval/assets/exhibition/foyer.webp" loading="lazy" width="1536" height="1024" alt="The opening poster in an aluminium frame beside a ribbed glass doorway, in a monochrome foyer visualization."><figcaption><span>Hold <i>/</i> Foyer placement</span><span>Illustrative installation</span></figcaption></figure>
+    <div class="section-head"><div><p class="caption">Environmental graphics</p><h2>At the door.</h2></div><div><p>At the entry, three posters share a sightline. The white period on the middle sheet holds the group together. Beyond it, the mark carries a room number beside a directional arrow.</p><a class="link" href="interval/downloads/INTERVAL-Wayfinding-System.pdf">Four wayfinding sheets · PDF ↗</a></div></div>
+    <figure class="foyer"><img src="interval/assets/exhibition/afterimage-installation.webp" loading="lazy" width="1536" height="1024" alt="Three A2 session posters hang along a concrete wall beside a recessed doorway in the proposed festival installation."><figcaption><span>Afterimage <i>/</i> Entry wall</span><span>Illustrative installation</span></figcaption></figure>
     <div class="objects"><figure><a href="interval/index.html#room/02"><img src="interval/assets/print/sign-2.webp" loading="lazy" width="868" height="1227" alt="A black period holds 02, beside an upward arrow and the word Studio."></a><figcaption><a href="interval/index.html#room/02">Room 02 <i>/</i> Open room guide ↗</a></figcaption></figure>
       <div class="card-study"><div><p class="caption">Takeaway</p><h3>One minute.</h3><p>Leave the room with a small instruction. On the reverse, a code takes the listener back to the room guide.</p><a class="link" href="interval/downloads/INTERVAL-Listening-Card.pdf">Two-sided listening card ↗</a></div>
-      <a href="interval/downloads/INTERVAL-Listening-Card.pdf"><img src="interval/assets/print/card-1.webp" loading="lazy" width="800" height="1128" alt="An A6 pocket card with a displaced period above a one-minute listening prompt."></a></div></div>
+      <a href="interval/downloads/INTERVAL-Listening-Card.pdf"><img src="interval/assets/print/card-1.webp" loading="lazy" width="800" height="1128" alt="An A6 card with sixty shrinking periods above a one-minute listening prompt."></a></div></div>
   </section>
 
   <section class="gallery digital" id="digital"><div class="wrap"><div class="section-head"><div><p class="caption">Cultural campaign</p><h2>Four invitations.</h2></div><div><p>In sequence, the campaign moves from an open invitation to the practicalities of a visit. Image, type and spacing change with each question.</p>
@@ -138,7 +159,7 @@
     </div>
   </section>
 
-  <section class="wrap colophon" id="reflection"><h2>Colophon.</h2><div><p>Independent concept for a two-day festival. The sessions and venue are fictional. The opening still life and foyer are AI-assisted visualizations of the print designs. The flat sheets, book, posters and film were built from the production files. A physical print run and installation remain untested.</p><div class="actions"><a class="link" href="interval/identity.html">Full design archive ↗</a><a class="link" href="https://github.com/jocelyn-martinez-ui/jocelyn-martinez-ui.github.io/tree/main/interval/source">Production source ↗</a></div></div></section>
+  <section class="wrap colophon" id="reflection"><h2>Colophon.</h2><div><p>Independent concept for a two-day listening festival. Jocelyn Martinez, art direction and design. The print files, publications, films and programme are available here. The tabletop and entry wall are AI-assisted visualizations of the finished artwork. The festival and its venue are fictional.</p><div class="actions"><a class="link" href="interval/identity.html">Full design archive ↗</a><a class="link" href="https://github.com/jocelyn-martinez-ui/jocelyn-martinez-ui.github.io/tree/main/interval/source">Production source ↗</a></div></div></section>
 </main>
 <footer class="wrap bottom"><a href="index.html#work">← Selected work</a><a href="#top">Back to top ↑</a><a href="aurea.html">Next project · Áurea ↗</a></footer>
 </body></html>

@@ -16,6 +16,10 @@
     art.src = image.src;
     art.alt = image.alt;
     pdf.href = plate.href;
+    const vector = reader.querySelector('#reader-vector');
+    vector.hidden = !plate.dataset.vector;
+    if (plate.dataset.vector) vector.href = plate.dataset.vector;
+    else vector.removeAttribute('href');
     const caption = plate.parentElement.querySelector('figcaption');
     heading.textContent = caption.querySelector('strong').textContent;
     reader.querySelector('#reader-category').textContent = caption.querySelector('small').textContent;
@@ -62,6 +66,9 @@
   const small = matchMedia('(max-width: 680px)');
   const toggle = document.querySelector('#index-toggle');
   const links = document.querySelector('#chapter-links');
+  links.addEventListener('click', event => {
+    if (small.matches && event.target.closest('a[href^="#"]')) display(false);
+  });
   function display(open) {
     links.hidden = !open;
     toggle.setAttribute('aria-expanded', String(open));
