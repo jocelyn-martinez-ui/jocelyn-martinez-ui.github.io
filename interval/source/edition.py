@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from subprocess import check_output
 import json
 import fitz
-from PIL import Image
+from PIL import Image, ImageOps
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from reportlab.pdfgen.canvas import Canvas
@@ -158,15 +158,28 @@ C.showPage()
 
 page(ink)
 imprint(4, 'Conditions')
-text(23, 193, 'Room', 128, 'Book', -.068)
-text(122, 300, 'tone.', 128, 'Book', -.068)
-for i, (name, note) in enumerate([('Seating','All seated or mixed'),('Light','Steady, daylight or dim'),('Sound','Spoken, acoustic or amplified')]):
-    y = 384+i*115
-    rule(y)
-    dot(50, y+54, [6,13,21][i])
-    text(103, y+57, name, 37, 'Medium', -.05)
-    text(572, y+57, note, 16, align='right')
-text(28, 817, 'Read the conditions before choosing a session.', 20)
+# Screen the room photograph in paper-coloured periods. Coverage changes
+# with the square of the radius, so take the square root of luminance.
+columns, rows = 102, 66
+pitch = 600 / columns
+room = Image.open('assets/listening-room.webp').convert('L')
+room = ImageOps.fit(room, (columns, rows), method=Image.Resampling.LANCZOS)
+room = ImageOps.autocontrast(room, cutoff=1)
+for row in range(rows):
+    for column in range(columns):
+        value = room.getpixel((column, row)) / 255
+        if value > .015:
+            dot((column+.5)*pitch, 82+(row+.5)*pitch,
+                pitch * .61 * value**.48, paper)
+text(23, 590, 'Room tone.', 104, 'Book', -.068)
+for i, (label, note) in enumerate([
+    ('Seating','All seated or mixed'),
+    ('Light','Steady, daylight or dim'),
+    ('Sound','Spoken, acoustic or amplified')]):
+    y = 644 + i*58
+    rule(y,28,544,ash)
+    text(28,y+38,label,24,'Medium',-.04)
+    text(572,y+38,note,19,align='right')
 C.showPage()
 
 page()
@@ -180,16 +193,41 @@ C.showPage()
 
 page()
 imprint(6, 'Distance')
-text(22, 211, '11:45', 103, 'Book', -.067)
-dot(57, 268, 26)
-dot(542, 574, 26)
-text(570, 683, '12:30', 103, 'Book', -.067, align='right')
-text(28, 391, 'Forty-five minutes', 37, 'Medium', -.055)
-text(28, 428, 'between sounds.', 37, 'Book', -.055)
-text(28, 788, 'Deep listening ends. Tape as landscape begins.', 21)
-text(28, 822, 'Saturday    /    Sample itinerary', 15)
+# Two endpoints occupy opposite margins. Each time sits in the ink of
+# its own oversized period, while the interval itself is unprinted paper.
+dot(29, 192, 139)
+text(22, 204, '11:45', 52, 'Medium', -.052, paper)
+text(190, 196, 'Deep listening ends', 21)
+text(27, 477, '45', 160, 'Book', -.075)
+text(240, 430, 'minutes', 41, 'Medium', -.058)
+text(240, 473, 'between sounds.', 37, 'Book', -.055)
+dot(574, 668, 139)
+text(569, 683, '12:30', 50, 'Medium', -.055, paper, align='right')
+text(414, 672, 'Tape as landscape begins', 20, align='right')
+text(28, 818, 'INTERVAL.', 17, 'Bold')
+text(572, 818, 'Saturday    /    Sample itinerary', 14, align='right')
 C.showPage()
 export('assets/print/poster-',1080)
+
+# One printed period crosses two landscape A4 leaves. All measurements share
+# the 600-unit page width. Both halves use the identical circle and cut line.
+begin('Between-Sheets',297,210)
+radius = 243
+sheet_edge = H
+centre_y = sheet_edge - .34*radius
+page()
+word(29, 45, 23)
+text(571, 44, 'A festival for close listening.', 15, align='right')
+dot(288, centre_y, radius)
+C.showPage()
+page()
+dot(288, centre_y-sheet_edge, radius)
+text(27, 290, 'Everything begins', 51, 'Book', -.059)
+text(27, 339, 'with a pause.', 51, 'Medium', -.059)
+text(29, 389, 'Between sheets', 16, 'Medium', -.025)
+text(571, 389, 'Two-part study    /    INTERVAL.', 14, align='right')
+C.showPage()
+export('assets/exhibition/leaf-',1000)
 
 begin('Pocket-Listening-Guide',148,210)
 def folio(num,title,bg=paper):

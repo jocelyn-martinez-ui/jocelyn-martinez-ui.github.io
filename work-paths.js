@@ -6,7 +6,7 @@
   featured:{ids:["hope-college","imhere","brume","holland","plain-sight"],text:"Explore an annual giving campaign, a lighting campaign, an attendance correction, a walking tour, or an editorial sequence."},
   all:{ids:["dermea","hope-college","proof","brume","plain-sight","holland","imhere","psychictally","afterform","interval","aurea","loopline","novella","nutriva"],text:"Fourteen selected case studies. Independent concepts, collaborative foundations and application work are labeled on each project."},
   ux:{ids:["imhere","holland","psychictally"],text:"Try an attendance correction, pause a walking tour, or inspect a community moderation decision."},
-  graphic:{ids:["dermea","hope-college","proof","brume","plain-sight","afterform"],text:"Skincare launch, an annual giving campaign, creative production, lighting studies, editorial design and a repair-service identity."},
+  graphic:{ids:["dermea","interval","hope-college","proof","brume","plain-sight","afterform"],text:"Skincare and festival identities, an annual giving campaign, creative production, lighting studies, editorial design and a repair-service identity."},
   visual:{ids:["dermea","hope-college","proof","brume","plain-sight","interval"],text:"Compare skincare launch, annual giving, studio and lighting campaigns, editorial design and a cultural programme."},
   web:{ids:["psychictally","imhere","aurea","holland"],text:"Open a sample interaction to inspect its controls, feedback, and recovery states."}
  };
